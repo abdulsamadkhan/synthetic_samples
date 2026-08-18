@@ -1,0 +1,14 @@
+{
+  "verdict": "flag",
+  "reasons": [
+    "ASR did not preserve at least three repeated words"
+  ],
+  "evidence": {
+    "asr_similarity": 0.4183,
+    "duration_sec": 16.05,
+    "rms": 0.050463,
+    "peak": 0.758209,
+    "asr_text": "I need a Monday morning slot, but the website shows none.",
+    "asr_repeat_count": 0
+  }
+}

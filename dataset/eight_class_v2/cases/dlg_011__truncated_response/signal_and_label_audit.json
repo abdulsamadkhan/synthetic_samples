@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.8502,
+    "duration_sec": 10.44,
+    "rms": 0.035928,
+    "peak": 0.449524,
+    "asr_text": "My appointment conflicts with work, so I need another time. I can search for another time that avoids your work conflict. I will confirm the n-",
+    "retained_fraction": 0.6
+  }
+}

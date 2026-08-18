@@ -1,0 +1,16 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 23.7,
+    "rms": 0.033502,
+    "peak": 0.583191,
+    "asr_text": "Are any late Friday appointments still available this week? The Scheduling service returned an error. I will submit the same request again now. The Scheduling service returned an error. I will submit the same request again now. The scheduling service returned an error. I will submit the same request again now.",
+    "tool_attempts": 3,
+    "request_fingerprints": 1,
+    "tool_results": [
+      "server_error"
+    ]
+  }
+}

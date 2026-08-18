@@ -1,0 +1,16 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.9935,
+    "duration_sec": 24.15,
+    "rms": 0.033463,
+    "peak": 0.581146,
+    "asr_text": "Please arrange my next routine check-in for 2 weeks from now. The scheduling service returned an error. I will submit the same request again now The scheduling service returned an error. I will submit the same request again now The scheduling service returned an error. I will submit the same request again Now",
+    "tool_attempts": 3,
+    "request_fingerprints": 1,
+    "tool_results": [
+      "server_error"
+    ]
+  }
+}

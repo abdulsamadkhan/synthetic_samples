@@ -1,0 +1,204 @@
+{
+  "text": "Is there a follow-up slot available early on Friday? I can look for an early Friday follow-up slot. I will check the schedule and tell you which times can be booked.",
+  "words": [
+    {
+      "word": "Is",
+      "start": 0.0,
+      "end": 0.42,
+      "probability": 0.838992714881897
+    },
+    {
+      "word": "there",
+      "start": 0.42,
+      "end": 0.54,
+      "probability": 0.9850752353668213
+    },
+    {
+      "word": "a",
+      "start": 0.54,
+      "end": 0.7,
+      "probability": 0.9977920055389404
+    },
+    {
+      "word": "follow",
+      "start": 0.7,
+      "end": 0.82,
+      "probability": 0.9683425426483154
+    },
+    {
+      "word": "-up",
+      "start": 0.82,
+      "end": 1.1,
+      "probability": 0.8485634922981262
+    },
+    {
+      "word": "slot",
+      "start": 1.1,
+      "end": 1.42,
+      "probability": 0.9971877932548523
+    },
+    {
+      "word": "available",
+      "start": 1.42,
+      "end": 1.74,
+      "probability": 0.9860177636146545
+    },
+    {
+      "word": "early",
+      "start": 1.74,
+      "end": 2.22,
+      "probability": 0.9958773851394653
+    },
+    {
+      "word": "on",
+      "start": 2.22,
+      "end": 2.5,
+      "probability": 0.9945959448814392
+    },
+    {
+      "word": "Friday?",
+      "start": 2.5,
+      "end": 2.82,
+      "probability": 0.992148756980896
+    },
+    {
+      "word": "I",
+      "start": 8.54,
+      "end": 9.06,
+      "probability": 0.9280883073806763
+    },
+    {
+      "word": "can",
+      "start": 9.06,
+      "end": 9.2,
+      "probability": 0.9947422742843628
+    },
+    {
+      "word": "look",
+      "start": 9.2,
+      "end": 9.36,
+      "probability": 0.9976426959037781
+    },
+    {
+      "word": "for",
+      "start": 9.36,
+      "end": 9.56,
+      "probability": 0.9990673661231995
+    },
+    {
+      "word": "an",
+      "start": 9.56,
+      "end": 9.66,
+      "probability": 0.9934415817260742
+    },
+    {
+      "word": "early",
+      "start": 9.66,
+      "end": 10.04,
+      "probability": 0.9741358160972595
+    },
+    {
+      "word": "Friday",
+      "start": 10.04,
+      "end": 10.5,
+      "probability": 0.9842273592948914
+    },
+    {
+      "word": "follow",
+      "start": 10.5,
+      "end": 10.8,
+      "probability": 0.9926493763923645
+    },
+    {
+      "word": "-up",
+      "start": 10.8,
+      "end": 11.04,
+      "probability": 0.9547237455844879
+    },
+    {
+      "word": "slot.",
+      "start": 11.04,
+      "end": 11.32,
+      "probability": 0.9979378581047058
+    },
+    {
+      "word": "I",
+      "start": 11.84,
+      "end": 12.0,
+      "probability": 0.9979900121688843
+    },
+    {
+      "word": "will",
+      "start": 12.0,
+      "end": 12.1,
+      "probability": 0.9924301505088806
+    },
+    {
+      "word": "check",
+      "start": 12.1,
+      "end": 12.32,
+      "probability": 0.9987125396728516
+    },
+    {
+      "word": "the",
+      "start": 12.32,
+      "end": 12.54,
+      "probability": 0.9981400966644287
+    },
+    {
+      "word": "schedule",
+      "start": 12.54,
+      "end": 12.8,
+      "probability": 0.9972490668296814
+    },
+    {
+      "word": "and",
+      "start": 12.8,
+      "end": 13.18,
+      "probability": 0.9284153580665588
+    },
+    {
+      "word": "tell",
+      "start": 13.18,
+      "end": 13.38,
+      "probability": 0.9976315498352051
+    },
+    {
+      "word": "you",
+      "start": 13.38,
+      "end": 13.58,
+      "probability": 0.9981176853179932
+    },
+    {
+      "word": "which",
+      "start": 13.58,
+      "end": 13.76,
+      "probability": 0.9944248199462891
+    },
+    {
+      "word": "times",
+      "start": 13.76,
+      "end": 14.04,
+      "probability": 0.9763357043266296
+    },
+    {
+      "word": "can",
+      "start": 14.04,
+      "end": 14.3,
+      "probability": 0.9965266585350037
+    },
+    {
+      "word": "be",
+      "start": 14.3,
+      "end": 14.42,
+      "probability": 0.9989833235740662
+    },
+    {
+      "word": "booked.",
+      "start": 14.42,
+      "end": 14.64,
+      "probability": 0.9958565831184387
+    }
+  ],
+  "model": "small.en"
+}

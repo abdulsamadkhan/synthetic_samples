@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 18.1,
+    "rms": 0.033463,
+    "peak": 0.635193,
+    "asr_text": "Please cancel the appointment I have scheduled for tomorrow morning. I can help cancel tomorrow morning's visit. I will verify the booking details and request confirmation before submitting the cancellation.",
+    "measured_gap_sec": 5.0
+  }
+}

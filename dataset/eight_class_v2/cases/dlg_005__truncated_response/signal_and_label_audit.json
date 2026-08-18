@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.8596,
+    "duration_sec": 10.77,
+    "rms": 0.038533,
+    "peak": 0.604034,
+    "asr_text": "Can I book my follow-up visit for Tuesday afternoon? I can check Tuesday afternoon availability for your follow-up visit. I will verify the clinician",
+    "retained_fraction": 0.6
+  }
+}

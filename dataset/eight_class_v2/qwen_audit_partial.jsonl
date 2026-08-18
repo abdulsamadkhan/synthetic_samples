@@ -1,0 +1,10 @@
+{"clip_id": "dlg_002__normal", "verdict": "pass", "reasons": []}
+{"clip_id": "dlg_002__word_repetition_loop", "verdict": "pass", "reasons": []}
+{"clip_id": "dlg_002__phrase_repetition_loop", "verdict": "pass", "reasons": []}
+{"clip_id": "dlg_002__long_intra_utterance_pause", "verdict": "pass", "reasons": []}
+{"clip_id": "dlg_002__dead_air_before_response", "verdict": "pass", "reasons": []}
+{"clip_id": "dlg_002__truncated_response", "verdict": "pass", "reasons": []}
+{"clip_id": "dlg_002__talking_over_user", "verdict": "pass", "reasons": []}
+{"clip_id": "dlg_002__tool_failure_loop", "verdict": "pass", "reasons": []}
+{"clip_id": "dlg_003__normal", "verdict": "pass", "reasons": []}
+{"clip_id": "dlg_003__word_repetition_loop", "verdict": "pass", "reasons": []}

@@ -1,0 +1,16 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 24.375,
+    "rms": 0.033532,
+    "peak": 0.583374,
+    "asr_text": "Could I schedule an initial consultation on a weekday morning? The scheduling service returned an error. I will submit the same request again now. The scheduling service returned an error. I will submit the same request again now. The scheduling service returned an error. I will submit the same request again now.",
+    "tool_attempts": 3,
+    "request_fingerprints": 1,
+    "tool_results": [
+      "server_error"
+    ]
+  }
+}

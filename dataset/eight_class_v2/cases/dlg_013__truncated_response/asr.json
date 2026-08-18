@@ -1,0 +1,162 @@
+{
+  "text": "Please cancel the appointment I have scheduled for tomorrow morning. I can help cancel tomorrow morning's visit. I will verify the booking details and reco-",
+  "words": [
+    {
+      "word": "Please",
+      "start": 0.0,
+      "end": 0.54,
+      "probability": 0.7949788570404053
+    },
+    {
+      "word": "cancel",
+      "start": 0.54,
+      "end": 0.88,
+      "probability": 0.9663282036781311
+    },
+    {
+      "word": "the",
+      "start": 0.88,
+      "end": 1.12,
+      "probability": 0.9985333681106567
+    },
+    {
+      "word": "appointment",
+      "start": 1.12,
+      "end": 1.48,
+      "probability": 0.9955731630325317
+    },
+    {
+      "word": "I",
+      "start": 1.48,
+      "end": 1.84,
+      "probability": 0.8645878434181213
+    },
+    {
+      "word": "have",
+      "start": 1.84,
+      "end": 1.96,
+      "probability": 0.9887850284576416
+    },
+    {
+      "word": "scheduled",
+      "start": 1.96,
+      "end": 2.36,
+      "probability": 0.9981616139411926
+    },
+    {
+      "word": "for",
+      "start": 2.36,
+      "end": 2.68,
+      "probability": 0.9982761144638062
+    },
+    {
+      "word": "tomorrow",
+      "start": 2.68,
+      "end": 2.96,
+      "probability": 0.9920011758804321
+    },
+    {
+      "word": "morning.",
+      "start": 2.96,
+      "end": 3.4,
+      "probability": 0.9953354001045227
+    },
+    {
+      "word": "I",
+      "start": 4.9,
+      "end": 5.26,
+      "probability": 0.915698230266571
+    },
+    {
+      "word": "can",
+      "start": 5.26,
+      "end": 5.38,
+      "probability": 0.9057179093360901
+    },
+    {
+      "word": "help",
+      "start": 5.38,
+      "end": 5.6,
+      "probability": 0.9986542463302612
+    },
+    {
+      "word": "cancel",
+      "start": 5.6,
+      "end": 6.1,
+      "probability": 0.9890005588531494
+    },
+    {
+      "word": "tomorrow",
+      "start": 6.1,
+      "end": 6.54,
+      "probability": 0.9814528226852417
+    },
+    {
+      "word": "morning's",
+      "start": 6.54,
+      "end": 7.12,
+      "probability": 0.9611761271953583
+    },
+    {
+      "word": "visit.",
+      "start": 7.12,
+      "end": 7.38,
+      "probability": 0.9980455636978149
+    },
+    {
+      "word": "I",
+      "start": 8.08,
+      "end": 8.18,
+      "probability": 0.9961430430412292
+    },
+    {
+      "word": "will",
+      "start": 8.18,
+      "end": 8.32,
+      "probability": 0.9973848462104797
+    },
+    {
+      "word": "verify",
+      "start": 8.32,
+      "end": 8.7,
+      "probability": 0.9985647797584534
+    },
+    {
+      "word": "the",
+      "start": 8.7,
+      "end": 8.94,
+      "probability": 0.9980757236480713
+    },
+    {
+      "word": "booking",
+      "start": 8.94,
+      "end": 9.18,
+      "probability": 0.9967792630195618
+    },
+    {
+      "word": "details",
+      "start": 9.18,
+      "end": 9.66,
+      "probability": 0.9995540976524353
+    },
+    {
+      "word": "and",
+      "start": 9.66,
+      "end": 10.12,
+      "probability": 0.876250684261322
+    },
+    {
+      "word": "reco",
+      "start": 10.12,
+      "end": 10.2,
+      "probability": 0.25794733688235283
+    },
+    {
+      "word": "-",
+      "start": 10.2,
+      "end": 10.2,
+      "probability": 0.4703313410282135
+    }
+  ],
+  "model": "small.en"
+}

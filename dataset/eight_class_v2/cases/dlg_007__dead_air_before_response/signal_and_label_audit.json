@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 15.25,
+    "rms": 0.030877,
+    "peak": 0.639648,
+    "asr_text": "Is there a follow-up slot available early on Friday? I can look for an early Friday follow-up slot. I will check the schedule and tell you which times can be booked.",
+    "measured_gap_sec": 5.0
+  }
+}

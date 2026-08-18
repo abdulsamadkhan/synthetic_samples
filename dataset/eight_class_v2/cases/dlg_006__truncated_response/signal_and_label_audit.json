@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.8459,
+    "duration_sec": 10.615,
+    "rms": 0.048396,
+    "peak": 0.655975,
+    "asr_text": "I was asked to return next month for another visit. I will review next month's follow-up openings once we find a convenient option.",
+    "retained_fraction": 0.6
+  }
+}

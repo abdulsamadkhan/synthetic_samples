@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.8636,
+    "duration_sec": 8.79,
+    "rms": 0.046427,
+    "peak": 0.645905,
+    "asr_text": "Could you change my morning visit to later in the afternoon? I will check for afternoon openings on the same date. If one works for you...",
+    "retained_fraction": 0.6
+  }
+}

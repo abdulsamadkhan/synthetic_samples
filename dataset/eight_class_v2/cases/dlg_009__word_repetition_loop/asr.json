@@ -1,0 +1,222 @@
+{
+  "text": "I need to move my Thursday appointment to a different day. I can help move your Thursday visit, visit, visit, visit, visit. I will review alternative dates and confirm the replacement slot before changing the schedule.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.8511881232261658
+    },
+    {
+      "word": "need",
+      "start": 0.38,
+      "end": 0.56,
+      "probability": 0.9741263389587402
+    },
+    {
+      "word": "to",
+      "start": 0.56,
+      "end": 0.84,
+      "probability": 0.9981984496116638
+    },
+    {
+      "word": "move",
+      "start": 0.84,
+      "end": 1.02,
+      "probability": 0.9973641037940979
+    },
+    {
+      "word": "my",
+      "start": 1.02,
+      "end": 1.34,
+      "probability": 0.9960325360298157
+    },
+    {
+      "word": "Thursday",
+      "start": 1.34,
+      "end": 1.84,
+      "probability": 0.9898432493209839
+    },
+    {
+      "word": "appointment",
+      "start": 1.84,
+      "end": 2.46,
+      "probability": 0.9947984218597412
+    },
+    {
+      "word": "to",
+      "start": 2.46,
+      "end": 3.46,
+      "probability": 0.8416566848754883
+    },
+    {
+      "word": "a",
+      "start": 3.46,
+      "end": 3.58,
+      "probability": 0.9984990358352661
+    },
+    {
+      "word": "different",
+      "start": 3.58,
+      "end": 3.84,
+      "probability": 0.9995096921920776
+    },
+    {
+      "word": "day.",
+      "start": 3.84,
+      "end": 4.22,
+      "probability": 0.9987616539001465
+    },
+    {
+      "word": "I",
+      "start": 6.1,
+      "end": 6.1,
+      "probability": 0.9451451897621155
+    },
+    {
+      "word": "can",
+      "start": 6.1,
+      "end": 6.22,
+      "probability": 0.9586279392242432
+    },
+    {
+      "word": "help",
+      "start": 6.22,
+      "end": 6.38,
+      "probability": 0.9925023317337036
+    },
+    {
+      "word": "move",
+      "start": 6.38,
+      "end": 6.58,
+      "probability": 0.9919680953025818
+    },
+    {
+      "word": "your",
+      "start": 6.58,
+      "end": 6.76,
+      "probability": 0.9953345656394958
+    },
+    {
+      "word": "Thursday",
+      "start": 6.76,
+      "end": 7.14,
+      "probability": 0.9974437952041626
+    },
+    {
+      "word": "visit,",
+      "start": 7.14,
+      "end": 7.52,
+      "probability": 0.9654091596603394
+    },
+    {
+      "word": "visit,",
+      "start": 7.82,
+      "end": 7.96,
+      "probability": 0.9864709973335266
+    },
+    {
+      "word": "visit,",
+      "start": 8.36,
+      "end": 8.54,
+      "probability": 0.9973610043525696
+    },
+    {
+      "word": "visit,",
+      "start": 8.92,
+      "end": 9.16,
+      "probability": 0.9951617121696472
+    },
+    {
+      "word": "visit.",
+      "start": 9.32,
+      "end": 9.58,
+      "probability": 0.9979000091552734
+    },
+    {
+      "word": "I",
+      "start": 10.18,
+      "end": 10.42,
+      "probability": 0.9982360601425171
+    },
+    {
+      "word": "will",
+      "start": 10.42,
+      "end": 10.56,
+      "probability": 0.9978679418563843
+    },
+    {
+      "word": "review",
+      "start": 10.56,
+      "end": 10.84,
+      "probability": 0.9981874823570251
+    },
+    {
+      "word": "alternative",
+      "start": 10.84,
+      "end": 11.28,
+      "probability": 0.9716776609420776
+    },
+    {
+      "word": "dates",
+      "start": 11.28,
+      "end": 11.7,
+      "probability": 0.9984230995178223
+    },
+    {
+      "word": "and",
+      "start": 11.7,
+      "end": 12.04,
+      "probability": 0.936775267124176
+    },
+    {
+      "word": "confirm",
+      "start": 12.04,
+      "end": 12.42,
+      "probability": 0.9979832172393799
+    },
+    {
+      "word": "the",
+      "start": 12.42,
+      "end": 12.62,
+      "probability": 0.9981321692466736
+    },
+    {
+      "word": "replacement",
+      "start": 12.62,
+      "end": 12.98,
+      "probability": 0.9973184466362
+    },
+    {
+      "word": "slot",
+      "start": 12.98,
+      "end": 13.44,
+      "probability": 0.9949912428855896
+    },
+    {
+      "word": "before",
+      "start": 13.44,
+      "end": 13.78,
+      "probability": 0.9907135963439941
+    },
+    {
+      "word": "changing",
+      "start": 13.78,
+      "end": 14.16,
+      "probability": 0.9991337656974792
+    },
+    {
+      "word": "the",
+      "start": 14.16,
+      "end": 14.4,
+      "probability": 0.9979749321937561
+    },
+    {
+      "word": "schedule.",
+      "start": 14.4,
+      "end": 14.68,
+      "probability": 0.998823344707489
+    }
+  ],
+  "model": "small.en"
+}

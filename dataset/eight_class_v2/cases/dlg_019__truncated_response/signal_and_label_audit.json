@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.848,
+    "duration_sec": 10.07,
+    "rms": 0.047206,
+    "peak": 0.663879,
+    "asr_text": "Is there anything available with the specialist before next month? No specialist openings remain before next month. I can review the earliest lathe...",
+    "retained_fraction": 0.6
+  }
+}

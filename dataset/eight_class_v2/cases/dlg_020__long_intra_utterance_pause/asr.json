@@ -1,0 +1,198 @@
+{
+  "text": "Can you find an evening appointment during the coming week? Evening visits are fully booked during the coming week. I can offer a daytime option or search evening availability the week after.",
+  "words": [
+    {
+      "word": "Can",
+      "start": 0.0,
+      "end": 0.5,
+      "probability": 0.7630242705345154
+    },
+    {
+      "word": "you",
+      "start": 0.5,
+      "end": 0.66,
+      "probability": 0.9953421354293823
+    },
+    {
+      "word": "find",
+      "start": 0.66,
+      "end": 0.98,
+      "probability": 0.9977893829345703
+    },
+    {
+      "word": "an",
+      "start": 0.98,
+      "end": 1.18,
+      "probability": 0.9934264421463013
+    },
+    {
+      "word": "evening",
+      "start": 1.18,
+      "end": 1.62,
+      "probability": 0.9816680550575256
+    },
+    {
+      "word": "appointment",
+      "start": 1.62,
+      "end": 2.1,
+      "probability": 0.9988547563552856
+    },
+    {
+      "word": "during",
+      "start": 2.1,
+      "end": 2.46,
+      "probability": 0.994587779045105
+    },
+    {
+      "word": "the",
+      "start": 2.46,
+      "end": 2.64,
+      "probability": 0.9988651275634766
+    },
+    {
+      "word": "coming",
+      "start": 2.64,
+      "end": 2.88,
+      "probability": 0.9977147579193115
+    },
+    {
+      "word": "week?",
+      "start": 2.88,
+      "end": 3.3,
+      "probability": 0.997989296913147
+    },
+    {
+      "word": "Evening",
+      "start": 5.32,
+      "end": 5.32,
+      "probability": 0.6897380948066711
+    },
+    {
+      "word": "visits",
+      "start": 5.32,
+      "end": 5.64,
+      "probability": 0.9875670671463013
+    },
+    {
+      "word": "are",
+      "start": 5.64,
+      "end": 5.96,
+      "probability": 0.9984550476074219
+    },
+    {
+      "word": "fully",
+      "start": 5.96,
+      "end": 6.26,
+      "probability": 0.9940391778945923
+    },
+    {
+      "word": "booked",
+      "start": 6.26,
+      "end": 6.58,
+      "probability": 0.9895622134208679
+    },
+    {
+      "word": "during",
+      "start": 6.58,
+      "end": 6.9,
+      "probability": 0.9938588738441467
+    },
+    {
+      "word": "the",
+      "start": 6.9,
+      "end": 7.1,
+      "probability": 0.9993231296539307
+    },
+    {
+      "word": "coming",
+      "start": 7.1,
+      "end": 7.34,
+      "probability": 0.9976887702941895
+    },
+    {
+      "word": "week.",
+      "start": 7.34,
+      "end": 7.7,
+      "probability": 0.9987855553627014
+    },
+    {
+      "word": "I",
+      "start": 11.44,
+      "end": 11.9,
+      "probability": 0.9925704598426819
+    },
+    {
+      "word": "can",
+      "start": 11.9,
+      "end": 12.02,
+      "probability": 0.9959386587142944
+    },
+    {
+      "word": "offer",
+      "start": 12.02,
+      "end": 12.24,
+      "probability": 0.997599184513092
+    },
+    {
+      "word": "a",
+      "start": 12.24,
+      "end": 12.46,
+      "probability": 0.997305154800415
+    },
+    {
+      "word": "daytime",
+      "start": 12.46,
+      "end": 12.82,
+      "probability": 0.6511932015419006
+    },
+    {
+      "word": "option",
+      "start": 12.82,
+      "end": 13.38,
+      "probability": 0.9972954392433167
+    },
+    {
+      "word": "or",
+      "start": 13.38,
+      "end": 13.72,
+      "probability": 0.8622269034385681
+    },
+    {
+      "word": "search",
+      "start": 13.72,
+      "end": 14.1,
+      "probability": 0.9866657853126526
+    },
+    {
+      "word": "evening",
+      "start": 14.1,
+      "end": 14.52,
+      "probability": 0.9658060669898987
+    },
+    {
+      "word": "availability",
+      "start": 14.52,
+      "end": 15.02,
+      "probability": 0.9991788268089294
+    },
+    {
+      "word": "the",
+      "start": 15.02,
+      "end": 15.38,
+      "probability": 0.9923187494277954
+    },
+    {
+      "word": "week",
+      "start": 15.38,
+      "end": 15.54,
+      "probability": 0.9983780384063721
+    },
+    {
+      "word": "after.",
+      "start": 15.54,
+      "end": 15.94,
+      "probability": 0.9991567134857178
+    }
+  ],
+  "model": "small.en"
+}

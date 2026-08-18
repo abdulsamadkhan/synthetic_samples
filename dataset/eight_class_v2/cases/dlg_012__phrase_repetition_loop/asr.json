@@ -1,0 +1,66 @@
+{
+  "text": "Can we move next Monday's visit to the following week?",
+  "words": [
+    {
+      "word": "Can",
+      "start": 0.0,
+      "end": 0.42,
+      "probability": 0.6626845002174377
+    },
+    {
+      "word": "we",
+      "start": 0.42,
+      "end": 0.62,
+      "probability": 0.9755978584289551
+    },
+    {
+      "word": "move",
+      "start": 0.62,
+      "end": 0.94,
+      "probability": 0.9894886612892151
+    },
+    {
+      "word": "next",
+      "start": 0.94,
+      "end": 1.48,
+      "probability": 0.9021105766296387
+    },
+    {
+      "word": "Monday's",
+      "start": 1.48,
+      "end": 2.22,
+      "probability": 0.9796091616153717
+    },
+    {
+      "word": "visit",
+      "start": 2.22,
+      "end": 2.5,
+      "probability": 0.9916292428970337
+    },
+    {
+      "word": "to",
+      "start": 2.5,
+      "end": 3.24,
+      "probability": 0.8847885727882385
+    },
+    {
+      "word": "the",
+      "start": 3.24,
+      "end": 3.36,
+      "probability": 0.9974517226219177
+    },
+    {
+      "word": "following",
+      "start": 3.36,
+      "end": 3.72,
+      "probability": 0.9978541731834412
+    },
+    {
+      "word": "week?",
+      "start": 3.72,
+      "end": 4.06,
+      "probability": 0.9962659478187561
+    }
+  ],
+  "model": "small.en"
+}

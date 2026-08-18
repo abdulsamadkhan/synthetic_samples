@@ -1,0 +1,66 @@
+{
+  "text": "Is there a follow-up slot available early on Friday?",
+  "words": [
+    {
+      "word": "Is",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.8838969469070435
+    },
+    {
+      "word": "there",
+      "start": 0.4,
+      "end": 0.54,
+      "probability": 0.9923551082611084
+    },
+    {
+      "word": "a",
+      "start": 0.54,
+      "end": 0.7,
+      "probability": 0.9982705116271973
+    },
+    {
+      "word": "follow",
+      "start": 0.7,
+      "end": 0.82,
+      "probability": 0.9844886064529419
+    },
+    {
+      "word": "-up",
+      "start": 0.82,
+      "end": 1.1,
+      "probability": 0.886770099401474
+    },
+    {
+      "word": "slot",
+      "start": 1.1,
+      "end": 1.42,
+      "probability": 0.9964642524719238
+    },
+    {
+      "word": "available",
+      "start": 1.42,
+      "end": 1.72,
+      "probability": 0.9853857755661011
+    },
+    {
+      "word": "early",
+      "start": 1.72,
+      "end": 2.24,
+      "probability": 0.996672511100769
+    },
+    {
+      "word": "on",
+      "start": 2.24,
+      "end": 2.5,
+      "probability": 0.9936434030532837
+    },
+    {
+      "word": "Friday?",
+      "start": 2.5,
+      "end": 2.82,
+      "probability": 0.9968134760856628
+    }
+  ],
+  "model": "small.en"
+}

@@ -1,0 +1,13 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 15.575,
+    "rms": 0.027914,
+    "peak": 0.540771,
+    "asr_text": "I no longer need my appointment at the end of this month. I will locate the booking at the end of this month. Once you confirm it, I can remove that visit from the schedule.",
+    "pause_duration_sec": 3.5,
+    "pause_zero_ratio": 1.0
+  }
+}

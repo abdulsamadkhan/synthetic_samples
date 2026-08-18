@@ -1,0 +1,198 @@
+{
+  "text": "I need a Monday morning slot, but the website shows none. The Monday morning schedule is currently full. I can search later that day or check the next available Monday for you.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.8184486627578735
+    },
+    {
+      "word": "need",
+      "start": 0.38,
+      "end": 0.56,
+      "probability": 0.9933237433433533
+    },
+    {
+      "word": "a",
+      "start": 0.56,
+      "end": 0.8,
+      "probability": 0.9950129389762878
+    },
+    {
+      "word": "Monday",
+      "start": 0.8,
+      "end": 1.18,
+      "probability": 0.9318336844444275
+    },
+    {
+      "word": "morning",
+      "start": 1.18,
+      "end": 1.48,
+      "probability": 0.9036630392074585
+    },
+    {
+      "word": "slot,",
+      "start": 1.48,
+      "end": 1.98,
+      "probability": 0.9981439113616943
+    },
+    {
+      "word": "but",
+      "start": 2.72,
+      "end": 3.2,
+      "probability": 0.9811193943023682
+    },
+    {
+      "word": "the",
+      "start": 3.2,
+      "end": 3.32,
+      "probability": 0.9955465793609619
+    },
+    {
+      "word": "website",
+      "start": 3.32,
+      "end": 3.76,
+      "probability": 0.9579696655273438
+    },
+    {
+      "word": "shows",
+      "start": 3.76,
+      "end": 4.32,
+      "probability": 0.995200514793396
+    },
+    {
+      "word": "none.",
+      "start": 4.32,
+      "end": 4.68,
+      "probability": 0.9915820956230164
+    },
+    {
+      "word": "The",
+      "start": 4.9,
+      "end": 4.9,
+      "probability": 0.8081830739974976
+    },
+    {
+      "word": "Monday",
+      "start": 4.9,
+      "end": 5.22,
+      "probability": 0.9840450286865234
+    },
+    {
+      "word": "morning",
+      "start": 5.22,
+      "end": 5.52,
+      "probability": 0.9782302379608154
+    },
+    {
+      "word": "schedule",
+      "start": 5.52,
+      "end": 5.94,
+      "probability": 0.9893156290054321
+    },
+    {
+      "word": "is",
+      "start": 5.94,
+      "end": 6.28,
+      "probability": 0.9977231621742249
+    },
+    {
+      "word": "currently",
+      "start": 6.28,
+      "end": 6.56,
+      "probability": 0.9979523420333862
+    },
+    {
+      "word": "full.",
+      "start": 6.56,
+      "end": 7.0,
+      "probability": 0.9962687492370605
+    },
+    {
+      "word": "I",
+      "start": 7.62,
+      "end": 7.68,
+      "probability": 0.9970529079437256
+    },
+    {
+      "word": "can",
+      "start": 7.68,
+      "end": 7.84,
+      "probability": 0.998375415802002
+    },
+    {
+      "word": "search",
+      "start": 7.84,
+      "end": 8.1,
+      "probability": 0.9959413409233093
+    },
+    {
+      "word": "later",
+      "start": 8.1,
+      "end": 8.42,
+      "probability": 0.9827451109886169
+    },
+    {
+      "word": "that",
+      "start": 8.42,
+      "end": 8.7,
+      "probability": 0.9950152039527893
+    },
+    {
+      "word": "day",
+      "start": 8.7,
+      "end": 9.0,
+      "probability": 0.9985890984535217
+    },
+    {
+      "word": "or",
+      "start": 9.0,
+      "end": 9.24,
+      "probability": 0.8926534056663513
+    },
+    {
+      "word": "check",
+      "start": 9.24,
+      "end": 9.48,
+      "probability": 0.9949570298194885
+    },
+    {
+      "word": "the",
+      "start": 9.48,
+      "end": 9.68,
+      "probability": 0.9941635727882385
+    },
+    {
+      "word": "next",
+      "start": 9.68,
+      "end": 9.92,
+      "probability": 0.9967407584190369
+    },
+    {
+      "word": "available",
+      "start": 9.92,
+      "end": 10.28,
+      "probability": 0.9927365779876709
+    },
+    {
+      "word": "Monday",
+      "start": 10.28,
+      "end": 10.72,
+      "probability": 0.9931941032409668
+    },
+    {
+      "word": "for",
+      "start": 10.72,
+      "end": 11.02,
+      "probability": 0.9978047013282776
+    },
+    {
+      "word": "you.",
+      "start": 11.02,
+      "end": 11.22,
+      "probability": 0.999503493309021
+    }
+  ],
+  "model": "small.en"
+}

@@ -1,0 +1,150 @@
+{
+  "text": "I was asked to return next month for another visit. I will review next month's follow-up openings once we find a convenient option.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.8691366314888
+    },
+    {
+      "word": "was",
+      "start": 0.4,
+      "end": 0.54,
+      "probability": 0.9740473628044128
+    },
+    {
+      "word": "asked",
+      "start": 0.54,
+      "end": 0.98,
+      "probability": 0.998276948928833
+    },
+    {
+      "word": "to",
+      "start": 0.98,
+      "end": 1.28,
+      "probability": 0.9991428852081299
+    },
+    {
+      "word": "return",
+      "start": 1.28,
+      "end": 1.74,
+      "probability": 0.9944257736206055
+    },
+    {
+      "word": "next",
+      "start": 1.74,
+      "end": 2.42,
+      "probability": 0.9034028053283691
+    },
+    {
+      "word": "month",
+      "start": 2.42,
+      "end": 2.84,
+      "probability": 0.9981189370155334
+    },
+    {
+      "word": "for",
+      "start": 2.84,
+      "end": 3.52,
+      "probability": 0.9667831063270569
+    },
+    {
+      "word": "another",
+      "start": 3.52,
+      "end": 3.8,
+      "probability": 0.9965715408325195
+    },
+    {
+      "word": "visit.",
+      "start": 3.8,
+      "end": 4.22,
+      "probability": 0.9968751668930054
+    },
+    {
+      "word": "I",
+      "start": 6.2,
+      "end": 6.2,
+      "probability": 0.9336844682693481
+    },
+    {
+      "word": "will",
+      "start": 6.2,
+      "end": 6.34,
+      "probability": 0.9956782460212708
+    },
+    {
+      "word": "review",
+      "start": 6.34,
+      "end": 6.6,
+      "probability": 0.9980068802833557
+    },
+    {
+      "word": "next",
+      "start": 6.6,
+      "end": 6.92,
+      "probability": 0.9922711849212646
+    },
+    {
+      "word": "month's",
+      "start": 6.92,
+      "end": 7.32,
+      "probability": 0.9673461616039276
+    },
+    {
+      "word": "follow",
+      "start": 7.32,
+      "end": 7.54,
+      "probability": 0.9818175435066223
+    },
+    {
+      "word": "-up",
+      "start": 7.54,
+      "end": 7.84,
+      "probability": 0.8230574727058411
+    },
+    {
+      "word": "openings",
+      "start": 7.84,
+      "end": 8.36,
+      "probability": 0.9904116988182068
+    },
+    {
+      "word": "once",
+      "start": 8.36,
+      "end": 9.1,
+      "probability": 0.6521244049072266
+    },
+    {
+      "word": "we",
+      "start": 9.1,
+      "end": 9.3,
+      "probability": 0.9986440539360046
+    },
+    {
+      "word": "find",
+      "start": 9.3,
+      "end": 9.52,
+      "probability": 0.9987607002258301
+    },
+    {
+      "word": "a",
+      "start": 9.52,
+      "end": 9.66,
+      "probability": 0.9960530996322632
+    },
+    {
+      "word": "convenient",
+      "start": 9.66,
+      "end": 10.06,
+      "probability": 0.9981250166893005
+    },
+    {
+      "word": "option.",
+      "start": 10.06,
+      "end": 10.42,
+      "probability": 0.9975321292877197
+    }
+  ],
+  "model": "small.en"
+}

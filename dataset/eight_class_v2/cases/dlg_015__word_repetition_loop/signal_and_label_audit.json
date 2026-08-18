@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 20.35,
+    "rms": 0.053276,
+    "peak": 0.722015,
+    "asr_text": "Could you cancel my upcoming consultation and leave it unbooked? I can cancel the upcoming consultation, consultation, consultation, consultation, consultation without choosing a replacement. I will confirm the correct reservation before finalizing your request.",
+    "asr_repeat_count": 6
+  }
+}

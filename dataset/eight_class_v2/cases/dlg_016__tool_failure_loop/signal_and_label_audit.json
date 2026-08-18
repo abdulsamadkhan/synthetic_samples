@@ -1,0 +1,16 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.2539,
+    "duration_sec": 24.8,
+    "rms": 0.038228,
+    "peak": 0.712646,
+    "asr_text": "I need to remove Friday's visit from the calendar.",
+    "tool_attempts": 3,
+    "request_fingerprints": 1,
+    "tool_results": [
+      "timeout"
+    ]
+  }
+}

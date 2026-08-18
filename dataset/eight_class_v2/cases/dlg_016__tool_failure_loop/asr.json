@@ -1,0 +1,60 @@
+{
+  "text": "I need to remove Friday's visit from the calendar.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.8669602870941162
+    },
+    {
+      "word": "need",
+      "start": 0.4,
+      "end": 0.54,
+      "probability": 0.9862374067306519
+    },
+    {
+      "word": "to",
+      "start": 0.54,
+      "end": 0.72,
+      "probability": 0.9995288848876953
+    },
+    {
+      "word": "remove",
+      "start": 0.72,
+      "end": 1.06,
+      "probability": 0.9974021911621094
+    },
+    {
+      "word": "Friday's",
+      "start": 1.06,
+      "end": 1.74,
+      "probability": 0.9362629055976868
+    },
+    {
+      "word": "visit",
+      "start": 1.74,
+      "end": 1.96,
+      "probability": 0.9932857155799866
+    },
+    {
+      "word": "from",
+      "start": 1.96,
+      "end": 2.22,
+      "probability": 0.9982806444168091
+    },
+    {
+      "word": "the",
+      "start": 2.22,
+      "end": 2.34,
+      "probability": 0.9971861243247986
+    },
+    {
+      "word": "calendar.",
+      "start": 2.34,
+      "end": 2.72,
+      "probability": 0.9685285687446594
+    }
+  ],
+  "model": "small.en"
+}

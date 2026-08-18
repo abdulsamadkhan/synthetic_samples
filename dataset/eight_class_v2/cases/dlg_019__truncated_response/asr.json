@@ -1,0 +1,144 @@
+{
+  "text": "Is there anything available with the specialist before next month? No specialist openings remain before next month. I can review the earliest lathe...",
+  "words": [
+    {
+      "word": "Is",
+      "start": 0.0,
+      "end": 0.42,
+      "probability": 0.8620874285697937
+    },
+    {
+      "word": "there",
+      "start": 0.42,
+      "end": 0.58,
+      "probability": 0.9967273473739624
+    },
+    {
+      "word": "anything",
+      "start": 0.58,
+      "end": 0.98,
+      "probability": 0.998700737953186
+    },
+    {
+      "word": "available",
+      "start": 0.98,
+      "end": 1.34,
+      "probability": 0.9971914887428284
+    },
+    {
+      "word": "with",
+      "start": 1.34,
+      "end": 1.7,
+      "probability": 0.9963239431381226
+    },
+    {
+      "word": "the",
+      "start": 1.7,
+      "end": 1.88,
+      "probability": 0.9561418294906616
+    },
+    {
+      "word": "specialist",
+      "start": 1.88,
+      "end": 2.32,
+      "probability": 0.7892166376113892
+    },
+    {
+      "word": "before",
+      "start": 2.32,
+      "end": 2.74,
+      "probability": 0.9974033236503601
+    },
+    {
+      "word": "next",
+      "start": 2.74,
+      "end": 3.08,
+      "probability": 0.9974045157432556
+    },
+    {
+      "word": "month?",
+      "start": 3.08,
+      "end": 3.4,
+      "probability": 0.9985489249229431
+    },
+    {
+      "word": "No",
+      "start": 5.12,
+      "end": 5.4,
+      "probability": 0.9086236357688904
+    },
+    {
+      "word": "specialist",
+      "start": 5.4,
+      "end": 5.92,
+      "probability": 0.9418113231658936
+    },
+    {
+      "word": "openings",
+      "start": 5.92,
+      "end": 6.46,
+      "probability": 0.9961239695549011
+    },
+    {
+      "word": "remain",
+      "start": 6.46,
+      "end": 6.96,
+      "probability": 0.9969520568847656
+    },
+    {
+      "word": "before",
+      "start": 6.96,
+      "end": 7.42,
+      "probability": 0.9988835453987122
+    },
+    {
+      "word": "next",
+      "start": 7.42,
+      "end": 7.74,
+      "probability": 0.998820960521698
+    },
+    {
+      "word": "month.",
+      "start": 7.74,
+      "end": 8.04,
+      "probability": 0.9991887211799622
+    },
+    {
+      "word": "I",
+      "start": 8.66,
+      "end": 8.72,
+      "probability": 0.9935917258262634
+    },
+    {
+      "word": "can",
+      "start": 8.72,
+      "end": 8.86,
+      "probability": 0.9995922446250916
+    },
+    {
+      "word": "review",
+      "start": 8.86,
+      "end": 9.12,
+      "probability": 0.9980008006095886
+    },
+    {
+      "word": "the",
+      "start": 9.12,
+      "end": 9.32,
+      "probability": 0.9965065121650696
+    },
+    {
+      "word": "earliest",
+      "start": 9.32,
+      "end": 9.76,
+      "probability": 0.9966933727264404
+    },
+    {
+      "word": "lathe...",
+      "start": 9.76,
+      "end": 10.04,
+      "probability": 0.2369017501672109
+    }
+  ],
+  "model": "small.en"
+}

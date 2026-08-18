@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 19.075,
+    "rms": 0.041325,
+    "peak": 0.536224,
+    "asr_text": "Are any late Friday appointments still available this week? There are no late Friday openings this week. I can check nearby dates or add your preferred time to the waiting list. There are no late Friday openings this week. I can check nearby dates or add your preferred time to the waiting list.",
+    "expected_duplicate_similarity": 1.0
+  }
+}

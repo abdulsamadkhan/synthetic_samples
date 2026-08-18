@@ -1,0 +1,11 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 13.15,
+    "rms": 0.036136,
+    "peak": 0.515106,
+    "asr_text": "Can you find an evening appointment during the coming week? Evening visits are fully booked during the coming week. I can offer a daytime option or search evening availability the week after."
+  }
+}

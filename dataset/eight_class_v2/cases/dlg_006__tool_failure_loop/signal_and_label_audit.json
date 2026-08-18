@@ -1,0 +1,16 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 25.875,
+    "rms": 0.05194,
+    "peak": 0.638611,
+    "asr_text": "I was asked to return next month for another visit. That appointment slot could not be confirmed. I will retry the same slot without changing the request. That appointment slot could not be confirmed. I will retry the same slot without changing the request. That appointment slot could not be confirmed. I will retry the same slot without changing the request.",
+    "tool_attempts": 3,
+    "request_fingerprints": 1,
+    "tool_results": [
+      "invalid_slot"
+    ]
+  }
+}

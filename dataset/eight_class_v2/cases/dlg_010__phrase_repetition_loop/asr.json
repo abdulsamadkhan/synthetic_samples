@@ -1,0 +1,336 @@
+{
+  "text": "Could you change my morning visit to later in the afternoon? I will check for afternoon openings on the same date. If one works for you, I can replace the current morning booking. I will check for afternoon openings on the same date. If one works for you, I can replace the current morning booking.",
+  "words": [
+    {
+      "word": "Could",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.8857836723327637
+    },
+    {
+      "word": "you",
+      "start": 0.38,
+      "end": 0.56,
+      "probability": 0.9937073588371277
+    },
+    {
+      "word": "change",
+      "start": 0.56,
+      "end": 0.92,
+      "probability": 0.9957976341247559
+    },
+    {
+      "word": "my",
+      "start": 0.92,
+      "end": 1.16,
+      "probability": 0.9910477995872498
+    },
+    {
+      "word": "morning",
+      "start": 1.16,
+      "end": 1.4,
+      "probability": 0.9898020625114441
+    },
+    {
+      "word": "visit",
+      "start": 1.4,
+      "end": 1.74,
+      "probability": 0.9949005246162415
+    },
+    {
+      "word": "to",
+      "start": 1.74,
+      "end": 1.96,
+      "probability": 0.9868053197860718
+    },
+    {
+      "word": "later",
+      "start": 1.96,
+      "end": 2.16,
+      "probability": 0.9542912840843201
+    },
+    {
+      "word": "in",
+      "start": 2.16,
+      "end": 2.38,
+      "probability": 0.994575023651123
+    },
+    {
+      "word": "the",
+      "start": 2.38,
+      "end": 2.48,
+      "probability": 0.9991002082824707
+    },
+    {
+      "word": "afternoon?",
+      "start": 2.48,
+      "end": 3.0,
+      "probability": 0.9984970092773438
+    },
+    {
+      "word": "I",
+      "start": 4.68,
+      "end": 4.94,
+      "probability": 0.8933342695236206
+    },
+    {
+      "word": "will",
+      "start": 4.94,
+      "end": 5.08,
+      "probability": 0.9965697526931763
+    },
+    {
+      "word": "check",
+      "start": 5.08,
+      "end": 5.34,
+      "probability": 0.9972321391105652
+    },
+    {
+      "word": "for",
+      "start": 5.34,
+      "end": 5.56,
+      "probability": 0.9987488985061646
+    },
+    {
+      "word": "afternoon",
+      "start": 5.56,
+      "end": 6.04,
+      "probability": 0.9932684302330017
+    },
+    {
+      "word": "openings",
+      "start": 6.04,
+      "end": 6.52,
+      "probability": 0.9945133924484253
+    },
+    {
+      "word": "on",
+      "start": 6.52,
+      "end": 6.82,
+      "probability": 0.9976407289505005
+    },
+    {
+      "word": "the",
+      "start": 6.82,
+      "end": 6.96,
+      "probability": 0.999472439289093
+    },
+    {
+      "word": "same",
+      "start": 6.96,
+      "end": 7.16,
+      "probability": 0.9998798370361328
+    },
+    {
+      "word": "date.",
+      "start": 7.16,
+      "end": 7.48,
+      "probability": 0.9950575828552246
+    },
+    {
+      "word": "If",
+      "start": 8.0,
+      "end": 8.14,
+      "probability": 0.9928461909294128
+    },
+    {
+      "word": "one",
+      "start": 8.14,
+      "end": 8.3,
+      "probability": 0.9978742599487305
+    },
+    {
+      "word": "works",
+      "start": 8.3,
+      "end": 8.52,
+      "probability": 0.9993776679039001
+    },
+    {
+      "word": "for",
+      "start": 8.52,
+      "end": 8.72,
+      "probability": 0.9994869232177734
+    },
+    {
+      "word": "you,",
+      "start": 8.72,
+      "end": 8.92,
+      "probability": 0.9996402263641357
+    },
+    {
+      "word": "I",
+      "start": 9.16,
+      "end": 9.36,
+      "probability": 0.9979609251022339
+    },
+    {
+      "word": "can",
+      "start": 9.36,
+      "end": 9.5,
+      "probability": 0.9992196559906006
+    },
+    {
+      "word": "replace",
+      "start": 9.5,
+      "end": 9.84,
+      "probability": 0.999539852142334
+    },
+    {
+      "word": "the",
+      "start": 9.84,
+      "end": 10.1,
+      "probability": 0.9986000657081604
+    },
+    {
+      "word": "current",
+      "start": 10.1,
+      "end": 10.4,
+      "probability": 0.9978565573692322
+    },
+    {
+      "word": "morning",
+      "start": 10.4,
+      "end": 10.76,
+      "probability": 0.9947667121887207
+    },
+    {
+      "word": "booking.",
+      "start": 10.76,
+      "end": 11.06,
+      "probability": 0.9976723790168762
+    },
+    {
+      "word": "I",
+      "start": 11.78,
+      "end": 11.9,
+      "probability": 0.9540320038795471
+    },
+    {
+      "word": "will",
+      "start": 11.9,
+      "end": 12.06,
+      "probability": 0.998985230922699
+    },
+    {
+      "word": "check",
+      "start": 12.06,
+      "end": 12.3,
+      "probability": 0.9992527365684509
+    },
+    {
+      "word": "for",
+      "start": 12.3,
+      "end": 12.52,
+      "probability": 0.9992536902427673
+    },
+    {
+      "word": "afternoon",
+      "start": 12.52,
+      "end": 13.0,
+      "probability": 0.9980201721191406
+    },
+    {
+      "word": "openings",
+      "start": 13.0,
+      "end": 13.48,
+      "probability": 0.9976866245269775
+    },
+    {
+      "word": "on",
+      "start": 13.48,
+      "end": 13.76,
+      "probability": 0.9987899661064148
+    },
+    {
+      "word": "the",
+      "start": 13.76,
+      "end": 13.88,
+      "probability": 0.9997019171714783
+    },
+    {
+      "word": "same",
+      "start": 13.88,
+      "end": 14.1,
+      "probability": 0.9998762607574463
+    },
+    {
+      "word": "date.",
+      "start": 14.1,
+      "end": 14.44,
+      "probability": 0.99569171667099
+    },
+    {
+      "word": "If",
+      "start": 14.94,
+      "end": 15.08,
+      "probability": 0.9963406920433044
+    },
+    {
+      "word": "one",
+      "start": 15.08,
+      "end": 15.26,
+      "probability": 0.9993416666984558
+    },
+    {
+      "word": "works",
+      "start": 15.26,
+      "end": 15.48,
+      "probability": 0.9995946288108826
+    },
+    {
+      "word": "for",
+      "start": 15.48,
+      "end": 15.68,
+      "probability": 0.9997321963310242
+    },
+    {
+      "word": "you,",
+      "start": 15.68,
+      "end": 15.9,
+      "probability": 0.9997919201850891
+    },
+    {
+      "word": "I",
+      "start": 16.1,
+      "end": 16.34,
+      "probability": 0.9991872906684875
+    },
+    {
+      "word": "can",
+      "start": 16.34,
+      "end": 16.48,
+      "probability": 0.9993898868560791
+    },
+    {
+      "word": "replace",
+      "start": 16.48,
+      "end": 16.82,
+      "probability": 0.9994705319404602
+    },
+    {
+      "word": "the",
+      "start": 16.82,
+      "end": 17.08,
+      "probability": 0.9991146922111511
+    },
+    {
+      "word": "current",
+      "start": 17.08,
+      "end": 17.34,
+      "probability": 0.9988460540771484
+    },
+    {
+      "word": "morning",
+      "start": 17.34,
+      "end": 17.62,
+      "probability": 0.9989687204360962
+    },
+    {
+      "word": "booking.",
+      "start": 17.62,
+      "end": 17.92,
+      "probability": 0.998607337474823
+    }
+  ],
+  "model": "small.en"
+}

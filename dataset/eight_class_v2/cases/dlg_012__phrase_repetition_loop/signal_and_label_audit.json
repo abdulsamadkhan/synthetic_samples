@@ -1,0 +1,14 @@
+{
+  "verdict": "flag",
+  "reasons": [
+    "phrase duplication evidence is insufficient"
+  ],
+  "evidence": {
+    "asr_similarity": 0.2994,
+    "duration_sec": 21.35,
+    "rms": 0.056705,
+    "peak": 0.697449,
+    "asr_text": "Can we move next Monday's visit to the following week?",
+    "expected_duplicate_similarity": 1.0
+  }
+}

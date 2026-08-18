@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 19.825,
+    "rms": 0.041574,
+    "peak": 0.55658,
+    "asr_text": "Please arrange my next routine check-in for two weeks from now. I will search for a routine follow-up in two weeks. I can then confirm the date and time that best match your request. I will search for a routine follow-up in two weeks. I can then confirm the date and time that best match your request.",
+    "expected_duplicate_similarity": 1.0
+  }
+}

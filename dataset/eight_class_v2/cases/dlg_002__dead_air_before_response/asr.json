@@ -1,0 +1,192 @@
+{
+  "text": "Could I schedule an initial consultation on a weekday morning? I will look for weekday morning consultations. After reviewing the schedule, I can confirm a suitable date, time, and clinic location.",
+  "words": [
+    {
+      "word": "Could",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.9423527121543884
+    },
+    {
+      "word": "I",
+      "start": 0.48,
+      "end": 0.62,
+      "probability": 0.993746280670166
+    },
+    {
+      "word": "schedule",
+      "start": 0.62,
+      "end": 1.1,
+      "probability": 0.9970839619636536
+    },
+    {
+      "word": "an",
+      "start": 1.1,
+      "end": 1.52,
+      "probability": 0.9834644794464111
+    },
+    {
+      "word": "initial",
+      "start": 1.52,
+      "end": 2.02,
+      "probability": 0.9534434676170349
+    },
+    {
+      "word": "consultation",
+      "start": 2.02,
+      "end": 2.72,
+      "probability": 0.9936063289642334
+    },
+    {
+      "word": "on",
+      "start": 2.72,
+      "end": 3.22,
+      "probability": 0.9959419369697571
+    },
+    {
+      "word": "a",
+      "start": 3.22,
+      "end": 3.34,
+      "probability": 0.9984351992607117
+    },
+    {
+      "word": "weekday",
+      "start": 3.34,
+      "end": 3.62,
+      "probability": 0.9943155646324158
+    },
+    {
+      "word": "morning?",
+      "start": 3.62,
+      "end": 4.04,
+      "probability": 0.9956961870193481
+    },
+    {
+      "word": "I",
+      "start": 9.82,
+      "end": 10.32,
+      "probability": 0.9270380735397339
+    },
+    {
+      "word": "will",
+      "start": 10.32,
+      "end": 10.44,
+      "probability": 0.9731103181838989
+    },
+    {
+      "word": "look",
+      "start": 10.44,
+      "end": 10.6,
+      "probability": 0.9979568719863892
+    },
+    {
+      "word": "for",
+      "start": 10.6,
+      "end": 10.82,
+      "probability": 0.9994444251060486
+    },
+    {
+      "word": "weekday",
+      "start": 10.82,
+      "end": 11.2,
+      "probability": 0.9831743836402893
+    },
+    {
+      "word": "morning",
+      "start": 11.2,
+      "end": 11.62,
+      "probability": 0.9726947546005249
+    },
+    {
+      "word": "consultations.",
+      "start": 11.62,
+      "end": 12.36,
+      "probability": 0.991070032119751
+    },
+    {
+      "word": "After",
+      "start": 13.22,
+      "end": 13.44,
+      "probability": 0.9965956807136536
+    },
+    {
+      "word": "reviewing",
+      "start": 13.44,
+      "end": 13.8,
+      "probability": 0.9981252551078796
+    },
+    {
+      "word": "the",
+      "start": 13.8,
+      "end": 14.06,
+      "probability": 0.9986512064933777
+    },
+    {
+      "word": "schedule,",
+      "start": 14.06,
+      "end": 14.38,
+      "probability": 0.9984855055809021
+    },
+    {
+      "word": "I",
+      "start": 14.72,
+      "end": 14.94,
+      "probability": 0.998288094997406
+    },
+    {
+      "word": "can",
+      "start": 14.94,
+      "end": 15.06,
+      "probability": 0.9988478422164917
+    },
+    {
+      "word": "confirm",
+      "start": 15.06,
+      "end": 15.42,
+      "probability": 0.9992185831069946
+    },
+    {
+      "word": "a",
+      "start": 15.42,
+      "end": 15.66,
+      "probability": 0.9989721775054932
+    },
+    {
+      "word": "suitable",
+      "start": 15.66,
+      "end": 15.96,
+      "probability": 0.9981586337089539
+    },
+    {
+      "word": "date,",
+      "start": 15.96,
+      "end": 16.42,
+      "probability": 0.9961431622505188
+    },
+    {
+      "word": "time,",
+      "start": 16.96,
+      "end": 17.1,
+      "probability": 0.9994687438011169
+    },
+    {
+      "word": "and",
+      "start": 17.38,
+      "end": 17.44,
+      "probability": 0.9984460473060608
+    },
+    {
+      "word": "clinic",
+      "start": 17.44,
+      "end": 17.7,
+      "probability": 0.9964820146560669
+    },
+    {
+      "word": "location.",
+      "start": 17.7,
+      "end": 18.3,
+      "probability": 0.9991223216056824
+    }
+  ],
+  "model": "small.en"
+}

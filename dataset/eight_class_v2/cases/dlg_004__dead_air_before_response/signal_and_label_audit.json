@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.9694,
+    "duration_sec": 17.625,
+    "rms": 0.033268,
+    "peak": 0.642487,
+    "asr_text": "Do you have a first-time appointment available after 3 o'clock? I will check the schedule for first-time visits after 3 o'clock. Then, I can offer the available choices and confirm your selection.",
+    "measured_gap_sec": 5.0
+  }
+}

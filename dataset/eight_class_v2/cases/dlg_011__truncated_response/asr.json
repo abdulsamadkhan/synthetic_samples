@@ -1,0 +1,168 @@
+{
+  "text": "My appointment conflicts with work, so I need another time. I can search for another time that avoids your work conflict. I will confirm the n-",
+  "words": [
+    {
+      "word": "My",
+      "start": 0.0,
+      "end": 0.54,
+      "probability": 0.6578301787376404
+    },
+    {
+      "word": "appointment",
+      "start": 0.54,
+      "end": 0.96,
+      "probability": 0.9930523633956909
+    },
+    {
+      "word": "conflicts",
+      "start": 0.96,
+      "end": 1.52,
+      "probability": 0.9970199465751648
+    },
+    {
+      "word": "with",
+      "start": 1.52,
+      "end": 1.78,
+      "probability": 0.9991381168365479
+    },
+    {
+      "word": "work,",
+      "start": 1.78,
+      "end": 2.06,
+      "probability": 0.997347354888916
+    },
+    {
+      "word": "so",
+      "start": 2.06,
+      "end": 2.6,
+      "probability": 0.9975652694702148
+    },
+    {
+      "word": "I",
+      "start": 2.6,
+      "end": 2.76,
+      "probability": 0.9905714988708496
+    },
+    {
+      "word": "need",
+      "start": 2.76,
+      "end": 2.98,
+      "probability": 0.9985622763633728
+    },
+    {
+      "word": "another",
+      "start": 2.98,
+      "end": 3.32,
+      "probability": 0.9984391331672668
+    },
+    {
+      "word": "time.",
+      "start": 3.32,
+      "end": 3.78,
+      "probability": 0.9994173049926758
+    },
+    {
+      "word": "I",
+      "start": 5.68,
+      "end": 5.68,
+      "probability": 0.9075832962989807
+    },
+    {
+      "word": "can",
+      "start": 5.68,
+      "end": 5.84,
+      "probability": 0.8862957954406738
+    },
+    {
+      "word": "search",
+      "start": 5.84,
+      "end": 6.12,
+      "probability": 0.9974731802940369
+    },
+    {
+      "word": "for",
+      "start": 6.12,
+      "end": 6.34,
+      "probability": 0.9986615180969238
+    },
+    {
+      "word": "another",
+      "start": 6.34,
+      "end": 6.6,
+      "probability": 0.9908859729766846
+    },
+    {
+      "word": "time",
+      "start": 6.6,
+      "end": 7.06,
+      "probability": 0.9990010857582092
+    },
+    {
+      "word": "that",
+      "start": 7.06,
+      "end": 7.5,
+      "probability": 0.9834755659103394
+    },
+    {
+      "word": "avoids",
+      "start": 7.5,
+      "end": 7.84,
+      "probability": 0.994424045085907
+    },
+    {
+      "word": "your",
+      "start": 7.84,
+      "end": 8.08,
+      "probability": 0.9962130784988403
+    },
+    {
+      "word": "work",
+      "start": 8.08,
+      "end": 8.3,
+      "probability": 0.9935427904129028
+    },
+    {
+      "word": "conflict.",
+      "start": 8.3,
+      "end": 8.86,
+      "probability": 0.9921941757202148
+    },
+    {
+      "word": "I",
+      "start": 9.56,
+      "end": 9.68,
+      "probability": 0.9867543578147888
+    },
+    {
+      "word": "will",
+      "start": 9.68,
+      "end": 9.82,
+      "probability": 0.9965094923973083
+    },
+    {
+      "word": "confirm",
+      "start": 9.82,
+      "end": 10.18,
+      "probability": 0.9947051405906677
+    },
+    {
+      "word": "the",
+      "start": 10.18,
+      "end": 10.42,
+      "probability": 0.8785198330879211
+    },
+    {
+      "word": "n",
+      "start": 10.42,
+      "end": 10.42,
+      "probability": 0.09308222681283951
+    },
+    {
+      "word": "-",
+      "start": 10.42,
+      "end": 10.42,
+      "probability": 0.5576511025428772
+    }
+  ],
+  "model": "small.en"
+}

@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 11.75,
+    "rms": 0.035103,
+    "peak": 0.49173,
+    "asr_text": "I need to move my Thursday appointment to a different day. I can help move your Thursday visit. I will review alternative dates and confirm the replacement slot before changing the schedule.",
+    "measured_overlap_sec": 1.0
+  }
+}

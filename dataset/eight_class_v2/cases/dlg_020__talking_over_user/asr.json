@@ -1,0 +1,198 @@
+{
+  "text": "Can you find an evening appointment during the coming week? Evening visits are fully booked during the coming week. I can offer a daytime option or search evening availability the week after.",
+  "words": [
+    {
+      "word": "Can",
+      "start": 0.0,
+      "end": 0.5,
+      "probability": 0.7163772583007812
+    },
+    {
+      "word": "you",
+      "start": 0.5,
+      "end": 0.64,
+      "probability": 0.9951314926147461
+    },
+    {
+      "word": "find",
+      "start": 0.64,
+      "end": 0.98,
+      "probability": 0.997400164604187
+    },
+    {
+      "word": "an",
+      "start": 0.98,
+      "end": 1.2,
+      "probability": 0.9919414520263672
+    },
+    {
+      "word": "evening",
+      "start": 1.2,
+      "end": 1.62,
+      "probability": 0.9833924174308777
+    },
+    {
+      "word": "appointment",
+      "start": 1.62,
+      "end": 2.08,
+      "probability": 0.9987307190895081
+    },
+    {
+      "word": "during",
+      "start": 2.08,
+      "end": 2.46,
+      "probability": 0.9878519773483276
+    },
+    {
+      "word": "the",
+      "start": 2.46,
+      "end": 2.64,
+      "probability": 0.9989882111549377
+    },
+    {
+      "word": "coming",
+      "start": 2.64,
+      "end": 2.88,
+      "probability": 0.9968103766441345
+    },
+    {
+      "word": "week?",
+      "start": 2.88,
+      "end": 3.22,
+      "probability": 0.9569276571273804
+    },
+    {
+      "word": "Evening",
+      "start": 3.64,
+      "end": 3.64,
+      "probability": 0.516398012638092
+    },
+    {
+      "word": "visits",
+      "start": 3.64,
+      "end": 3.94,
+      "probability": 0.9844059944152832
+    },
+    {
+      "word": "are",
+      "start": 3.94,
+      "end": 4.26,
+      "probability": 0.9978256821632385
+    },
+    {
+      "word": "fully",
+      "start": 4.26,
+      "end": 4.54,
+      "probability": 0.9934982061386108
+    },
+    {
+      "word": "booked",
+      "start": 4.54,
+      "end": 4.88,
+      "probability": 0.988861620426178
+    },
+    {
+      "word": "during",
+      "start": 4.88,
+      "end": 5.2,
+      "probability": 0.9875732064247131
+    },
+    {
+      "word": "the",
+      "start": 5.2,
+      "end": 5.38,
+      "probability": 0.999182403087616
+    },
+    {
+      "word": "coming",
+      "start": 5.38,
+      "end": 5.62,
+      "probability": 0.9981374740600586
+    },
+    {
+      "word": "week.",
+      "start": 5.62,
+      "end": 5.96,
+      "probability": 0.99847811460495
+    },
+    {
+      "word": "I",
+      "start": 6.64,
+      "end": 6.7,
+      "probability": 0.9974284768104553
+    },
+    {
+      "word": "can",
+      "start": 6.7,
+      "end": 6.82,
+      "probability": 0.9957558512687683
+    },
+    {
+      "word": "offer",
+      "start": 6.82,
+      "end": 7.04,
+      "probability": 0.9978398084640503
+    },
+    {
+      "word": "a",
+      "start": 7.04,
+      "end": 7.26,
+      "probability": 0.997535228729248
+    },
+    {
+      "word": "daytime",
+      "start": 7.26,
+      "end": 7.6,
+      "probability": 0.8144330978393555
+    },
+    {
+      "word": "option",
+      "start": 7.6,
+      "end": 8.16,
+      "probability": 0.9952527284622192
+    },
+    {
+      "word": "or",
+      "start": 8.16,
+      "end": 8.52,
+      "probability": 0.8702141642570496
+    },
+    {
+      "word": "search",
+      "start": 8.52,
+      "end": 8.9,
+      "probability": 0.9944186210632324
+    },
+    {
+      "word": "evening",
+      "start": 8.9,
+      "end": 9.32,
+      "probability": 0.9504067897796631
+    },
+    {
+      "word": "availability",
+      "start": 9.32,
+      "end": 9.8,
+      "probability": 0.9981786012649536
+    },
+    {
+      "word": "the",
+      "start": 9.8,
+      "end": 10.18,
+      "probability": 0.988519012928009
+    },
+    {
+      "word": "week",
+      "start": 10.18,
+      "end": 10.34,
+      "probability": 0.9976007342338562
+    },
+    {
+      "word": "after.",
+      "start": 10.34,
+      "end": 10.74,
+      "probability": 0.9988667964935303
+    }
+  ],
+  "model": "small.en"
+}

@@ -1,0 +1,210 @@
+{
+  "text": "Could you cancel my upcoming consultation and leave it unbooked? I can cancel the upcoming consultation, consultation, consultation, consultation, consultation without choosing a replacement. I will confirm the correct reservation before finalizing your request.",
+  "words": [
+    {
+      "word": "Could",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.8403035998344421
+    },
+    {
+      "word": "you",
+      "start": 0.38,
+      "end": 0.58,
+      "probability": 0.9953708052635193
+    },
+    {
+      "word": "cancel",
+      "start": 0.58,
+      "end": 1.04,
+      "probability": 0.995689332485199
+    },
+    {
+      "word": "my",
+      "start": 1.04,
+      "end": 1.6,
+      "probability": 0.9842198491096497
+    },
+    {
+      "word": "upcoming",
+      "start": 1.6,
+      "end": 2.14,
+      "probability": 0.9890589118003845
+    },
+    {
+      "word": "consultation",
+      "start": 2.14,
+      "end": 2.82,
+      "probability": 0.9788469672203064
+    },
+    {
+      "word": "and",
+      "start": 2.82,
+      "end": 4.16,
+      "probability": 0.7520465850830078
+    },
+    {
+      "word": "leave",
+      "start": 4.16,
+      "end": 4.4,
+      "probability": 0.9981484413146973
+    },
+    {
+      "word": "it",
+      "start": 4.4,
+      "end": 4.64,
+      "probability": 0.9980005621910095
+    },
+    {
+      "word": "unbooked?",
+      "start": 4.64,
+      "end": 5.62,
+      "probability": 0.9641754627227783
+    },
+    {
+      "word": "I",
+      "start": 6.92,
+      "end": 7.26,
+      "probability": 0.6124990582466125
+    },
+    {
+      "word": "can",
+      "start": 7.26,
+      "end": 7.42,
+      "probability": 0.9919769167900085
+    },
+    {
+      "word": "cancel",
+      "start": 7.42,
+      "end": 7.78,
+      "probability": 0.9983618855476379
+    },
+    {
+      "word": "the",
+      "start": 7.78,
+      "end": 7.96,
+      "probability": 0.9990367889404297
+    },
+    {
+      "word": "upcoming",
+      "start": 7.96,
+      "end": 8.38,
+      "probability": 0.9965169429779053
+    },
+    {
+      "word": "consultation,",
+      "start": 8.38,
+      "end": 9.14,
+      "probability": 0.9842883348464966
+    },
+    {
+      "word": "consultation,",
+      "start": 9.66,
+      "end": 10.1,
+      "probability": 0.9607123732566833
+    },
+    {
+      "word": "consultation,",
+      "start": 10.7,
+      "end": 11.22,
+      "probability": 0.9962288737297058
+    },
+    {
+      "word": "consultation,",
+      "start": 11.8,
+      "end": 12.32,
+      "probability": 0.9946371912956238
+    },
+    {
+      "word": "consultation",
+      "start": 12.98,
+      "end": 13.38,
+      "probability": 0.9899358153343201
+    },
+    {
+      "word": "without",
+      "start": 13.38,
+      "end": 14.06,
+      "probability": 0.6655675172805786
+    },
+    {
+      "word": "choosing",
+      "start": 14.06,
+      "end": 14.52,
+      "probability": 0.9976492524147034
+    },
+    {
+      "word": "a",
+      "start": 14.52,
+      "end": 14.72,
+      "probability": 0.9982768297195435
+    },
+    {
+      "word": "replacement.",
+      "start": 14.72,
+      "end": 15.14,
+      "probability": 0.9993789196014404
+    },
+    {
+      "word": "I",
+      "start": 15.9,
+      "end": 16.08,
+      "probability": 0.9977668523788452
+    },
+    {
+      "word": "will",
+      "start": 16.08,
+      "end": 16.24,
+      "probability": 0.998219907283783
+    },
+    {
+      "word": "confirm",
+      "start": 16.24,
+      "end": 16.6,
+      "probability": 0.9993056058883667
+    },
+    {
+      "word": "the",
+      "start": 16.6,
+      "end": 16.8,
+      "probability": 0.9989269375801086
+    },
+    {
+      "word": "correct",
+      "start": 16.8,
+      "end": 17.08,
+      "probability": 0.998247504234314
+    },
+    {
+      "word": "reservation",
+      "start": 17.08,
+      "end": 17.78,
+      "probability": 0.9937819838523865
+    },
+    {
+      "word": "before",
+      "start": 17.78,
+      "end": 18.18,
+      "probability": 0.9958997368812561
+    },
+    {
+      "word": "finalizing",
+      "start": 18.18,
+      "end": 18.88,
+      "probability": 0.9903593063354492
+    },
+    {
+      "word": "your",
+      "start": 18.88,
+      "end": 19.1,
+      "probability": 0.9981271624565125
+    },
+    {
+      "word": "request.",
+      "start": 19.1,
+      "end": 19.46,
+      "probability": 0.997560977935791
+    }
+  ],
+  "model": "small.en"
+}

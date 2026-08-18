@@ -1,0 +1,372 @@
+{
+  "text": "I was asked to return next month for another visit. That appointment slot could not be confirmed. I will retry the same slot without changing the request. That appointment slot could not be confirmed. I will retry the same slot without changing the request. That appointment slot could not be confirmed. I will retry the same slot without changing the request.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.8725237250328064
+    },
+    {
+      "word": "was",
+      "start": 0.4,
+      "end": 0.56,
+      "probability": 0.9964526891708374
+    },
+    {
+      "word": "asked",
+      "start": 0.56,
+      "end": 0.98,
+      "probability": 0.9980080723762512
+    },
+    {
+      "word": "to",
+      "start": 0.98,
+      "end": 1.28,
+      "probability": 0.9991626739501953
+    },
+    {
+      "word": "return",
+      "start": 1.28,
+      "end": 1.72,
+      "probability": 0.9949299693107605
+    },
+    {
+      "word": "next",
+      "start": 1.72,
+      "end": 2.4,
+      "probability": 0.8885523080825806
+    },
+    {
+      "word": "month",
+      "start": 2.4,
+      "end": 2.86,
+      "probability": 0.9982779026031494
+    },
+    {
+      "word": "for",
+      "start": 2.86,
+      "end": 3.52,
+      "probability": 0.9587426781654358
+    },
+    {
+      "word": "another",
+      "start": 3.52,
+      "end": 3.8,
+      "probability": 0.9973902106285095
+    },
+    {
+      "word": "visit.",
+      "start": 3.8,
+      "end": 4.24,
+      "probability": 0.9953345656394958
+    },
+    {
+      "word": "That",
+      "start": 6.26,
+      "end": 6.26,
+      "probability": 0.6587496399879456
+    },
+    {
+      "word": "appointment",
+      "start": 6.26,
+      "end": 6.62,
+      "probability": 0.9718655347824097
+    },
+    {
+      "word": "slot",
+      "start": 6.62,
+      "end": 6.94,
+      "probability": 0.9949996471405029
+    },
+    {
+      "word": "could",
+      "start": 6.94,
+      "end": 7.14,
+      "probability": 0.9961940050125122
+    },
+    {
+      "word": "not",
+      "start": 7.14,
+      "end": 7.32,
+      "probability": 0.9989166259765625
+    },
+    {
+      "word": "be",
+      "start": 7.32,
+      "end": 7.5,
+      "probability": 0.9991720914840698
+    },
+    {
+      "word": "confirmed.",
+      "start": 7.5,
+      "end": 7.92,
+      "probability": 0.9981665015220642
+    },
+    {
+      "word": "I",
+      "start": 8.44,
+      "end": 8.62,
+      "probability": 0.9937059283256531
+    },
+    {
+      "word": "will",
+      "start": 8.62,
+      "end": 8.74,
+      "probability": 0.9973650574684143
+    },
+    {
+      "word": "retry",
+      "start": 8.74,
+      "end": 9.1,
+      "probability": 0.9792095124721527
+    },
+    {
+      "word": "the",
+      "start": 9.1,
+      "end": 9.24,
+      "probability": 0.9987165927886963
+    },
+    {
+      "word": "same",
+      "start": 9.24,
+      "end": 9.5,
+      "probability": 0.9993877410888672
+    },
+    {
+      "word": "slot",
+      "start": 9.5,
+      "end": 9.86,
+      "probability": 0.9991841912269592
+    },
+    {
+      "word": "without",
+      "start": 9.86,
+      "end": 10.18,
+      "probability": 0.994703471660614
+    },
+    {
+      "word": "changing",
+      "start": 10.18,
+      "end": 10.64,
+      "probability": 0.9985225796699524
+    },
+    {
+      "word": "the",
+      "start": 10.64,
+      "end": 10.82,
+      "probability": 0.9982784986495972
+    },
+    {
+      "word": "request.",
+      "start": 10.82,
+      "end": 11.22,
+      "probability": 0.9981901049613953
+    },
+    {
+      "word": "That",
+      "start": 12.98,
+      "end": 13.16,
+      "probability": 0.877349853515625
+    },
+    {
+      "word": "appointment",
+      "start": 13.16,
+      "end": 13.5,
+      "probability": 0.9942301511764526
+    },
+    {
+      "word": "slot",
+      "start": 13.5,
+      "end": 13.88,
+      "probability": 0.9952805638313293
+    },
+    {
+      "word": "could",
+      "start": 13.88,
+      "end": 14.06,
+      "probability": 0.9972990155220032
+    },
+    {
+      "word": "not",
+      "start": 14.06,
+      "end": 14.22,
+      "probability": 0.9983657002449036
+    },
+    {
+      "word": "be",
+      "start": 14.22,
+      "end": 14.42,
+      "probability": 0.9991846680641174
+    },
+    {
+      "word": "confirmed.",
+      "start": 14.42,
+      "end": 14.82,
+      "probability": 0.9986036419868469
+    },
+    {
+      "word": "I",
+      "start": 15.38,
+      "end": 15.54,
+      "probability": 0.992883563041687
+    },
+    {
+      "word": "will",
+      "start": 15.54,
+      "end": 15.66,
+      "probability": 0.9990004897117615
+    },
+    {
+      "word": "retry",
+      "start": 15.66,
+      "end": 16.02,
+      "probability": 0.9976827204227448
+    },
+    {
+      "word": "the",
+      "start": 16.02,
+      "end": 16.18,
+      "probability": 0.9993404746055603
+    },
+    {
+      "word": "same",
+      "start": 16.18,
+      "end": 16.42,
+      "probability": 0.9995379447937012
+    },
+    {
+      "word": "slot",
+      "start": 16.42,
+      "end": 16.78,
+      "probability": 0.9990376234054565
+    },
+    {
+      "word": "without",
+      "start": 16.78,
+      "end": 17.1,
+      "probability": 0.9967861175537109
+    },
+    {
+      "word": "changing",
+      "start": 17.1,
+      "end": 17.52,
+      "probability": 0.9990022778511047
+    },
+    {
+      "word": "the",
+      "start": 17.52,
+      "end": 17.74,
+      "probability": 0.9994431138038635
+    },
+    {
+      "word": "request.",
+      "start": 17.74,
+      "end": 18.14,
+      "probability": 0.9994600415229797
+    },
+    {
+      "word": "That",
+      "start": 19.84,
+      "end": 20.1,
+      "probability": 0.9582514762878418
+    },
+    {
+      "word": "appointment",
+      "start": 20.1,
+      "end": 20.46,
+      "probability": 0.9955228567123413
+    },
+    {
+      "word": "slot",
+      "start": 20.46,
+      "end": 20.8,
+      "probability": 0.9943317174911499
+    },
+    {
+      "word": "could",
+      "start": 20.8,
+      "end": 20.98,
+      "probability": 0.9983868598937988
+    },
+    {
+      "word": "not",
+      "start": 20.98,
+      "end": 21.18,
+      "probability": 0.9990910291671753
+    },
+    {
+      "word": "be",
+      "start": 21.18,
+      "end": 21.36,
+      "probability": 0.9994398951530457
+    },
+    {
+      "word": "confirmed.",
+      "start": 21.36,
+      "end": 21.8,
+      "probability": 0.9991488456726074
+    },
+    {
+      "word": "I",
+      "start": 22.32,
+      "end": 22.48,
+      "probability": 0.9989160299301147
+    },
+    {
+      "word": "will",
+      "start": 22.48,
+      "end": 22.6,
+      "probability": 0.9992146492004395
+    },
+    {
+      "word": "retry",
+      "start": 22.6,
+      "end": 22.94,
+      "probability": 0.998163104057312
+    },
+    {
+      "word": "the",
+      "start": 22.94,
+      "end": 23.1,
+      "probability": 0.9995067119598389
+    },
+    {
+      "word": "same",
+      "start": 23.1,
+      "end": 23.34,
+      "probability": 0.9994646906852722
+    },
+    {
+      "word": "slot",
+      "start": 23.34,
+      "end": 23.7,
+      "probability": 0.9987609386444092
+    },
+    {
+      "word": "without",
+      "start": 23.7,
+      "end": 24.02,
+      "probability": 0.9981049299240112
+    },
+    {
+      "word": "changing",
+      "start": 24.02,
+      "end": 24.46,
+      "probability": 0.9991728663444519
+    },
+    {
+      "word": "the",
+      "start": 24.46,
+      "end": 24.66,
+      "probability": 0.9994332194328308
+    },
+    {
+      "word": "request.",
+      "start": 24.66,
+      "end": 25.04,
+      "probability": 0.9994489550590515
+    }
+  ],
+  "model": "small.en"
+}

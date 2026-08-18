@@ -1,0 +1,11 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 11.65,
+    "rms": 0.043977,
+    "peak": 0.693085,
+    "asr_text": "Could you change my morning visit to later in the afternoon? I will check for afternoon openings on the same date. If one works for you, I can replace the current morning booking."
+  }
+}

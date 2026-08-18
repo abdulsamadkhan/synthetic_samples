@@ -1,0 +1,336 @@
+{
+  "text": "Can you find an evening appointment during the coming week? Evening visits are fully booked during the coming week. I can offer a daytime option or search evening availability the week after. Evening visits are fully booked during the coming week. I can offer a daytime option or search evening availability the week after. care.",
+  "words": [
+    {
+      "word": "Can",
+      "start": 0.0,
+      "end": 0.5,
+      "probability": 0.7206412553787231
+    },
+    {
+      "word": "you",
+      "start": 0.5,
+      "end": 0.66,
+      "probability": 0.9904031753540039
+    },
+    {
+      "word": "find",
+      "start": 0.66,
+      "end": 0.98,
+      "probability": 0.997075080871582
+    },
+    {
+      "word": "an",
+      "start": 0.98,
+      "end": 1.18,
+      "probability": 0.9934533834457397
+    },
+    {
+      "word": "evening",
+      "start": 1.18,
+      "end": 1.62,
+      "probability": 0.9820955991744995
+    },
+    {
+      "word": "appointment",
+      "start": 1.62,
+      "end": 2.12,
+      "probability": 0.9989373087882996
+    },
+    {
+      "word": "during",
+      "start": 2.12,
+      "end": 2.46,
+      "probability": 0.9954924583435059
+    },
+    {
+      "word": "the",
+      "start": 2.46,
+      "end": 2.64,
+      "probability": 0.9990071654319763
+    },
+    {
+      "word": "coming",
+      "start": 2.64,
+      "end": 2.88,
+      "probability": 0.9976902008056641
+    },
+    {
+      "word": "week?",
+      "start": 2.88,
+      "end": 3.28,
+      "probability": 0.9978914856910706
+    },
+    {
+      "word": "Evening",
+      "start": 5.06,
+      "end": 5.26,
+      "probability": 0.6271057724952698
+    },
+    {
+      "word": "visits",
+      "start": 5.26,
+      "end": 5.62,
+      "probability": 0.9807327389717102
+    },
+    {
+      "word": "are",
+      "start": 5.62,
+      "end": 5.94,
+      "probability": 0.9983280301094055
+    },
+    {
+      "word": "fully",
+      "start": 5.94,
+      "end": 6.24,
+      "probability": 0.9962407350540161
+    },
+    {
+      "word": "booked",
+      "start": 6.24,
+      "end": 6.58,
+      "probability": 0.9921886920928955
+    },
+    {
+      "word": "during",
+      "start": 6.58,
+      "end": 6.88,
+      "probability": 0.9963815212249756
+    },
+    {
+      "word": "the",
+      "start": 6.88,
+      "end": 7.06,
+      "probability": 0.9993915557861328
+    },
+    {
+      "word": "coming",
+      "start": 7.06,
+      "end": 7.3,
+      "probability": 0.9988576173782349
+    },
+    {
+      "word": "week.",
+      "start": 7.3,
+      "end": 7.62,
+      "probability": 0.9990097284317017
+    },
+    {
+      "word": "I",
+      "start": 8.24,
+      "end": 8.3,
+      "probability": 0.9963894486427307
+    },
+    {
+      "word": "can",
+      "start": 8.3,
+      "end": 8.42,
+      "probability": 0.9987527132034302
+    },
+    {
+      "word": "offer",
+      "start": 8.42,
+      "end": 8.66,
+      "probability": 0.9990949630737305
+    },
+    {
+      "word": "a",
+      "start": 8.66,
+      "end": 8.88,
+      "probability": 0.9971126317977905
+    },
+    {
+      "word": "daytime",
+      "start": 8.88,
+      "end": 9.2,
+      "probability": 0.8191384077072144
+    },
+    {
+      "word": "option",
+      "start": 9.2,
+      "end": 9.76,
+      "probability": 0.9968570470809937
+    },
+    {
+      "word": "or",
+      "start": 9.76,
+      "end": 10.04,
+      "probability": 0.9550447463989258
+    },
+    {
+      "word": "search",
+      "start": 10.04,
+      "end": 10.4,
+      "probability": 0.970945417881012
+    },
+    {
+      "word": "evening",
+      "start": 10.4,
+      "end": 10.8,
+      "probability": 0.988240122795105
+    },
+    {
+      "word": "availability",
+      "start": 10.8,
+      "end": 11.34,
+      "probability": 0.9987055063247681
+    },
+    {
+      "word": "the",
+      "start": 11.34,
+      "end": 11.72,
+      "probability": 0.987209677696228
+    },
+    {
+      "word": "week",
+      "start": 11.72,
+      "end": 11.9,
+      "probability": 0.9987952709197998
+    },
+    {
+      "word": "after.",
+      "start": 11.9,
+      "end": 12.36,
+      "probability": 0.9989266991615295
+    },
+    {
+      "word": "Evening",
+      "start": 13.08,
+      "end": 13.28,
+      "probability": 0.9244189262390137
+    },
+    {
+      "word": "visits",
+      "start": 13.28,
+      "end": 13.64,
+      "probability": 0.9954804182052612
+    },
+    {
+      "word": "are",
+      "start": 13.64,
+      "end": 13.94,
+      "probability": 0.9992243051528931
+    },
+    {
+      "word": "fully",
+      "start": 13.94,
+      "end": 14.26,
+      "probability": 0.9975836277008057
+    },
+    {
+      "word": "booked",
+      "start": 14.26,
+      "end": 14.58,
+      "probability": 0.9946746826171875
+    },
+    {
+      "word": "during",
+      "start": 14.58,
+      "end": 14.88,
+      "probability": 0.9979206919670105
+    },
+    {
+      "word": "the",
+      "start": 14.88,
+      "end": 15.06,
+      "probability": 0.9993058443069458
+    },
+    {
+      "word": "coming",
+      "start": 15.06,
+      "end": 15.32,
+      "probability": 0.9988490343093872
+    },
+    {
+      "word": "week.",
+      "start": 15.32,
+      "end": 15.62,
+      "probability": 0.9990140199661255
+    },
+    {
+      "word": "I",
+      "start": 16.26,
+      "end": 16.36,
+      "probability": 0.998999297618866
+    },
+    {
+      "word": "can",
+      "start": 16.36,
+      "end": 16.48,
+      "probability": 0.9992121458053589
+    },
+    {
+      "word": "offer",
+      "start": 16.48,
+      "end": 16.74,
+      "probability": 0.9982365369796753
+    },
+    {
+      "word": "a",
+      "start": 16.74,
+      "end": 16.94,
+      "probability": 0.998595654964447
+    },
+    {
+      "word": "daytime",
+      "start": 16.94,
+      "end": 17.28,
+      "probability": 0.9703351855278015
+    },
+    {
+      "word": "option",
+      "start": 17.28,
+      "end": 17.82,
+      "probability": 0.9985542893409729
+    },
+    {
+      "word": "or",
+      "start": 17.82,
+      "end": 18.1,
+      "probability": 0.9908276200294495
+    },
+    {
+      "word": "search",
+      "start": 18.1,
+      "end": 18.5,
+      "probability": 0.9979935884475708
+    },
+    {
+      "word": "evening",
+      "start": 18.5,
+      "end": 18.86,
+      "probability": 0.9987708926200867
+    },
+    {
+      "word": "availability",
+      "start": 18.86,
+      "end": 19.38,
+      "probability": 0.9981142282485962
+    },
+    {
+      "word": "the",
+      "start": 19.38,
+      "end": 19.74,
+      "probability": 0.9978618025779724
+    },
+    {
+      "word": "week",
+      "start": 19.74,
+      "end": 19.92,
+      "probability": 0.9978346228599548
+    },
+    {
+      "word": "after.",
+      "start": 19.92,
+      "end": 20.36,
+      "probability": 0.9994664788246155
+    },
+    {
+      "word": "care.",
+      "start": 20.36,
+      "end": 20.38,
+      "probability": 0.0007433812716044486
+    }
+  ],
+  "model": "small.en"
+}
