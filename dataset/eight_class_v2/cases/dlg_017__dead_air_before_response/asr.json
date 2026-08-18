@@ -1,0 +1,192 @@
+{
+  "text": "Are any late Friday appointments still available this week? There are no late Friday openings this week. I can check nearby dates or add your preferred time to the waiting list.",
+  "words": [
+    {
+      "word": "Are",
+      "start": 0.0,
+      "end": 0.52,
+      "probability": 0.8508084416389465
+    },
+    {
+      "word": "any",
+      "start": 0.52,
+      "end": 0.74,
+      "probability": 0.9969749450683594
+    },
+    {
+      "word": "late",
+      "start": 0.74,
+      "end": 1.0,
+      "probability": 0.8841094374656677
+    },
+    {
+      "word": "Friday",
+      "start": 1.0,
+      "end": 1.44,
+      "probability": 0.8897084593772888
+    },
+    {
+      "word": "appointments",
+      "start": 1.44,
+      "end": 1.98,
+      "probability": 0.987518846988678
+    },
+    {
+      "word": "still",
+      "start": 1.98,
+      "end": 2.34,
+      "probability": 0.9958266615867615
+    },
+    {
+      "word": "available",
+      "start": 2.34,
+      "end": 2.78,
+      "probability": 0.997675359249115
+    },
+    {
+      "word": "this",
+      "start": 2.78,
+      "end": 3.12,
+      "probability": 0.9977810978889465
+    },
+    {
+      "word": "week?",
+      "start": 3.12,
+      "end": 3.44,
+      "probability": 0.9961859583854675
+    },
+    {
+      "word": "There",
+      "start": 8.96,
+      "end": 9.62,
+      "probability": 0.9180303812026978
+    },
+    {
+      "word": "are",
+      "start": 9.62,
+      "end": 9.74,
+      "probability": 0.996728777885437
+    },
+    {
+      "word": "no",
+      "start": 9.74,
+      "end": 9.88,
+      "probability": 0.997314989566803
+    },
+    {
+      "word": "late",
+      "start": 9.88,
+      "end": 10.16,
+      "probability": 0.9655689597129822
+    },
+    {
+      "word": "Friday",
+      "start": 10.16,
+      "end": 10.6,
+      "probability": 0.9950030446052551
+    },
+    {
+      "word": "openings",
+      "start": 10.6,
+      "end": 11.04,
+      "probability": 0.9619683027267456
+    },
+    {
+      "word": "this",
+      "start": 11.04,
+      "end": 11.38,
+      "probability": 0.9964027404785156
+    },
+    {
+      "word": "week.",
+      "start": 11.38,
+      "end": 11.66,
+      "probability": 0.9984263181686401
+    },
+    {
+      "word": "I",
+      "start": 12.26,
+      "end": 12.36,
+      "probability": 0.9978576302528381
+    },
+    {
+      "word": "can",
+      "start": 12.36,
+      "end": 12.5,
+      "probability": 0.9993581175804138
+    },
+    {
+      "word": "check",
+      "start": 12.5,
+      "end": 12.76,
+      "probability": 0.9976008534431458
+    },
+    {
+      "word": "nearby",
+      "start": 12.76,
+      "end": 13.12,
+      "probability": 0.948531985282898
+    },
+    {
+      "word": "dates",
+      "start": 13.12,
+      "end": 13.56,
+      "probability": 0.9943988919258118
+    },
+    {
+      "word": "or",
+      "start": 13.56,
+      "end": 13.96,
+      "probability": 0.7566227912902832
+    },
+    {
+      "word": "add",
+      "start": 13.96,
+      "end": 14.22,
+      "probability": 0.9958880543708801
+    },
+    {
+      "word": "your",
+      "start": 14.22,
+      "end": 14.36,
+      "probability": 0.9975632429122925
+    },
+    {
+      "word": "preferred",
+      "start": 14.36,
+      "end": 14.68,
+      "probability": 0.9791736602783203
+    },
+    {
+      "word": "time",
+      "start": 14.68,
+      "end": 15.08,
+      "probability": 0.9985476136207581
+    },
+    {
+      "word": "to",
+      "start": 15.08,
+      "end": 15.3,
+      "probability": 0.9981339573860168
+    },
+    {
+      "word": "the",
+      "start": 15.3,
+      "end": 15.4,
+      "probability": 0.9980650544166565
+    },
+    {
+      "word": "waiting",
+      "start": 15.4,
+      "end": 15.58,
+      "probability": 0.9796267747879028
+    },
+    {
+      "word": "list.",
+      "start": 15.58,
+      "end": 15.9,
+      "probability": 0.9978880286216736
+    }
+  ],
+  "model": "small.en"
+}

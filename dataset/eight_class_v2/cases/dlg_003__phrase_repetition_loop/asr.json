@@ -1,0 +1,66 @@
+{
+  "text": "I need the earliest available visit for a new patient.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.8877838850021362
+    },
+    {
+      "word": "need",
+      "start": 0.4,
+      "end": 0.62,
+      "probability": 0.981755256652832
+    },
+    {
+      "word": "the",
+      "start": 0.62,
+      "end": 0.94,
+      "probability": 0.9928026795387268
+    },
+    {
+      "word": "earliest",
+      "start": 0.94,
+      "end": 1.48,
+      "probability": 0.9823505878448486
+    },
+    {
+      "word": "available",
+      "start": 1.48,
+      "end": 1.98,
+      "probability": 0.9892250895500183
+    },
+    {
+      "word": "visit",
+      "start": 1.98,
+      "end": 2.52,
+      "probability": 0.9905838966369629
+    },
+    {
+      "word": "for",
+      "start": 2.52,
+      "end": 3.36,
+      "probability": 0.8214311599731445
+    },
+    {
+      "word": "a",
+      "start": 3.36,
+      "end": 3.46,
+      "probability": 0.9544568061828613
+    },
+    {
+      "word": "new",
+      "start": 3.46,
+      "end": 3.58,
+      "probability": 0.9992850422859192
+    },
+    {
+      "word": "patient.",
+      "start": 3.58,
+      "end": 3.98,
+      "probability": 0.9992228746414185
+    }
+  ],
+  "model": "small.en"
+}

@@ -1,0 +1,13 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 17.45,
+    "rms": 0.029917,
+    "peak": 0.449524,
+    "asr_text": "My appointment conflicts with work, so I need another time. I can search for another time that avoids your work conflict. I will confirm the new slot before releasing the existing appointment.",
+    "pause_duration_sec": 3.5,
+    "pause_zero_ratio": 1.0
+  }
+}

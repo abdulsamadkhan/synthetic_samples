@@ -1,0 +1,204 @@
+{
+  "text": "Could you change my morning visit to later in the afternoon? I will check for afternoon openings on the same date. If one works for you, I can replace the current morning booking.",
+  "words": [
+    {
+      "word": "Could",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.8983614444732666
+    },
+    {
+      "word": "you",
+      "start": 0.38,
+      "end": 0.56,
+      "probability": 0.9958090782165527
+    },
+    {
+      "word": "change",
+      "start": 0.56,
+      "end": 0.92,
+      "probability": 0.9966557025909424
+    },
+    {
+      "word": "my",
+      "start": 0.92,
+      "end": 1.16,
+      "probability": 0.9937260746955872
+    },
+    {
+      "word": "morning",
+      "start": 1.16,
+      "end": 1.4,
+      "probability": 0.9925367832183838
+    },
+    {
+      "word": "visit",
+      "start": 1.4,
+      "end": 1.74,
+      "probability": 0.9950230121612549
+    },
+    {
+      "word": "to",
+      "start": 1.74,
+      "end": 1.96,
+      "probability": 0.983237624168396
+    },
+    {
+      "word": "later",
+      "start": 1.96,
+      "end": 2.16,
+      "probability": 0.970367431640625
+    },
+    {
+      "word": "in",
+      "start": 2.16,
+      "end": 2.38,
+      "probability": 0.9950062036514282
+    },
+    {
+      "word": "the",
+      "start": 2.38,
+      "end": 2.48,
+      "probability": 0.9990599751472473
+    },
+    {
+      "word": "afternoon?",
+      "start": 2.48,
+      "end": 2.98,
+      "probability": 0.998433530330658
+    },
+    {
+      "word": "I",
+      "start": 4.56,
+      "end": 4.94,
+      "probability": 0.9488567113876343
+    },
+    {
+      "word": "will",
+      "start": 4.94,
+      "end": 5.08,
+      "probability": 0.9967879056930542
+    },
+    {
+      "word": "check",
+      "start": 5.08,
+      "end": 5.34,
+      "probability": 0.9989532232284546
+    },
+    {
+      "word": "for",
+      "start": 5.34,
+      "end": 5.56,
+      "probability": 0.9987492561340332
+    },
+    {
+      "word": "afternoon",
+      "start": 5.56,
+      "end": 6.04,
+      "probability": 0.9914557337760925
+    },
+    {
+      "word": "openings",
+      "start": 6.04,
+      "end": 6.52,
+      "probability": 0.9932001233100891
+    },
+    {
+      "word": "on",
+      "start": 6.52,
+      "end": 6.78,
+      "probability": 0.9974537491798401
+    },
+    {
+      "word": "the",
+      "start": 6.78,
+      "end": 6.92,
+      "probability": 0.9992608428001404
+    },
+    {
+      "word": "same",
+      "start": 6.92,
+      "end": 7.12,
+      "probability": 0.9998797178268433
+    },
+    {
+      "word": "date.",
+      "start": 7.12,
+      "end": 7.48,
+      "probability": 0.9951199293136597
+    },
+    {
+      "word": "If",
+      "start": 8.06,
+      "end": 8.18,
+      "probability": 0.9943428039550781
+    },
+    {
+      "word": "one",
+      "start": 8.18,
+      "end": 8.32,
+      "probability": 0.9987673759460449
+    },
+    {
+      "word": "works",
+      "start": 8.32,
+      "end": 8.52,
+      "probability": 0.9990070462226868
+    },
+    {
+      "word": "for",
+      "start": 8.52,
+      "end": 8.72,
+      "probability": 0.9992319345474243
+    },
+    {
+      "word": "you,",
+      "start": 8.72,
+      "end": 8.92,
+      "probability": 0.9996381998062134
+    },
+    {
+      "word": "I",
+      "start": 9.24,
+      "end": 9.38,
+      "probability": 0.9980183839797974
+    },
+    {
+      "word": "can",
+      "start": 9.38,
+      "end": 9.52,
+      "probability": 0.9992996454238892
+    },
+    {
+      "word": "replace",
+      "start": 9.52,
+      "end": 9.88,
+      "probability": 0.9995203018188477
+    },
+    {
+      "word": "the",
+      "start": 9.88,
+      "end": 10.12,
+      "probability": 0.9981302618980408
+    },
+    {
+      "word": "current",
+      "start": 10.12,
+      "end": 10.38,
+      "probability": 0.9982948899269104
+    },
+    {
+      "word": "morning",
+      "start": 10.38,
+      "end": 10.7,
+      "probability": 0.9973425269126892
+    },
+    {
+      "word": "booking.",
+      "start": 10.7,
+      "end": 10.92,
+      "probability": 0.997661828994751
+    }
+  ],
+  "model": "small.en"
+}

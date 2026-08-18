@@ -1,0 +1,204 @@
+{
+  "text": "Is there a follow-up slot available early on Friday? I can look for an early Friday follow-up slot. I will check the schedule and tell you which times can be booked.",
+  "words": [
+    {
+      "word": "Is",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.6710139513015747
+    },
+    {
+      "word": "there",
+      "start": 0.4,
+      "end": 0.52,
+      "probability": 0.9869988560676575
+    },
+    {
+      "word": "a",
+      "start": 0.52,
+      "end": 0.68,
+      "probability": 0.997369647026062
+    },
+    {
+      "word": "follow",
+      "start": 0.68,
+      "end": 0.84,
+      "probability": 0.9678869247436523
+    },
+    {
+      "word": "-up",
+      "start": 0.84,
+      "end": 1.1,
+      "probability": 0.8422382175922394
+    },
+    {
+      "word": "slot",
+      "start": 1.1,
+      "end": 1.4,
+      "probability": 0.9963024854660034
+    },
+    {
+      "word": "available",
+      "start": 1.4,
+      "end": 1.74,
+      "probability": 0.9805203080177307
+    },
+    {
+      "word": "early",
+      "start": 1.74,
+      "end": 2.22,
+      "probability": 0.9959976673126221
+    },
+    {
+      "word": "on",
+      "start": 2.22,
+      "end": 2.5,
+      "probability": 0.991138756275177
+    },
+    {
+      "word": "Friday?",
+      "start": 2.5,
+      "end": 2.78,
+      "probability": 0.990209698677063
+    },
+    {
+      "word": "I",
+      "start": 3.1,
+      "end": 3.1,
+      "probability": 0.9152330756187439
+    },
+    {
+      "word": "can",
+      "start": 3.1,
+      "end": 3.22,
+      "probability": 0.9653922319412231
+    },
+    {
+      "word": "look",
+      "start": 3.22,
+      "end": 3.36,
+      "probability": 0.9964578747749329
+    },
+    {
+      "word": "for",
+      "start": 3.36,
+      "end": 3.56,
+      "probability": 0.9986962676048279
+    },
+    {
+      "word": "an",
+      "start": 3.56,
+      "end": 3.66,
+      "probability": 0.9892277717590332
+    },
+    {
+      "word": "early",
+      "start": 3.66,
+      "end": 4.04,
+      "probability": 0.974952220916748
+    },
+    {
+      "word": "Friday",
+      "start": 4.04,
+      "end": 4.46,
+      "probability": 0.9876294136047363
+    },
+    {
+      "word": "follow",
+      "start": 4.46,
+      "end": 4.8,
+      "probability": 0.9918392300605774
+    },
+    {
+      "word": "-up",
+      "start": 4.8,
+      "end": 5.02,
+      "probability": 0.9643915593624115
+    },
+    {
+      "word": "slot.",
+      "start": 5.02,
+      "end": 5.32,
+      "probability": 0.9960687160491943
+    },
+    {
+      "word": "I",
+      "start": 5.92,
+      "end": 6.0,
+      "probability": 0.9970666766166687
+    },
+    {
+      "word": "will",
+      "start": 6.0,
+      "end": 6.1,
+      "probability": 0.9924173355102539
+    },
+    {
+      "word": "check",
+      "start": 6.1,
+      "end": 6.32,
+      "probability": 0.9981656670570374
+    },
+    {
+      "word": "the",
+      "start": 6.32,
+      "end": 6.52,
+      "probability": 0.9974193572998047
+    },
+    {
+      "word": "schedule",
+      "start": 6.52,
+      "end": 6.8,
+      "probability": 0.9975919723510742
+    },
+    {
+      "word": "and",
+      "start": 6.8,
+      "end": 7.18,
+      "probability": 0.9314078092575073
+    },
+    {
+      "word": "tell",
+      "start": 7.18,
+      "end": 7.38,
+      "probability": 0.9969344139099121
+    },
+    {
+      "word": "you",
+      "start": 7.38,
+      "end": 7.58,
+      "probability": 0.9980810880661011
+    },
+    {
+      "word": "which",
+      "start": 7.58,
+      "end": 7.74,
+      "probability": 0.9930723309516907
+    },
+    {
+      "word": "times",
+      "start": 7.74,
+      "end": 8.04,
+      "probability": 0.9742986559867859
+    },
+    {
+      "word": "can",
+      "start": 8.04,
+      "end": 8.3,
+      "probability": 0.994367778301239
+    },
+    {
+      "word": "be",
+      "start": 8.3,
+      "end": 8.42,
+      "probability": 0.9987075328826904
+    },
+    {
+      "word": "booked.",
+      "start": 8.42,
+      "end": 8.64,
+      "probability": 0.995824933052063
+    }
+  ],
+  "model": "small.en"
+}

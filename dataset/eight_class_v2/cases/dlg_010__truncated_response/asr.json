@@ -1,0 +1,162 @@
+{
+  "text": "Could you change my morning visit to later in the afternoon? I will check for afternoon openings on the same date. If one works for you...",
+  "words": [
+    {
+      "word": "Could",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.9099653363227844
+    },
+    {
+      "word": "you",
+      "start": 0.38,
+      "end": 0.56,
+      "probability": 0.9960619807243347
+    },
+    {
+      "word": "change",
+      "start": 0.56,
+      "end": 0.92,
+      "probability": 0.9964673519134521
+    },
+    {
+      "word": "my",
+      "start": 0.92,
+      "end": 1.14,
+      "probability": 0.9964738488197327
+    },
+    {
+      "word": "morning",
+      "start": 1.14,
+      "end": 1.4,
+      "probability": 0.9944308400154114
+    },
+    {
+      "word": "visit",
+      "start": 1.4,
+      "end": 1.74,
+      "probability": 0.9954540729522705
+    },
+    {
+      "word": "to",
+      "start": 1.74,
+      "end": 1.96,
+      "probability": 0.9832077026367188
+    },
+    {
+      "word": "later",
+      "start": 1.96,
+      "end": 2.16,
+      "probability": 0.9743044376373291
+    },
+    {
+      "word": "in",
+      "start": 2.16,
+      "end": 2.38,
+      "probability": 0.9951223731040955
+    },
+    {
+      "word": "the",
+      "start": 2.38,
+      "end": 2.48,
+      "probability": 0.9990573525428772
+    },
+    {
+      "word": "afternoon?",
+      "start": 2.48,
+      "end": 3.0,
+      "probability": 0.9985874891281128
+    },
+    {
+      "word": "I",
+      "start": 4.56,
+      "end": 4.94,
+      "probability": 0.9665051102638245
+    },
+    {
+      "word": "will",
+      "start": 4.94,
+      "end": 5.08,
+      "probability": 0.9960411787033081
+    },
+    {
+      "word": "check",
+      "start": 5.08,
+      "end": 5.34,
+      "probability": 0.9987611770629883
+    },
+    {
+      "word": "for",
+      "start": 5.34,
+      "end": 5.56,
+      "probability": 0.9987450838088989
+    },
+    {
+      "word": "afternoon",
+      "start": 5.56,
+      "end": 6.04,
+      "probability": 0.9895849823951721
+    },
+    {
+      "word": "openings",
+      "start": 6.04,
+      "end": 6.52,
+      "probability": 0.9929452538490295
+    },
+    {
+      "word": "on",
+      "start": 6.52,
+      "end": 6.78,
+      "probability": 0.9973356127738953
+    },
+    {
+      "word": "the",
+      "start": 6.78,
+      "end": 6.92,
+      "probability": 0.9991697072982788
+    },
+    {
+      "word": "same",
+      "start": 6.92,
+      "end": 7.12,
+      "probability": 0.9998897314071655
+    },
+    {
+      "word": "date.",
+      "start": 7.12,
+      "end": 7.5,
+      "probability": 0.9928109049797058
+    },
+    {
+      "word": "If",
+      "start": 8.08,
+      "end": 8.18,
+      "probability": 0.9890806674957275
+    },
+    {
+      "word": "one",
+      "start": 8.18,
+      "end": 8.32,
+      "probability": 0.9975401163101196
+    },
+    {
+      "word": "works",
+      "start": 8.32,
+      "end": 8.52,
+      "probability": 0.997541069984436
+    },
+    {
+      "word": "for",
+      "start": 8.52,
+      "end": 8.76,
+      "probability": 0.9855847954750061
+    },
+    {
+      "word": "you...",
+      "start": 8.76,
+      "end": 8.76,
+      "probability": 0.5579716265201569
+    }
+  ],
+  "model": "small.en"
+}

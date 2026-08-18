@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.8118,
+    "duration_sec": 9.905,
+    "rms": 0.044354,
+    "peak": 0.642487,
+    "asr_text": "Do you have a first-time appointment available after 3 o'clock? I will check the schedule for first-time visits after 3 o'clock. Then, I can al-",
+    "retained_fraction": 0.6
+  }
+}

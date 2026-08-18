@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.8765,
+    "duration_sec": 11.05,
+    "rms": 0.037412,
+    "peak": 0.606262,
+    "asr_text": "Could I schedule an initial consultation on a weekday morning? I will look for weekday morning consultations. After reviewing the schedule, I can confre-",
+    "retained_fraction": 0.6
+  }
+}

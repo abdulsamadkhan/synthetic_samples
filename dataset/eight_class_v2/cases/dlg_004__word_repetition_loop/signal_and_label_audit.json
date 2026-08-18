@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.9741,
+    "duration_sec": 15.975,
+    "rms": 0.043792,
+    "peak": 0.642487,
+    "asr_text": "Do you have a first-time appointment available after 3 o'clock? I will check the schedule, schedule, schedule, schedule, schedule for first-time visits after 3 o'clock. Then I can offer the available choices and confirm your selection.",
+    "asr_repeat_count": 5
+  }
+}

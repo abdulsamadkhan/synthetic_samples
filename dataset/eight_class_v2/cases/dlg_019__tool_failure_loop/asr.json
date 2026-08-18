@@ -1,0 +1,66 @@
+{
+  "text": "Is there anything available with the specialist before next month?",
+  "words": [
+    {
+      "word": "Is",
+      "start": 0.0,
+      "end": 0.42,
+      "probability": 0.8640256524085999
+    },
+    {
+      "word": "there",
+      "start": 0.42,
+      "end": 0.58,
+      "probability": 0.9963899254798889
+    },
+    {
+      "word": "anything",
+      "start": 0.58,
+      "end": 0.98,
+      "probability": 0.9982158541679382
+    },
+    {
+      "word": "available",
+      "start": 0.98,
+      "end": 1.34,
+      "probability": 0.9970943927764893
+    },
+    {
+      "word": "with",
+      "start": 1.34,
+      "end": 1.7,
+      "probability": 0.9969197511672974
+    },
+    {
+      "word": "the",
+      "start": 1.7,
+      "end": 1.88,
+      "probability": 0.9803953766822815
+    },
+    {
+      "word": "specialist",
+      "start": 1.88,
+      "end": 2.32,
+      "probability": 0.7903749942779541
+    },
+    {
+      "word": "before",
+      "start": 2.32,
+      "end": 2.74,
+      "probability": 0.9965270161628723
+    },
+    {
+      "word": "next",
+      "start": 2.74,
+      "end": 3.08,
+      "probability": 0.9971569776535034
+    },
+    {
+      "word": "month?",
+      "start": 3.08,
+      "end": 3.42,
+      "probability": 0.9990548491477966
+    }
+  ],
+  "model": "small.en"
+}

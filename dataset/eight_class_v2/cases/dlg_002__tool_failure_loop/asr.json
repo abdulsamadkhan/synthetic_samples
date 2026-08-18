@@ -1,0 +1,318 @@
+{
+  "text": "Could I schedule an initial consultation on a weekday morning? The scheduling service returned an error. I will submit the same request again now. The scheduling service returned an error. I will submit the same request again now. The scheduling service returned an error. I will submit the same request again now.",
+  "words": [
+    {
+      "word": "Could",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.9437187910079956
+    },
+    {
+      "word": "I",
+      "start": 0.48,
+      "end": 0.62,
+      "probability": 0.9944784641265869
+    },
+    {
+      "word": "schedule",
+      "start": 0.62,
+      "end": 1.12,
+      "probability": 0.9981478452682495
+    },
+    {
+      "word": "an",
+      "start": 1.12,
+      "end": 1.52,
+      "probability": 0.9851587414741516
+    },
+    {
+      "word": "initial",
+      "start": 1.52,
+      "end": 2.02,
+      "probability": 0.9690665006637573
+    },
+    {
+      "word": "consultation",
+      "start": 2.02,
+      "end": 2.72,
+      "probability": 0.9933079481124878
+    },
+    {
+      "word": "on",
+      "start": 2.72,
+      "end": 3.22,
+      "probability": 0.9948280453681946
+    },
+    {
+      "word": "a",
+      "start": 3.22,
+      "end": 3.34,
+      "probability": 0.9986961483955383
+    },
+    {
+      "word": "weekday",
+      "start": 3.34,
+      "end": 3.68,
+      "probability": 0.9956631064414978
+    },
+    {
+      "word": "morning?",
+      "start": 3.68,
+      "end": 4.08,
+      "probability": 0.9974361062049866
+    },
+    {
+      "word": "The",
+      "start": 6.0,
+      "end": 6.0,
+      "probability": 0.9014857411384583
+    },
+    {
+      "word": "scheduling",
+      "start": 6.0,
+      "end": 6.36,
+      "probability": 0.9275697469711304
+    },
+    {
+      "word": "service",
+      "start": 6.36,
+      "end": 6.88,
+      "probability": 0.9965914487838745
+    },
+    {
+      "word": "returned",
+      "start": 6.88,
+      "end": 7.44,
+      "probability": 0.9967269897460938
+    },
+    {
+      "word": "an",
+      "start": 7.44,
+      "end": 7.66,
+      "probability": 0.9874775409698486
+    },
+    {
+      "word": "error.",
+      "start": 7.66,
+      "end": 7.92,
+      "probability": 0.9960143566131592
+    },
+    {
+      "word": "I",
+      "start": 8.6,
+      "end": 8.68,
+      "probability": 0.9503533244132996
+    },
+    {
+      "word": "will",
+      "start": 8.68,
+      "end": 8.82,
+      "probability": 0.9977881908416748
+    },
+    {
+      "word": "submit",
+      "start": 8.82,
+      "end": 9.08,
+      "probability": 0.9992882609367371
+    },
+    {
+      "word": "the",
+      "start": 9.08,
+      "end": 9.3,
+      "probability": 0.9992401599884033
+    },
+    {
+      "word": "same",
+      "start": 9.3,
+      "end": 9.56,
+      "probability": 0.9996846914291382
+    },
+    {
+      "word": "request",
+      "start": 9.56,
+      "end": 9.96,
+      "probability": 0.9980031847953796
+    },
+    {
+      "word": "again",
+      "start": 9.96,
+      "end": 10.3,
+      "probability": 0.9980389475822449
+    },
+    {
+      "word": "now.",
+      "start": 10.3,
+      "end": 10.74,
+      "probability": 0.959347665309906
+    },
+    {
+      "word": "The",
+      "start": 12.44,
+      "end": 12.5,
+      "probability": 0.9566606283187866
+    },
+    {
+      "word": "scheduling",
+      "start": 12.5,
+      "end": 12.88,
+      "probability": 0.997098445892334
+    },
+    {
+      "word": "service",
+      "start": 12.88,
+      "end": 13.4,
+      "probability": 0.998372495174408
+    },
+    {
+      "word": "returned",
+      "start": 13.4,
+      "end": 13.94,
+      "probability": 0.9982728958129883
+    },
+    {
+      "word": "an",
+      "start": 13.94,
+      "end": 14.18,
+      "probability": 0.9967053532600403
+    },
+    {
+      "word": "error.",
+      "start": 14.18,
+      "end": 14.44,
+      "probability": 0.9991070628166199
+    },
+    {
+      "word": "I",
+      "start": 15.02,
+      "end": 15.2,
+      "probability": 0.9949053525924683
+    },
+    {
+      "word": "will",
+      "start": 15.2,
+      "end": 15.32,
+      "probability": 0.9987612962722778
+    },
+    {
+      "word": "submit",
+      "start": 15.32,
+      "end": 15.56,
+      "probability": 0.9990230798721313
+    },
+    {
+      "word": "the",
+      "start": 15.56,
+      "end": 15.82,
+      "probability": 0.9995611310005188
+    },
+    {
+      "word": "same",
+      "start": 15.82,
+      "end": 16.06,
+      "probability": 0.9996697902679443
+    },
+    {
+      "word": "request",
+      "start": 16.06,
+      "end": 16.46,
+      "probability": 0.9991388320922852
+    },
+    {
+      "word": "again",
+      "start": 16.46,
+      "end": 16.84,
+      "probability": 0.9989818930625916
+    },
+    {
+      "word": "now.",
+      "start": 16.84,
+      "end": 17.28,
+      "probability": 0.9873840808868408
+    },
+    {
+      "word": "The",
+      "start": 18.4,
+      "end": 19.04,
+      "probability": 0.9931057095527649
+    },
+    {
+      "word": "scheduling",
+      "start": 19.04,
+      "end": 19.4,
+      "probability": 0.9988657236099243
+    },
+    {
+      "word": "service",
+      "start": 19.4,
+      "end": 19.96,
+      "probability": 0.9992017149925232
+    },
+    {
+      "word": "returned",
+      "start": 19.96,
+      "end": 20.48,
+      "probability": 0.9988663196563721
+    },
+    {
+      "word": "an",
+      "start": 20.48,
+      "end": 20.7,
+      "probability": 0.9979503750801086
+    },
+    {
+      "word": "error.",
+      "start": 20.7,
+      "end": 21.0,
+      "probability": 0.9995360374450684
+    },
+    {
+      "word": "I",
+      "start": 21.52,
+      "end": 21.74,
+      "probability": 0.9988937973976135
+    },
+    {
+      "word": "will",
+      "start": 21.74,
+      "end": 21.86,
+      "probability": 0.999213695526123
+    },
+    {
+      "word": "submit",
+      "start": 21.86,
+      "end": 22.14,
+      "probability": 0.9987813830375671
+    },
+    {
+      "word": "the",
+      "start": 22.14,
+      "end": 22.34,
+      "probability": 0.9996547698974609
+    },
+    {
+      "word": "same",
+      "start": 22.34,
+      "end": 22.6,
+      "probability": 0.9994457364082336
+    },
+    {
+      "word": "request",
+      "start": 22.6,
+      "end": 23.0,
+      "probability": 0.999240517616272
+    },
+    {
+      "word": "again",
+      "start": 23.0,
+      "end": 23.38,
+      "probability": 0.9991605281829834
+    },
+    {
+      "word": "now.",
+      "start": 23.38,
+      "end": 23.8,
+      "probability": 0.992731511592865
+    }
+  ],
+  "model": "small.en"
+}

@@ -1,0 +1,156 @@
+{
+  "text": "Could you cancel my upcoming consultation and leave it unbooked? I can cancel the upcoming consultation without choosing a replacement. I will confirm that-",
+  "words": [
+    {
+      "word": "Could",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.8017343282699585
+    },
+    {
+      "word": "you",
+      "start": 0.38,
+      "end": 0.58,
+      "probability": 0.9943722486495972
+    },
+    {
+      "word": "cancel",
+      "start": 0.58,
+      "end": 1.04,
+      "probability": 0.994851291179657
+    },
+    {
+      "word": "my",
+      "start": 1.04,
+      "end": 1.6,
+      "probability": 0.9807434678077698
+    },
+    {
+      "word": "upcoming",
+      "start": 1.6,
+      "end": 2.12,
+      "probability": 0.9871045351028442
+    },
+    {
+      "word": "consultation",
+      "start": 2.12,
+      "end": 2.82,
+      "probability": 0.9840048551559448
+    },
+    {
+      "word": "and",
+      "start": 2.82,
+      "end": 4.16,
+      "probability": 0.7615377306938171
+    },
+    {
+      "word": "leave",
+      "start": 4.16,
+      "end": 4.4,
+      "probability": 0.9976557493209839
+    },
+    {
+      "word": "it",
+      "start": 4.4,
+      "end": 4.64,
+      "probability": 0.9979168772697449
+    },
+    {
+      "word": "unbooked?",
+      "start": 4.64,
+      "end": 5.62,
+      "probability": 0.9637455542882284
+    },
+    {
+      "word": "I",
+      "start": 6.88,
+      "end": 7.26,
+      "probability": 0.6881685256958008
+    },
+    {
+      "word": "can",
+      "start": 7.26,
+      "end": 7.42,
+      "probability": 0.9914941787719727
+    },
+    {
+      "word": "cancel",
+      "start": 7.42,
+      "end": 7.8,
+      "probability": 0.9978000521659851
+    },
+    {
+      "word": "the",
+      "start": 7.8,
+      "end": 8.0,
+      "probability": 0.9985764026641846
+    },
+    {
+      "word": "upcoming",
+      "start": 8.0,
+      "end": 8.44,
+      "probability": 0.9974414110183716
+    },
+    {
+      "word": "consultation",
+      "start": 8.44,
+      "end": 9.14,
+      "probability": 0.9931473135948181
+    },
+    {
+      "word": "without",
+      "start": 9.14,
+      "end": 9.68,
+      "probability": 0.9865224957466125
+    },
+    {
+      "word": "choosing",
+      "start": 9.68,
+      "end": 10.1,
+      "probability": 0.9966879487037659
+    },
+    {
+      "word": "a",
+      "start": 10.1,
+      "end": 10.32,
+      "probability": 0.99813312292099
+    },
+    {
+      "word": "replacement.",
+      "start": 10.32,
+      "end": 10.76,
+      "probability": 0.9993688464164734
+    },
+    {
+      "word": "I",
+      "start": 11.4,
+      "end": 11.58,
+      "probability": 0.9905093908309937
+    },
+    {
+      "word": "will",
+      "start": 11.58,
+      "end": 11.72,
+      "probability": 0.9956883788108826
+    },
+    {
+      "word": "confirm",
+      "start": 11.72,
+      "end": 12.08,
+      "probability": 0.9950063228607178
+    },
+    {
+      "word": "that",
+      "start": 12.08,
+      "end": 12.22,
+      "probability": 0.4039078950881958
+    },
+    {
+      "word": "-",
+      "start": 12.22,
+      "end": 12.22,
+      "probability": 0.46674302220344543
+    }
+  ],
+  "model": "small.en"
+}

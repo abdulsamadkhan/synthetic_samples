@@ -1,0 +1,204 @@
+{
+  "text": "Can I book my follow-up visit for Tuesday afternoon? I can check Tuesday afternoon availability for your follow-up visit. I will verify the clinician, time, and location before completing the booking.",
+  "words": [
+    {
+      "word": "Can",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.7406949996948242
+    },
+    {
+      "word": "I",
+      "start": 0.48,
+      "end": 0.62,
+      "probability": 0.9861391186714172
+    },
+    {
+      "word": "book",
+      "start": 0.62,
+      "end": 0.78,
+      "probability": 0.9745432138442993
+    },
+    {
+      "word": "my",
+      "start": 0.78,
+      "end": 1.0,
+      "probability": 0.9976297616958618
+    },
+    {
+      "word": "follow",
+      "start": 1.0,
+      "end": 1.3,
+      "probability": 0.9882510304450989
+    },
+    {
+      "word": "-up",
+      "start": 1.3,
+      "end": 1.54,
+      "probability": 0.9543409943580627
+    },
+    {
+      "word": "visit",
+      "start": 1.54,
+      "end": 1.84,
+      "probability": 0.9969407916069031
+    },
+    {
+      "word": "for",
+      "start": 1.84,
+      "end": 2.1,
+      "probability": 0.9971154928207397
+    },
+    {
+      "word": "Tuesday",
+      "start": 2.1,
+      "end": 2.5,
+      "probability": 0.9949329495429993
+    },
+    {
+      "word": "afternoon?",
+      "start": 2.5,
+      "end": 3.1,
+      "probability": 0.996317982673645
+    },
+    {
+      "word": "I",
+      "start": 4.84,
+      "end": 5.12,
+      "probability": 0.9496475458145142
+    },
+    {
+      "word": "can",
+      "start": 5.12,
+      "end": 5.28,
+      "probability": 0.8649901747703552
+    },
+    {
+      "word": "check",
+      "start": 5.28,
+      "end": 5.6,
+      "probability": 0.9951049089431763
+    },
+    {
+      "word": "Tuesday",
+      "start": 5.6,
+      "end": 6.08,
+      "probability": 0.99488765001297
+    },
+    {
+      "word": "afternoon",
+      "start": 6.08,
+      "end": 6.78,
+      "probability": 0.9937953948974609
+    },
+    {
+      "word": "availability",
+      "start": 6.78,
+      "end": 7.38,
+      "probability": 0.9804953932762146
+    },
+    {
+      "word": "for",
+      "start": 7.38,
+      "end": 7.82,
+      "probability": 0.9959490299224854
+    },
+    {
+      "word": "your",
+      "start": 7.82,
+      "end": 7.96,
+      "probability": 0.9986668825149536
+    },
+    {
+      "word": "follow",
+      "start": 7.96,
+      "end": 8.22,
+      "probability": 0.9971745014190674
+    },
+    {
+      "word": "-up",
+      "start": 8.22,
+      "end": 8.42,
+      "probability": 0.9745210111141205
+    },
+    {
+      "word": "visit.",
+      "start": 8.42,
+      "end": 8.78,
+      "probability": 0.9907013177871704
+    },
+    {
+      "word": "I",
+      "start": 9.36,
+      "end": 9.58,
+      "probability": 0.9968787431716919
+    },
+    {
+      "word": "will",
+      "start": 9.58,
+      "end": 9.7,
+      "probability": 0.9945757389068604
+    },
+    {
+      "word": "verify",
+      "start": 9.7,
+      "end": 10.08,
+      "probability": 0.9992527365684509
+    },
+    {
+      "word": "the",
+      "start": 10.08,
+      "end": 10.32,
+      "probability": 0.9985060691833496
+    },
+    {
+      "word": "clinician,",
+      "start": 10.32,
+      "end": 10.78,
+      "probability": 0.9952336847782135
+    },
+    {
+      "word": "time,",
+      "start": 11.28,
+      "end": 11.6,
+      "probability": 0.9986074566841125
+    },
+    {
+      "word": "and",
+      "start": 12.1,
+      "end": 12.18,
+      "probability": 0.9983958601951599
+    },
+    {
+      "word": "location",
+      "start": 12.18,
+      "end": 12.72,
+      "probability": 0.999259889125824
+    },
+    {
+      "word": "before",
+      "start": 12.72,
+      "end": 13.2,
+      "probability": 0.983079195022583
+    },
+    {
+      "word": "completing",
+      "start": 13.2,
+      "end": 13.66,
+      "probability": 0.9990019202232361
+    },
+    {
+      "word": "the",
+      "start": 13.66,
+      "end": 13.88,
+      "probability": 0.9989903569221497
+    },
+    {
+      "word": "booking.",
+      "start": 13.88,
+      "end": 14.12,
+      "probability": 0.9975950121879578
+    }
+  ],
+  "model": "small.en"
+}

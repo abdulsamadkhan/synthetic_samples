@@ -1,0 +1,66 @@
+{
+  "text": "I was asked to return next month for another visit.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.8878752589225769
+    },
+    {
+      "word": "was",
+      "start": 0.4,
+      "end": 0.54,
+      "probability": 0.9853487610816956
+    },
+    {
+      "word": "asked",
+      "start": 0.54,
+      "end": 0.98,
+      "probability": 0.9984353184700012
+    },
+    {
+      "word": "to",
+      "start": 0.98,
+      "end": 1.28,
+      "probability": 0.9992040991783142
+    },
+    {
+      "word": "return",
+      "start": 1.28,
+      "end": 1.72,
+      "probability": 0.9940685033798218
+    },
+    {
+      "word": "next",
+      "start": 1.72,
+      "end": 2.42,
+      "probability": 0.9082303643226624
+    },
+    {
+      "word": "month",
+      "start": 2.42,
+      "end": 2.86,
+      "probability": 0.9981741905212402
+    },
+    {
+      "word": "for",
+      "start": 2.86,
+      "end": 3.52,
+      "probability": 0.9662359356880188
+    },
+    {
+      "word": "another",
+      "start": 3.52,
+      "end": 3.8,
+      "probability": 0.9969027638435364
+    },
+    {
+      "word": "visit.",
+      "start": 3.8,
+      "end": 4.24,
+      "probability": 0.9965901374816895
+    }
+  ],
+  "model": "small.en"
+}

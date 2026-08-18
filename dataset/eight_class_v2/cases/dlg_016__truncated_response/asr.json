@@ -1,0 +1,132 @@
+{
+  "text": "I need to remove Friday's visit from the calendar. I will find the visit scheduled for Friday. After verifying its details...",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.8956676125526428
+    },
+    {
+      "word": "need",
+      "start": 0.4,
+      "end": 0.54,
+      "probability": 0.9409307241439819
+    },
+    {
+      "word": "to",
+      "start": 0.54,
+      "end": 0.72,
+      "probability": 0.999487042427063
+    },
+    {
+      "word": "remove",
+      "start": 0.72,
+      "end": 1.08,
+      "probability": 0.9964240193367004
+    },
+    {
+      "word": "Friday's",
+      "start": 1.08,
+      "end": 1.74,
+      "probability": 0.9530492424964905
+    },
+    {
+      "word": "visit",
+      "start": 1.74,
+      "end": 1.96,
+      "probability": 0.9914385080337524
+    },
+    {
+      "word": "from",
+      "start": 1.96,
+      "end": 2.22,
+      "probability": 0.9978489875793457
+    },
+    {
+      "word": "the",
+      "start": 2.22,
+      "end": 2.34,
+      "probability": 0.9974117875099182
+    },
+    {
+      "word": "calendar.",
+      "start": 2.34,
+      "end": 2.7,
+      "probability": 0.9573606848716736
+    },
+    {
+      "word": "I",
+      "start": 4.58,
+      "end": 4.6,
+      "probability": 0.946443498134613
+    },
+    {
+      "word": "will",
+      "start": 4.6,
+      "end": 4.76,
+      "probability": 0.9958562254905701
+    },
+    {
+      "word": "find",
+      "start": 4.76,
+      "end": 5.02,
+      "probability": 0.9974685907363892
+    },
+    {
+      "word": "the",
+      "start": 5.02,
+      "end": 5.18,
+      "probability": 0.9978461265563965
+    },
+    {
+      "word": "visit",
+      "start": 5.18,
+      "end": 5.4,
+      "probability": 0.9777366518974304
+    },
+    {
+      "word": "scheduled",
+      "start": 5.4,
+      "end": 5.9,
+      "probability": 0.9945212602615356
+    },
+    {
+      "word": "for",
+      "start": 5.9,
+      "end": 6.22,
+      "probability": 0.9969118237495422
+    },
+    {
+      "word": "Friday.",
+      "start": 6.22,
+      "end": 6.64,
+      "probability": 0.9988625049591064
+    },
+    {
+      "word": "After",
+      "start": 7.3,
+      "end": 7.52,
+      "probability": 0.9770388007164001
+    },
+    {
+      "word": "verifying",
+      "start": 7.52,
+      "end": 8.02,
+      "probability": 0.9783431887626648
+    },
+    {
+      "word": "its",
+      "start": 8.02,
+      "end": 8.34,
+      "probability": 0.9683758616447449
+    },
+    {
+      "word": "details...",
+      "start": 8.34,
+      "end": 8.62,
+      "probability": 0.4538481533527374
+    }
+  ],
+  "model": "small.en"
+}

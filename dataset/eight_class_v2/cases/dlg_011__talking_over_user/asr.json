@@ -1,0 +1,198 @@
+{
+  "text": "My appointment conflicts with work, so I need another time. I can search for another time that avoids your work conflict. I will confirm the new slot before releasing the existing appointment.",
+  "words": [
+    {
+      "word": "My",
+      "start": 0.0,
+      "end": 0.54,
+      "probability": 0.7845064997673035
+    },
+    {
+      "word": "appointment",
+      "start": 0.54,
+      "end": 0.98,
+      "probability": 0.9951399564743042
+    },
+    {
+      "word": "conflicts",
+      "start": 0.98,
+      "end": 1.52,
+      "probability": 0.9974343180656433
+    },
+    {
+      "word": "with",
+      "start": 1.52,
+      "end": 1.78,
+      "probability": 0.999176561832428
+    },
+    {
+      "word": "work,",
+      "start": 1.78,
+      "end": 2.06,
+      "probability": 0.9977099895477295
+    },
+    {
+      "word": "so",
+      "start": 2.08,
+      "end": 2.6,
+      "probability": 0.9956360459327698
+    },
+    {
+      "word": "I",
+      "start": 2.6,
+      "end": 2.76,
+      "probability": 0.9886776804924011
+    },
+    {
+      "word": "need",
+      "start": 2.76,
+      "end": 2.98,
+      "probability": 0.9988227486610413
+    },
+    {
+      "word": "another",
+      "start": 2.98,
+      "end": 3.3,
+      "probability": 0.9979797005653381
+    },
+    {
+      "word": "time.",
+      "start": 3.3,
+      "end": 3.74,
+      "probability": 0.9991768002510071
+    },
+    {
+      "word": "I",
+      "start": 3.98,
+      "end": 3.98,
+      "probability": 0.9496400356292725
+    },
+    {
+      "word": "can",
+      "start": 3.98,
+      "end": 4.14,
+      "probability": 0.9959087371826172
+    },
+    {
+      "word": "search",
+      "start": 4.14,
+      "end": 4.42,
+      "probability": 0.9987427592277527
+    },
+    {
+      "word": "for",
+      "start": 4.42,
+      "end": 4.66,
+      "probability": 0.9990203380584717
+    },
+    {
+      "word": "another",
+      "start": 4.66,
+      "end": 4.9,
+      "probability": 0.9966208934783936
+    },
+    {
+      "word": "time",
+      "start": 4.9,
+      "end": 5.36,
+      "probability": 0.9990695118904114
+    },
+    {
+      "word": "that",
+      "start": 5.36,
+      "end": 5.78,
+      "probability": 0.9752840995788574
+    },
+    {
+      "word": "avoids",
+      "start": 5.78,
+      "end": 6.14,
+      "probability": 0.9956182241439819
+    },
+    {
+      "word": "your",
+      "start": 6.14,
+      "end": 6.38,
+      "probability": 0.9974606037139893
+    },
+    {
+      "word": "work",
+      "start": 6.38,
+      "end": 6.6,
+      "probability": 0.9934693574905396
+    },
+    {
+      "word": "conflict.",
+      "start": 6.6,
+      "end": 7.16,
+      "probability": 0.9928134083747864
+    },
+    {
+      "word": "I",
+      "start": 7.74,
+      "end": 8.0,
+      "probability": 0.9959593415260315
+    },
+    {
+      "word": "will",
+      "start": 8.0,
+      "end": 8.12,
+      "probability": 0.989107608795166
+    },
+    {
+      "word": "confirm",
+      "start": 8.12,
+      "end": 8.48,
+      "probability": 0.9984222650527954
+    },
+    {
+      "word": "the",
+      "start": 8.48,
+      "end": 8.7,
+      "probability": 0.998490571975708
+    },
+    {
+      "word": "new",
+      "start": 8.7,
+      "end": 8.86,
+      "probability": 0.9964596629142761
+    },
+    {
+      "word": "slot",
+      "start": 8.86,
+      "end": 9.24,
+      "probability": 0.9974510073661804
+    },
+    {
+      "word": "before",
+      "start": 9.24,
+      "end": 9.8,
+      "probability": 0.9632706642150879
+    },
+    {
+      "word": "releasing",
+      "start": 9.8,
+      "end": 10.22,
+      "probability": 0.9977078437805176
+    },
+    {
+      "word": "the",
+      "start": 10.22,
+      "end": 10.5,
+      "probability": 0.9991273283958435
+    },
+    {
+      "word": "existing",
+      "start": 10.5,
+      "end": 10.94,
+      "probability": 0.9984122514724731
+    },
+    {
+      "word": "appointment.",
+      "start": 10.94,
+      "end": 11.48,
+      "probability": 0.9978164434432983
+    }
+  ],
+  "model": "small.en"
+}

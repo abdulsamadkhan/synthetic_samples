@@ -1,0 +1,11 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 14.9,
+    "rms": 0.038329,
+    "peak": 0.604034,
+    "asr_text": "Can I book my follow-up visit for Tuesday afternoon? I can check Tuesday afternoon availability for your follow-up visit. I will verify the clinician, time, and location before completing the booking."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.3128,
+    "duration_sec": 23.625,
+    "rms": 0.033429,
+    "peak": 0.573914,
+    "asr_text": "I no longer need my appointment at the end of this month.",
+    "tool_attempts": 3,
+    "request_fingerprints": 1,
+    "tool_results": [
+      "server_error"
+    ]
+  }
+}

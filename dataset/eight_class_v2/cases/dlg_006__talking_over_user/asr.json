@@ -1,0 +1,198 @@
+{
+  "text": "I was asked to return next month for another visit. I will review next month's follow-up openings. Once we find a convenient option, I can confirm the appointment details with you.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.8307512402534485
+    },
+    {
+      "word": "was",
+      "start": 0.4,
+      "end": 0.54,
+      "probability": 0.9292139410972595
+    },
+    {
+      "word": "asked",
+      "start": 0.54,
+      "end": 0.98,
+      "probability": 0.9983680844306946
+    },
+    {
+      "word": "to",
+      "start": 0.98,
+      "end": 1.28,
+      "probability": 0.9991074204444885
+    },
+    {
+      "word": "return",
+      "start": 1.28,
+      "end": 1.72,
+      "probability": 0.9942790269851685
+    },
+    {
+      "word": "next",
+      "start": 1.72,
+      "end": 2.42,
+      "probability": 0.8019447326660156
+    },
+    {
+      "word": "month",
+      "start": 2.42,
+      "end": 2.82,
+      "probability": 0.9980608820915222
+    },
+    {
+      "word": "for",
+      "start": 2.82,
+      "end": 3.52,
+      "probability": 0.9371581077575684
+    },
+    {
+      "word": "another",
+      "start": 3.52,
+      "end": 3.8,
+      "probability": 0.996094286441803
+    },
+    {
+      "word": "visit.",
+      "start": 3.8,
+      "end": 4.18,
+      "probability": 0.9958022236824036
+    },
+    {
+      "word": "I",
+      "start": 4.52,
+      "end": 4.52,
+      "probability": 0.9558477997779846
+    },
+    {
+      "word": "will",
+      "start": 4.52,
+      "end": 4.64,
+      "probability": 0.9922515749931335
+    },
+    {
+      "word": "review",
+      "start": 4.64,
+      "end": 4.88,
+      "probability": 0.9977151155471802
+    },
+    {
+      "word": "next",
+      "start": 4.88,
+      "end": 5.24,
+      "probability": 0.9909842014312744
+    },
+    {
+      "word": "month's",
+      "start": 5.24,
+      "end": 5.62,
+      "probability": 0.9611689448356628
+    },
+    {
+      "word": "follow",
+      "start": 5.62,
+      "end": 5.84,
+      "probability": 0.9861148595809937
+    },
+    {
+      "word": "-up",
+      "start": 5.84,
+      "end": 6.14,
+      "probability": 0.8744849264621735
+    },
+    {
+      "word": "openings.",
+      "start": 6.14,
+      "end": 6.58,
+      "probability": 0.9878371357917786
+    },
+    {
+      "word": "Once",
+      "start": 7.26,
+      "end": 7.42,
+      "probability": 0.996624231338501
+    },
+    {
+      "word": "we",
+      "start": 7.42,
+      "end": 7.6,
+      "probability": 0.9988656044006348
+    },
+    {
+      "word": "find",
+      "start": 7.6,
+      "end": 7.82,
+      "probability": 0.9978026747703552
+    },
+    {
+      "word": "a",
+      "start": 7.82,
+      "end": 7.96,
+      "probability": 0.997033953666687
+    },
+    {
+      "word": "convenient",
+      "start": 7.96,
+      "end": 8.32,
+      "probability": 0.997137188911438
+    },
+    {
+      "word": "option,",
+      "start": 8.32,
+      "end": 8.82,
+      "probability": 0.9985590577125549
+    },
+    {
+      "word": "I",
+      "start": 9.1,
+      "end": 9.26,
+      "probability": 0.9966351389884949
+    },
+    {
+      "word": "can",
+      "start": 9.26,
+      "end": 9.38,
+      "probability": 0.9979702830314636
+    },
+    {
+      "word": "confirm",
+      "start": 9.38,
+      "end": 9.76,
+      "probability": 0.99934321641922
+    },
+    {
+      "word": "the",
+      "start": 9.76,
+      "end": 9.98,
+      "probability": 0.9980463981628418
+    },
+    {
+      "word": "appointment",
+      "start": 9.98,
+      "end": 10.38,
+      "probability": 0.991323709487915
+    },
+    {
+      "word": "details",
+      "start": 10.38,
+      "end": 10.88,
+      "probability": 0.9997105002403259
+    },
+    {
+      "word": "with",
+      "start": 10.88,
+      "end": 11.18,
+      "probability": 0.9990038275718689
+    },
+    {
+      "word": "you.",
+      "start": 11.18,
+      "end": 11.42,
+      "probability": 0.9996706247329712
+    }
+  ],
+  "model": "small.en"
+}

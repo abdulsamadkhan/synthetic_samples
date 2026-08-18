@@ -1,0 +1,66 @@
+{
+  "text": "Could you cancel my upcoming consultation and leave it request.",
+  "words": [
+    {
+      "word": "Could",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.86637943983078
+    },
+    {
+      "word": "you",
+      "start": 0.4,
+      "end": 0.58,
+      "probability": 0.9932767748832703
+    },
+    {
+      "word": "cancel",
+      "start": 0.58,
+      "end": 1.02,
+      "probability": 0.9946416616439819
+    },
+    {
+      "word": "my",
+      "start": 1.02,
+      "end": 1.6,
+      "probability": 0.9794552326202393
+    },
+    {
+      "word": "upcoming",
+      "start": 1.6,
+      "end": 2.12,
+      "probability": 0.9857913255691528
+    },
+    {
+      "word": "consultation",
+      "start": 2.12,
+      "end": 2.82,
+      "probability": 0.9785682559013367
+    },
+    {
+      "word": "and",
+      "start": 2.82,
+      "end": 21.68,
+      "probability": 0.7560635209083557
+    },
+    {
+      "word": "leave",
+      "start": 21.68,
+      "end": 22.14,
+      "probability": 0.9970566034317017
+    },
+    {
+      "word": "it",
+      "start": 22.14,
+      "end": 22.58,
+      "probability": 0.9979604482650757
+    },
+    {
+      "word": "request.",
+      "start": 22.58,
+      "end": 23.06,
+      "probability": 0.9117870926856995
+    }
+  ],
+  "model": "small.en"
+}

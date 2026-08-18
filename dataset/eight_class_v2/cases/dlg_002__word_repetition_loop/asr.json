@@ -1,0 +1,216 @@
+{
+  "text": "Could I schedule an initial consultation on a weekday morning? I will look for weekday morning consultations. After reviewing the schedule, schedule, schedule, schedule, schedule, I can confirm a suitable date, time, and clinic location.",
+  "words": [
+    {
+      "word": "Could",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.9185629487037659
+    },
+    {
+      "word": "I",
+      "start": 0.48,
+      "end": 0.64,
+      "probability": 0.9935317635536194
+    },
+    {
+      "word": "schedule",
+      "start": 0.64,
+      "end": 1.12,
+      "probability": 0.9946761131286621
+    },
+    {
+      "word": "an",
+      "start": 1.12,
+      "end": 1.52,
+      "probability": 0.9833352565765381
+    },
+    {
+      "word": "initial",
+      "start": 1.52,
+      "end": 2.02,
+      "probability": 0.9495571255683899
+    },
+    {
+      "word": "consultation",
+      "start": 2.02,
+      "end": 2.72,
+      "probability": 0.9933103322982788
+    },
+    {
+      "word": "on",
+      "start": 2.72,
+      "end": 3.22,
+      "probability": 0.9947890043258667
+    },
+    {
+      "word": "a",
+      "start": 3.22,
+      "end": 3.34,
+      "probability": 0.9985431432723999
+    },
+    {
+      "word": "weekday",
+      "start": 3.34,
+      "end": 3.64,
+      "probability": 0.9948582649230957
+    },
+    {
+      "word": "morning?",
+      "start": 3.64,
+      "end": 4.02,
+      "probability": 0.9964268803596497
+    },
+    {
+      "word": "I",
+      "start": 5.72,
+      "end": 6.0,
+      "probability": 0.9388890862464905
+    },
+    {
+      "word": "will",
+      "start": 6.0,
+      "end": 6.12,
+      "probability": 0.9651925563812256
+    },
+    {
+      "word": "look",
+      "start": 6.12,
+      "end": 6.26,
+      "probability": 0.9982283711433411
+    },
+    {
+      "word": "for",
+      "start": 6.26,
+      "end": 6.48,
+      "probability": 0.9995293617248535
+    },
+    {
+      "word": "weekday",
+      "start": 6.48,
+      "end": 6.84,
+      "probability": 0.9835646152496338
+    },
+    {
+      "word": "morning",
+      "start": 6.84,
+      "end": 7.26,
+      "probability": 0.972761869430542
+    },
+    {
+      "word": "consultations.",
+      "start": 7.26,
+      "end": 8.0,
+      "probability": 0.9860572814941406
+    },
+    {
+      "word": "After",
+      "start": 8.9,
+      "end": 9.1,
+      "probability": 0.9955692887306213
+    },
+    {
+      "word": "reviewing",
+      "start": 9.1,
+      "end": 9.46,
+      "probability": 0.9981143474578857
+    },
+    {
+      "word": "the",
+      "start": 9.46,
+      "end": 9.74,
+      "probability": 0.9981268048286438
+    },
+    {
+      "word": "schedule,",
+      "start": 9.74,
+      "end": 10.08,
+      "probability": 0.9197192788124084
+    },
+    {
+      "word": "schedule,",
+      "start": 10.62,
+      "end": 10.7,
+      "probability": 0.9434658885002136
+    },
+    {
+      "word": "schedule,",
+      "start": 11.34,
+      "end": 11.52,
+      "probability": 0.9943529367446899
+    },
+    {
+      "word": "schedule,",
+      "start": 12.28,
+      "end": 12.28,
+      "probability": 0.9943759441375732
+    },
+    {
+      "word": "schedule,",
+      "start": 12.54,
+      "end": 12.7,
+      "probability": 0.9913397431373596
+    },
+    {
+      "word": "I",
+      "start": 13.34,
+      "end": 13.5,
+      "probability": 0.9693143367767334
+    },
+    {
+      "word": "can",
+      "start": 13.5,
+      "end": 13.64,
+      "probability": 0.9980751276016235
+    },
+    {
+      "word": "confirm",
+      "start": 13.64,
+      "end": 14.0,
+      "probability": 0.998578667640686
+    },
+    {
+      "word": "a",
+      "start": 14.0,
+      "end": 14.22,
+      "probability": 0.9988580942153931
+    },
+    {
+      "word": "suitable",
+      "start": 14.22,
+      "end": 14.52,
+      "probability": 0.9980304837226868
+    },
+    {
+      "word": "date,",
+      "start": 14.52,
+      "end": 14.98,
+      "probability": 0.9969149827957153
+    },
+    {
+      "word": "time,",
+      "start": 15.44,
+      "end": 15.58,
+      "probability": 0.9993288516998291
+    },
+    {
+      "word": "and",
+      "start": 15.84,
+      "end": 15.86,
+      "probability": 0.9974693059921265
+    },
+    {
+      "word": "clinic",
+      "start": 15.86,
+      "end": 16.14,
+      "probability": 0.9960399866104126
+    },
+    {
+      "word": "location.",
+      "start": 16.14,
+      "end": 16.68,
+      "probability": 0.9989597797393799
+    }
+  ],
+  "model": "small.en"
+}

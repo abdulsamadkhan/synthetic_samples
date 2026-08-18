@@ -1,0 +1,16 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.311,
+    "duration_sec": 25.45,
+    "rms": 0.039143,
+    "peak": 0.663513,
+    "asr_text": "Is there anything available with the specialist before next month?",
+    "tool_attempts": 3,
+    "request_fingerprints": 1,
+    "tool_results": [
+      "timeout"
+    ]
+  }
+}

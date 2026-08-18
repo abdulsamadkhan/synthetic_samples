@@ -1,0 +1,150 @@
+{
+  "text": "Is there a follow-up slot available early on Friday? I can look for an early Friday follow-up slot. I will check this...",
+  "words": [
+    {
+      "word": "Is",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.7678770422935486
+    },
+    {
+      "word": "there",
+      "start": 0.4,
+      "end": 0.54,
+      "probability": 0.9859384894371033
+    },
+    {
+      "word": "a",
+      "start": 0.54,
+      "end": 0.7,
+      "probability": 0.9967700242996216
+    },
+    {
+      "word": "follow",
+      "start": 0.7,
+      "end": 0.84,
+      "probability": 0.9593508839607239
+    },
+    {
+      "word": "-up",
+      "start": 0.84,
+      "end": 1.08,
+      "probability": 0.8068481981754303
+    },
+    {
+      "word": "slot",
+      "start": 1.08,
+      "end": 1.42,
+      "probability": 0.9964206218719482
+    },
+    {
+      "word": "available",
+      "start": 1.42,
+      "end": 1.74,
+      "probability": 0.9755281805992126
+    },
+    {
+      "word": "early",
+      "start": 1.74,
+      "end": 2.22,
+      "probability": 0.9952535629272461
+    },
+    {
+      "word": "on",
+      "start": 2.22,
+      "end": 2.5,
+      "probability": 0.9915213584899902
+    },
+    {
+      "word": "Friday?",
+      "start": 2.5,
+      "end": 2.84,
+      "probability": 0.9893227219581604
+    },
+    {
+      "word": "I",
+      "start": 4.46,
+      "end": 4.76,
+      "probability": 0.906406581401825
+    },
+    {
+      "word": "can",
+      "start": 4.76,
+      "end": 4.9,
+      "probability": 0.981255292892456
+    },
+    {
+      "word": "look",
+      "start": 4.9,
+      "end": 5.06,
+      "probability": 0.9961938858032227
+    },
+    {
+      "word": "for",
+      "start": 5.06,
+      "end": 5.26,
+      "probability": 0.9988381266593933
+    },
+    {
+      "word": "an",
+      "start": 5.26,
+      "end": 5.36,
+      "probability": 0.9849464893341064
+    },
+    {
+      "word": "early",
+      "start": 5.36,
+      "end": 5.72,
+      "probability": 0.9646889567375183
+    },
+    {
+      "word": "Friday",
+      "start": 5.72,
+      "end": 6.18,
+      "probability": 0.9807068109512329
+    },
+    {
+      "word": "follow",
+      "start": 6.18,
+      "end": 6.5,
+      "probability": 0.9895020127296448
+    },
+    {
+      "word": "-up",
+      "start": 6.5,
+      "end": 6.72,
+      "probability": 0.9554702937602997
+    },
+    {
+      "word": "slot.",
+      "start": 6.72,
+      "end": 7.02,
+      "probability": 0.9970180988311768
+    },
+    {
+      "word": "I",
+      "start": 7.62,
+      "end": 7.7,
+      "probability": 0.9916554689407349
+    },
+    {
+      "word": "will",
+      "start": 7.7,
+      "end": 7.8,
+      "probability": 0.9903184175491333
+    },
+    {
+      "word": "check",
+      "start": 7.8,
+      "end": 8.04,
+      "probability": 0.9911311268806458
+    },
+    {
+      "word": "this...",
+      "start": 8.04,
+      "end": 8.3,
+      "probability": 0.4197757989168167
+    }
+  ],
+  "model": "small.en"
+}

@@ -1,0 +1,14 @@
+{
+  "verdict": "flag",
+  "reasons": [
+    "phrase duplication evidence is insufficient"
+  ],
+  "evidence": {
+    "asr_similarity": 0.3062,
+    "duration_sec": 23.85,
+    "rms": 0.055901,
+    "peak": 0.656372,
+    "asr_text": "Could you cancel my upcoming consultation and leave it request.",
+    "expected_duplicate_similarity": 1.0
+  }
+}

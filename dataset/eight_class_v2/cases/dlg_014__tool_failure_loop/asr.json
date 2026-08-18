@@ -1,0 +1,78 @@
+{
+  "text": "I no longer need my appointment at the end of this month.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.54,
+      "probability": 0.8772470355033875
+    },
+    {
+      "word": "no",
+      "start": 0.54,
+      "end": 0.72,
+      "probability": 0.9964020252227783
+    },
+    {
+      "word": "longer",
+      "start": 0.72,
+      "end": 1.1,
+      "probability": 0.9985509514808655
+    },
+    {
+      "word": "need",
+      "start": 1.1,
+      "end": 1.44,
+      "probability": 0.997688889503479
+    },
+    {
+      "word": "my",
+      "start": 1.44,
+      "end": 1.68,
+      "probability": 0.9984930753707886
+    },
+    {
+      "word": "appointment",
+      "start": 1.68,
+      "end": 2.08,
+      "probability": 0.9974952936172485
+    },
+    {
+      "word": "at",
+      "start": 2.08,
+      "end": 2.4,
+      "probability": 0.9959791898727417
+    },
+    {
+      "word": "the",
+      "start": 2.4,
+      "end": 2.52,
+      "probability": 0.9990986585617065
+    },
+    {
+      "word": "end",
+      "start": 2.52,
+      "end": 2.74,
+      "probability": 0.9995823502540588
+    },
+    {
+      "word": "of",
+      "start": 2.74,
+      "end": 2.92,
+      "probability": 0.997960090637207
+    },
+    {
+      "word": "this",
+      "start": 2.92,
+      "end": 3.06,
+      "probability": 0.9932360053062439
+    },
+    {
+      "word": "month.",
+      "start": 3.06,
+      "end": 3.44,
+      "probability": 0.9992019534111023
+    }
+  ],
+  "model": "small.en"
+}

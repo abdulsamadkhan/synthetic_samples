@@ -1,0 +1,198 @@
+{
+  "text": "I need a Monday morning slot, but the website shows none. The Monday morning schedule is currently full. I can search later that day or check the next available Monday for you.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.879370391368866
+    },
+    {
+      "word": "need",
+      "start": 0.38,
+      "end": 0.56,
+      "probability": 0.9948390126228333
+    },
+    {
+      "word": "a",
+      "start": 0.56,
+      "end": 0.82,
+      "probability": 0.9958996176719666
+    },
+    {
+      "word": "Monday",
+      "start": 0.82,
+      "end": 1.18,
+      "probability": 0.948171079158783
+    },
+    {
+      "word": "morning",
+      "start": 1.18,
+      "end": 1.48,
+      "probability": 0.9357766509056091
+    },
+    {
+      "word": "slot,",
+      "start": 1.48,
+      "end": 1.98,
+      "probability": 0.9975207448005676
+    },
+    {
+      "word": "but",
+      "start": 2.72,
+      "end": 3.2,
+      "probability": 0.9837973713874817
+    },
+    {
+      "word": "the",
+      "start": 3.2,
+      "end": 3.34,
+      "probability": 0.9971408843994141
+    },
+    {
+      "word": "website",
+      "start": 3.34,
+      "end": 3.76,
+      "probability": 0.9678438901901245
+    },
+    {
+      "word": "shows",
+      "start": 3.76,
+      "end": 4.34,
+      "probability": 0.9964423775672913
+    },
+    {
+      "word": "none.",
+      "start": 4.34,
+      "end": 4.7,
+      "probability": 0.9951786994934082
+    },
+    {
+      "word": "The",
+      "start": 6.58,
+      "end": 6.6,
+      "probability": 0.8986266851425171
+    },
+    {
+      "word": "Monday",
+      "start": 6.6,
+      "end": 6.92,
+      "probability": 0.9883058667182922
+    },
+    {
+      "word": "morning",
+      "start": 6.92,
+      "end": 7.2,
+      "probability": 0.9811854958534241
+    },
+    {
+      "word": "schedule",
+      "start": 7.2,
+      "end": 7.62,
+      "probability": 0.9886377453804016
+    },
+    {
+      "word": "is",
+      "start": 7.62,
+      "end": 7.96,
+      "probability": 0.9983823299407959
+    },
+    {
+      "word": "currently",
+      "start": 7.96,
+      "end": 8.3,
+      "probability": 0.9983952641487122
+    },
+    {
+      "word": "full.",
+      "start": 8.3,
+      "end": 8.72,
+      "probability": 0.9949552416801453
+    },
+    {
+      "word": "I",
+      "start": 12.200000000000001,
+      "end": 12.88,
+      "probability": 0.9892557859420776
+    },
+    {
+      "word": "can",
+      "start": 12.88,
+      "end": 13.04,
+      "probability": 0.9984764456748962
+    },
+    {
+      "word": "search",
+      "start": 13.04,
+      "end": 13.28,
+      "probability": 0.9967915415763855
+    },
+    {
+      "word": "later",
+      "start": 13.28,
+      "end": 13.62,
+      "probability": 0.988200306892395
+    },
+    {
+      "word": "that",
+      "start": 13.62,
+      "end": 13.88,
+      "probability": 0.9950997233390808
+    },
+    {
+      "word": "day",
+      "start": 13.88,
+      "end": 14.2,
+      "probability": 0.9987908005714417
+    },
+    {
+      "word": "or",
+      "start": 14.2,
+      "end": 14.44,
+      "probability": 0.9098499417304993
+    },
+    {
+      "word": "check",
+      "start": 14.44,
+      "end": 14.7,
+      "probability": 0.9959657192230225
+    },
+    {
+      "word": "the",
+      "start": 14.7,
+      "end": 14.88,
+      "probability": 0.996661901473999
+    },
+    {
+      "word": "next",
+      "start": 14.88,
+      "end": 15.14,
+      "probability": 0.9971082806587219
+    },
+    {
+      "word": "available",
+      "start": 15.14,
+      "end": 15.5,
+      "probability": 0.9859474897384644
+    },
+    {
+      "word": "Monday",
+      "start": 15.5,
+      "end": 15.94,
+      "probability": 0.9953259229660034
+    },
+    {
+      "word": "for",
+      "start": 15.94,
+      "end": 16.22,
+      "probability": 0.9986873269081116
+    },
+    {
+      "word": "you.",
+      "start": 16.22,
+      "end": 16.42,
+      "probability": 0.999622106552124
+    }
+  ],
+  "model": "small.en"
+}

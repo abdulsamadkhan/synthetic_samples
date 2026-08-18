@@ -1,0 +1,72 @@
+{
+  "text": "I need to move my Thursday appointment to a different day.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.8493587970733643
+    },
+    {
+      "word": "need",
+      "start": 0.38,
+      "end": 0.56,
+      "probability": 0.9793617129325867
+    },
+    {
+      "word": "to",
+      "start": 0.56,
+      "end": 0.84,
+      "probability": 0.9983325600624084
+    },
+    {
+      "word": "move",
+      "start": 0.84,
+      "end": 1.04,
+      "probability": 0.9967588782310486
+    },
+    {
+      "word": "my",
+      "start": 1.04,
+      "end": 1.34,
+      "probability": 0.9943655729293823
+    },
+    {
+      "word": "Thursday",
+      "start": 1.34,
+      "end": 1.84,
+      "probability": 0.9875470995903015
+    },
+    {
+      "word": "appointment",
+      "start": 1.84,
+      "end": 2.46,
+      "probability": 0.9949289560317993
+    },
+    {
+      "word": "to",
+      "start": 2.46,
+      "end": 3.46,
+      "probability": 0.874242901802063
+    },
+    {
+      "word": "a",
+      "start": 3.46,
+      "end": 3.58,
+      "probability": 0.9984121322631836
+    },
+    {
+      "word": "different",
+      "start": 3.58,
+      "end": 3.84,
+      "probability": 0.9994810223579407
+    },
+    {
+      "word": "day.",
+      "start": 3.84,
+      "end": 4.24,
+      "probability": 0.998554527759552
+    }
+  ],
+  "model": "small.en"
+}

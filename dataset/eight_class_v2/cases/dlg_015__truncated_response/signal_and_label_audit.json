@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.8596,
+    "duration_sec": 12.245,
+    "rms": 0.045226,
+    "peak": 0.664246,
+    "asr_text": "Could you cancel my upcoming consultation and leave it unbooked? I can cancel the upcoming consultation without choosing a replacement. I will confirm that-",
+    "retained_fraction": 0.6
+  }
+}

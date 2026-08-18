@@ -1,0 +1,168 @@
+{
+  "text": "I no longer need my appointment at the end of this month. I will locate the booking at the end of this month. Once you confirm it...",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.54,
+      "probability": 0.8634932637214661
+    },
+    {
+      "word": "no",
+      "start": 0.54,
+      "end": 0.72,
+      "probability": 0.9571683406829834
+    },
+    {
+      "word": "longer",
+      "start": 0.72,
+      "end": 1.1,
+      "probability": 0.9981902241706848
+    },
+    {
+      "word": "need",
+      "start": 1.1,
+      "end": 1.44,
+      "probability": 0.9952124357223511
+    },
+    {
+      "word": "my",
+      "start": 1.44,
+      "end": 1.68,
+      "probability": 0.9982028007507324
+    },
+    {
+      "word": "appointment",
+      "start": 1.68,
+      "end": 2.08,
+      "probability": 0.9967855215072632
+    },
+    {
+      "word": "at",
+      "start": 2.08,
+      "end": 2.4,
+      "probability": 0.9948360919952393
+    },
+    {
+      "word": "the",
+      "start": 2.4,
+      "end": 2.52,
+      "probability": 0.998961329460144
+    },
+    {
+      "word": "end",
+      "start": 2.52,
+      "end": 2.74,
+      "probability": 0.9995039701461792
+    },
+    {
+      "word": "of",
+      "start": 2.74,
+      "end": 2.92,
+      "probability": 0.9969133138656616
+    },
+    {
+      "word": "this",
+      "start": 2.92,
+      "end": 3.06,
+      "probability": 0.9949584603309631
+    },
+    {
+      "word": "month.",
+      "start": 3.06,
+      "end": 3.38,
+      "probability": 0.9992000460624695
+    },
+    {
+      "word": "I",
+      "start": 5.0,
+      "end": 5.28,
+      "probability": 0.9529579877853394
+    },
+    {
+      "word": "will",
+      "start": 5.28,
+      "end": 5.46,
+      "probability": 0.9918871521949768
+    },
+    {
+      "word": "locate",
+      "start": 5.46,
+      "end": 5.86,
+      "probability": 0.9971112012863159
+    },
+    {
+      "word": "the",
+      "start": 5.86,
+      "end": 6.04,
+      "probability": 0.9980881810188293
+    },
+    {
+      "word": "booking",
+      "start": 6.04,
+      "end": 6.3,
+      "probability": 0.9931156039237976
+    },
+    {
+      "word": "at",
+      "start": 6.3,
+      "end": 6.52,
+      "probability": 0.9975651502609253
+    },
+    {
+      "word": "the",
+      "start": 6.52,
+      "end": 6.64,
+      "probability": 0.9993754029273987
+    },
+    {
+      "word": "end",
+      "start": 6.64,
+      "end": 6.84,
+      "probability": 0.9995436072349548
+    },
+    {
+      "word": "of",
+      "start": 6.84,
+      "end": 7.0,
+      "probability": 0.997569739818573
+    },
+    {
+      "word": "this",
+      "start": 7.0,
+      "end": 7.12,
+      "probability": 0.9872226715087891
+    },
+    {
+      "word": "month.",
+      "start": 7.12,
+      "end": 7.46,
+      "probability": 0.999360978603363
+    },
+    {
+      "word": "Once",
+      "start": 8.04,
+      "end": 8.16,
+      "probability": 0.9937512278556824
+    },
+    {
+      "word": "you",
+      "start": 8.16,
+      "end": 8.36,
+      "probability": 0.9994300007820129
+    },
+    {
+      "word": "confirm",
+      "start": 8.36,
+      "end": 8.72,
+      "probability": 0.997123658657074
+    },
+    {
+      "word": "it...",
+      "start": 8.72,
+      "end": 9.12,
+      "probability": 0.6762474626302719
+    }
+  ],
+  "model": "small.en"
+}

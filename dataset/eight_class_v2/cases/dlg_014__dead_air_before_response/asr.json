@@ -1,0 +1,216 @@
+{
+  "text": "I no longer need my appointment at the end of this month. I will locate the booking at the end of this month. Once you confirm it, I can remove that visit from the schedule.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.54,
+      "probability": 0.8890670537948608
+    },
+    {
+      "word": "no",
+      "start": 0.54,
+      "end": 0.72,
+      "probability": 0.9715598225593567
+    },
+    {
+      "word": "longer",
+      "start": 0.72,
+      "end": 1.1,
+      "probability": 0.998508870601654
+    },
+    {
+      "word": "need",
+      "start": 1.1,
+      "end": 1.44,
+      "probability": 0.9971174001693726
+    },
+    {
+      "word": "my",
+      "start": 1.44,
+      "end": 1.68,
+      "probability": 0.998389482498169
+    },
+    {
+      "word": "appointment",
+      "start": 1.68,
+      "end": 2.08,
+      "probability": 0.9974519610404968
+    },
+    {
+      "word": "at",
+      "start": 2.08,
+      "end": 2.4,
+      "probability": 0.9963956475257874
+    },
+    {
+      "word": "the",
+      "start": 2.4,
+      "end": 2.52,
+      "probability": 0.999054491519928
+    },
+    {
+      "word": "end",
+      "start": 2.52,
+      "end": 2.74,
+      "probability": 0.999569833278656
+    },
+    {
+      "word": "of",
+      "start": 2.74,
+      "end": 2.92,
+      "probability": 0.9973798394203186
+    },
+    {
+      "word": "this",
+      "start": 2.92,
+      "end": 3.06,
+      "probability": 0.9954530000686646
+    },
+    {
+      "word": "month.",
+      "start": 3.06,
+      "end": 3.44,
+      "probability": 0.9990565180778503
+    },
+    {
+      "word": "I",
+      "start": 9.16,
+      "end": 9.58,
+      "probability": 0.942250669002533
+    },
+    {
+      "word": "will",
+      "start": 9.58,
+      "end": 9.74,
+      "probability": 0.9941841959953308
+    },
+    {
+      "word": "locate",
+      "start": 9.74,
+      "end": 10.16,
+      "probability": 0.9984270334243774
+    },
+    {
+      "word": "the",
+      "start": 10.16,
+      "end": 10.36,
+      "probability": 0.9982179999351501
+    },
+    {
+      "word": "booking",
+      "start": 10.36,
+      "end": 10.58,
+      "probability": 0.9960261583328247
+    },
+    {
+      "word": "at",
+      "start": 10.58,
+      "end": 10.82,
+      "probability": 0.9977861642837524
+    },
+    {
+      "word": "the",
+      "start": 10.82,
+      "end": 10.94,
+      "probability": 0.9992666840553284
+    },
+    {
+      "word": "end",
+      "start": 10.94,
+      "end": 11.14,
+      "probability": 0.9995735287666321
+    },
+    {
+      "word": "of",
+      "start": 11.14,
+      "end": 11.3,
+      "probability": 0.997021496295929
+    },
+    {
+      "word": "this",
+      "start": 11.3,
+      "end": 11.42,
+      "probability": 0.9900694489479065
+    },
+    {
+      "word": "month.",
+      "start": 11.42,
+      "end": 11.78,
+      "probability": 0.9995124340057373
+    },
+    {
+      "word": "Once",
+      "start": 12.3,
+      "end": 12.46,
+      "probability": 0.9963657855987549
+    },
+    {
+      "word": "you",
+      "start": 12.46,
+      "end": 12.66,
+      "probability": 0.9993270635604858
+    },
+    {
+      "word": "confirm",
+      "start": 12.66,
+      "end": 13.02,
+      "probability": 0.9979159235954285
+    },
+    {
+      "word": "it,",
+      "start": 13.02,
+      "end": 13.32,
+      "probability": 0.9985824823379517
+    },
+    {
+      "word": "I",
+      "start": 13.6,
+      "end": 13.72,
+      "probability": 0.9975333213806152
+    },
+    {
+      "word": "can",
+      "start": 13.72,
+      "end": 13.88,
+      "probability": 0.9989540576934814
+    },
+    {
+      "word": "remove",
+      "start": 13.88,
+      "end": 14.22,
+      "probability": 0.9991164803504944
+    },
+    {
+      "word": "that",
+      "start": 14.22,
+      "end": 14.54,
+      "probability": 0.9951836466789246
+    },
+    {
+      "word": "visit",
+      "start": 14.54,
+      "end": 14.86,
+      "probability": 0.9917210340499878
+    },
+    {
+      "word": "from",
+      "start": 14.86,
+      "end": 15.14,
+      "probability": 0.9985974431037903
+    },
+    {
+      "word": "the",
+      "start": 15.14,
+      "end": 15.32,
+      "probability": 0.9986456036567688
+    },
+    {
+      "word": "schedule.",
+      "start": 15.32,
+      "end": 15.6,
+      "probability": 0.9570528268814087
+    }
+  ],
+  "model": "small.en"
+}

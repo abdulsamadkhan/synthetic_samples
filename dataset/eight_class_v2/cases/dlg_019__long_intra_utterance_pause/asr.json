@@ -1,0 +1,198 @@
+{
+  "text": "Is there anything available with the specialist before next month? No specialist openings remain before next month. I can review the earliest later dates and check whether a waiting list is available.",
+  "words": [
+    {
+      "word": "Is",
+      "start": 0.0,
+      "end": 0.42,
+      "probability": 0.832545280456543
+    },
+    {
+      "word": "there",
+      "start": 0.42,
+      "end": 0.58,
+      "probability": 0.9962913990020752
+    },
+    {
+      "word": "anything",
+      "start": 0.58,
+      "end": 0.98,
+      "probability": 0.9984617233276367
+    },
+    {
+      "word": "available",
+      "start": 0.98,
+      "end": 1.34,
+      "probability": 0.99720698595047
+    },
+    {
+      "word": "with",
+      "start": 1.34,
+      "end": 1.7,
+      "probability": 0.9965847730636597
+    },
+    {
+      "word": "the",
+      "start": 1.7,
+      "end": 1.92,
+      "probability": 0.9722527265548706
+    },
+    {
+      "word": "specialist",
+      "start": 1.92,
+      "end": 2.32,
+      "probability": 0.8360497355461121
+    },
+    {
+      "word": "before",
+      "start": 2.32,
+      "end": 2.74,
+      "probability": 0.9972661733627319
+    },
+    {
+      "word": "next",
+      "start": 2.74,
+      "end": 3.08,
+      "probability": 0.9970743656158447
+    },
+    {
+      "word": "month?",
+      "start": 3.08,
+      "end": 3.4,
+      "probability": 0.9985675811767578
+    },
+    {
+      "word": "No",
+      "start": 5.14,
+      "end": 5.4,
+      "probability": 0.9223891496658325
+    },
+    {
+      "word": "specialist",
+      "start": 5.4,
+      "end": 5.92,
+      "probability": 0.9529370069503784
+    },
+    {
+      "word": "openings",
+      "start": 5.92,
+      "end": 6.46,
+      "probability": 0.9961708188056946
+    },
+    {
+      "word": "remain",
+      "start": 6.46,
+      "end": 6.98,
+      "probability": 0.9970656037330627
+    },
+    {
+      "word": "before",
+      "start": 6.98,
+      "end": 7.42,
+      "probability": 0.9991044402122498
+    },
+    {
+      "word": "next",
+      "start": 7.42,
+      "end": 7.74,
+      "probability": 0.9992239475250244
+    },
+    {
+      "word": "month.",
+      "start": 7.74,
+      "end": 8.1,
+      "probability": 0.9994364380836487
+    },
+    {
+      "word": "I",
+      "start": 11.500000000000002,
+      "end": 12.22,
+      "probability": 0.9943444728851318
+    },
+    {
+      "word": "can",
+      "start": 12.22,
+      "end": 12.36,
+      "probability": 0.9996874332427979
+    },
+    {
+      "word": "review",
+      "start": 12.36,
+      "end": 12.64,
+      "probability": 0.99864262342453
+    },
+    {
+      "word": "the",
+      "start": 12.64,
+      "end": 12.84,
+      "probability": 0.9992203712463379
+    },
+    {
+      "word": "earliest",
+      "start": 12.84,
+      "end": 13.26,
+      "probability": 0.9959455132484436
+    },
+    {
+      "word": "later",
+      "start": 13.26,
+      "end": 13.54,
+      "probability": 0.9406141042709351
+    },
+    {
+      "word": "dates",
+      "start": 13.54,
+      "end": 13.94,
+      "probability": 0.9967302083969116
+    },
+    {
+      "word": "and",
+      "start": 13.94,
+      "end": 14.46,
+      "probability": 0.8778213262557983
+    },
+    {
+      "word": "check",
+      "start": 14.46,
+      "end": 14.74,
+      "probability": 0.9986936450004578
+    },
+    {
+      "word": "whether",
+      "start": 14.74,
+      "end": 15.02,
+      "probability": 0.9979416728019714
+    },
+    {
+      "word": "a",
+      "start": 15.02,
+      "end": 15.22,
+      "probability": 0.9982870221138
+    },
+    {
+      "word": "waiting",
+      "start": 15.22,
+      "end": 15.46,
+      "probability": 0.9829897880554199
+    },
+    {
+      "word": "list",
+      "start": 15.46,
+      "end": 15.76,
+      "probability": 0.9974755644798279
+    },
+    {
+      "word": "is",
+      "start": 15.76,
+      "end": 15.96,
+      "probability": 0.9991788268089294
+    },
+    {
+      "word": "available.",
+      "start": 15.96,
+      "end": 16.32,
+      "probability": 0.999670147895813
+    }
+  ],
+  "model": "small.en"
+}

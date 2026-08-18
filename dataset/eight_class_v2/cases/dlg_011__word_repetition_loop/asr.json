@@ -1,0 +1,222 @@
+{
+  "text": "My appointment conflicts with work, so I need another time. I can search for another time that avoids your work conflict. I will confirm the new slot before releasing the existing appointment. Appointment. Appointment. Appointment. Appointment.",
+  "words": [
+    {
+      "word": "My",
+      "start": 0.0,
+      "end": 0.56,
+      "probability": 0.7059423923492432
+    },
+    {
+      "word": "appointment",
+      "start": 0.56,
+      "end": 0.98,
+      "probability": 0.9952763319015503
+    },
+    {
+      "word": "conflicts",
+      "start": 0.98,
+      "end": 1.52,
+      "probability": 0.9975947737693787
+    },
+    {
+      "word": "with",
+      "start": 1.52,
+      "end": 1.78,
+      "probability": 0.9991092085838318
+    },
+    {
+      "word": "work,",
+      "start": 1.78,
+      "end": 2.06,
+      "probability": 0.99764484167099
+    },
+    {
+      "word": "so",
+      "start": 2.06,
+      "end": 2.6,
+      "probability": 0.997195839881897
+    },
+    {
+      "word": "I",
+      "start": 2.6,
+      "end": 2.76,
+      "probability": 0.9898002743721008
+    },
+    {
+      "word": "need",
+      "start": 2.76,
+      "end": 2.98,
+      "probability": 0.9987154006958008
+    },
+    {
+      "word": "another",
+      "start": 2.98,
+      "end": 3.32,
+      "probability": 0.9981786012649536
+    },
+    {
+      "word": "time.",
+      "start": 3.32,
+      "end": 3.78,
+      "probability": 0.9993529915809631
+    },
+    {
+      "word": "I",
+      "start": 5.66,
+      "end": 5.66,
+      "probability": 0.9434822201728821
+    },
+    {
+      "word": "can",
+      "start": 5.66,
+      "end": 5.82,
+      "probability": 0.9171904921531677
+    },
+    {
+      "word": "search",
+      "start": 5.82,
+      "end": 6.06,
+      "probability": 0.9981208443641663
+    },
+    {
+      "word": "for",
+      "start": 6.06,
+      "end": 6.3,
+      "probability": 0.998698353767395
+    },
+    {
+      "word": "another",
+      "start": 6.3,
+      "end": 6.52,
+      "probability": 0.9958838820457458
+    },
+    {
+      "word": "time",
+      "start": 6.52,
+      "end": 6.94,
+      "probability": 0.9993306398391724
+    },
+    {
+      "word": "that",
+      "start": 6.94,
+      "end": 7.16,
+      "probability": 0.9960713386535645
+    },
+    {
+      "word": "avoids",
+      "start": 7.16,
+      "end": 7.52,
+      "probability": 0.994797945022583
+    },
+    {
+      "word": "your",
+      "start": 7.52,
+      "end": 7.74,
+      "probability": 0.997275173664093
+    },
+    {
+      "word": "work",
+      "start": 7.74,
+      "end": 7.98,
+      "probability": 0.9918739199638367
+    },
+    {
+      "word": "conflict.",
+      "start": 7.98,
+      "end": 8.52,
+      "probability": 0.9842889904975891
+    },
+    {
+      "word": "I",
+      "start": 9.16,
+      "end": 9.4,
+      "probability": 0.995782732963562
+    },
+    {
+      "word": "will",
+      "start": 9.4,
+      "end": 9.52,
+      "probability": 0.9963746666908264
+    },
+    {
+      "word": "confirm",
+      "start": 9.52,
+      "end": 9.88,
+      "probability": 0.998986542224884
+    },
+    {
+      "word": "the",
+      "start": 9.88,
+      "end": 10.08,
+      "probability": 0.9986808896064758
+    },
+    {
+      "word": "new",
+      "start": 10.08,
+      "end": 10.24,
+      "probability": 0.9959691762924194
+    },
+    {
+      "word": "slot",
+      "start": 10.24,
+      "end": 10.62,
+      "probability": 0.9971843361854553
+    },
+    {
+      "word": "before",
+      "start": 10.62,
+      "end": 11.0,
+      "probability": 0.9926855564117432
+    },
+    {
+      "word": "releasing",
+      "start": 11.0,
+      "end": 11.42,
+      "probability": 0.9981861710548401
+    },
+    {
+      "word": "the",
+      "start": 11.42,
+      "end": 11.7,
+      "probability": 0.9987232089042664
+    },
+    {
+      "word": "existing",
+      "start": 11.7,
+      "end": 12.14,
+      "probability": 0.9973928928375244
+    },
+    {
+      "word": "appointment.",
+      "start": 12.14,
+      "end": 12.64,
+      "probability": 0.9898515939712524
+    },
+    {
+      "word": "Appointment.",
+      "start": 13.24,
+      "end": 13.58,
+      "probability": 0.726168766617775
+    },
+    {
+      "word": "Appointment.",
+      "start": 14.02,
+      "end": 14.46,
+      "probability": 0.9764919579029083
+    },
+    {
+      "word": "Appointment.",
+      "start": 14.92,
+      "end": 15.36,
+      "probability": 0.9876947700977325
+    },
+    {
+      "word": "Appointment.",
+      "start": 15.94,
+      "end": 16.22,
+      "probability": 0.9885179996490479
+    }
+  ],
+  "model": "small.en"
+}

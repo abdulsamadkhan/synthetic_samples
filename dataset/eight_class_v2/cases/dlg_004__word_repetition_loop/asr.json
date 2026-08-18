@@ -1,0 +1,246 @@
+{
+  "text": "Do you have a first-time appointment available after 3 o'clock? I will check the schedule, schedule, schedule, schedule, schedule for first-time visits after 3 o'clock. Then I can offer the available choices and confirm your selection.",
+  "words": [
+    {
+      "word": "Do",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.8236100673675537
+    },
+    {
+      "word": "you",
+      "start": 0.38,
+      "end": 0.48,
+      "probability": 0.9963322281837463
+    },
+    {
+      "word": "have",
+      "start": 0.48,
+      "end": 0.6,
+      "probability": 0.9988265633583069
+    },
+    {
+      "word": "a",
+      "start": 0.6,
+      "end": 0.76,
+      "probability": 0.9952661991119385
+    },
+    {
+      "word": "first",
+      "start": 0.76,
+      "end": 0.92,
+      "probability": 0.9800106287002563
+    },
+    {
+      "word": "-time",
+      "start": 0.92,
+      "end": 1.18,
+      "probability": 0.7821432650089264
+    },
+    {
+      "word": "appointment",
+      "start": 1.18,
+      "end": 1.62,
+      "probability": 0.9961417317390442
+    },
+    {
+      "word": "available",
+      "start": 1.62,
+      "end": 2.08,
+      "probability": 0.980588972568512
+    },
+    {
+      "word": "after",
+      "start": 2.08,
+      "end": 2.54,
+      "probability": 0.9984758496284485
+    },
+    {
+      "word": "3",
+      "start": 2.54,
+      "end": 2.92,
+      "probability": 0.49873316287994385
+    },
+    {
+      "word": "o",
+      "start": 2.92,
+      "end": 3.0,
+      "probability": 0.953322172164917
+    },
+    {
+      "word": "'clock?",
+      "start": 3.0,
+      "end": 3.3,
+      "probability": 0.9878684282302856
+    },
+    {
+      "word": "I",
+      "start": 4.86,
+      "end": 5.16,
+      "probability": 0.9610542058944702
+    },
+    {
+      "word": "will",
+      "start": 5.16,
+      "end": 5.3,
+      "probability": 0.997307538986206
+    },
+    {
+      "word": "check",
+      "start": 5.3,
+      "end": 5.54,
+      "probability": 0.9972732663154602
+    },
+    {
+      "word": "the",
+      "start": 5.54,
+      "end": 5.78,
+      "probability": 0.9966773986816406
+    },
+    {
+      "word": "schedule,",
+      "start": 5.78,
+      "end": 6.1,
+      "probability": 0.7846713066101074
+    },
+    {
+      "word": "schedule,",
+      "start": 6.66,
+      "end": 6.76,
+      "probability": 0.9512287974357605
+    },
+    {
+      "word": "schedule,",
+      "start": 7.34,
+      "end": 7.54,
+      "probability": 0.9963343143463135
+    },
+    {
+      "word": "schedule,",
+      "start": 8.04,
+      "end": 8.32,
+      "probability": 0.9976194500923157
+    },
+    {
+      "word": "schedule",
+      "start": 8.92,
+      "end": 9.02,
+      "probability": 0.9931581616401672
+    },
+    {
+      "word": "for",
+      "start": 9.02,
+      "end": 9.38,
+      "probability": 0.9626902937889099
+    },
+    {
+      "word": "first",
+      "start": 9.38,
+      "end": 9.68,
+      "probability": 0.9940348267555237
+    },
+    {
+      "word": "-time",
+      "start": 9.68,
+      "end": 9.96,
+      "probability": 0.9404188394546509
+    },
+    {
+      "word": "visits",
+      "start": 9.96,
+      "end": 10.24,
+      "probability": 0.996695876121521
+    },
+    {
+      "word": "after",
+      "start": 10.24,
+      "end": 10.64,
+      "probability": 0.9952711462974548
+    },
+    {
+      "word": "3",
+      "start": 10.64,
+      "end": 10.96,
+      "probability": 0.9717456698417664
+    },
+    {
+      "word": "o",
+      "start": 10.96,
+      "end": 11.08,
+      "probability": 0.9972862005233765
+    },
+    {
+      "word": "'clock.",
+      "start": 11.08,
+      "end": 11.42,
+      "probability": 0.9971699416637421
+    },
+    {
+      "word": "Then",
+      "start": 12.1,
+      "end": 12.28,
+      "probability": 0.9933171272277832
+    },
+    {
+      "word": "I",
+      "start": 12.28,
+      "end": 12.46,
+      "probability": 0.7098529934883118
+    },
+    {
+      "word": "can",
+      "start": 12.46,
+      "end": 12.6,
+      "probability": 0.9989790916442871
+    },
+    {
+      "word": "offer",
+      "start": 12.6,
+      "end": 12.86,
+      "probability": 0.9986308217048645
+    },
+    {
+      "word": "the",
+      "start": 12.86,
+      "end": 13.06,
+      "probability": 0.9958111047744751
+    },
+    {
+      "word": "available",
+      "start": 13.06,
+      "end": 13.44,
+      "probability": 0.9987108707427979
+    },
+    {
+      "word": "choices",
+      "start": 13.44,
+      "end": 13.92,
+      "probability": 0.9957419037818909
+    },
+    {
+      "word": "and",
+      "start": 13.92,
+      "end": 14.32,
+      "probability": 0.9699556231498718
+    },
+    {
+      "word": "confirm",
+      "start": 14.32,
+      "end": 14.7,
+      "probability": 0.9986288547515869
+    },
+    {
+      "word": "your",
+      "start": 14.7,
+      "end": 14.9,
+      "probability": 0.9983952641487122
+    },
+    {
+      "word": "selection.",
+      "start": 14.9,
+      "end": 15.28,
+      "probability": 0.9994128942489624
+    }
+  ],
+  "model": "small.en"
+}
