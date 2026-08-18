@@ -1,0 +1,272 @@
+{
+  "clip_id": "dlg_015__phrase_repetition_loop",
+  "class_label": "phrase_repetition_loop",
+  "whisper_agent": {
+    "text": "i can cancel the upcoming consultation without choosing a replacement i will confirm the correct reservation before finalizing your request i can cancel the upcoming consultation without choosing a replacement i will confirm the correct reservation before finalizing your request",
+    "words": [
+      {
+        "word": "i",
+        "start": 0.0,
+        "end": 0.5,
+        "probability": 0.008230564184486866
+      },
+      {
+        "word": "can",
+        "start": 0.5,
+        "end": 0.64,
+        "probability": 0.9465972781181335
+      },
+      {
+        "word": "cancel",
+        "start": 0.64,
+        "end": 0.94,
+        "probability": 0.9901116490364075
+      },
+      {
+        "word": "the",
+        "start": 0.94,
+        "end": 1.16,
+        "probability": 0.9962971806526184
+      },
+      {
+        "word": "upcoming",
+        "start": 1.16,
+        "end": 1.58,
+        "probability": 0.982444703578949
+      },
+      {
+        "word": "consultation",
+        "start": 1.58,
+        "end": 2.24,
+        "probability": 0.9861089587211609
+      },
+      {
+        "word": "without",
+        "start": 2.24,
+        "end": 2.72,
+        "probability": 0.9789724946022034
+      },
+      {
+        "word": "choosing",
+        "start": 2.72,
+        "end": 3.14,
+        "probability": 0.9920756816864014
+      },
+      {
+        "word": "a",
+        "start": 3.14,
+        "end": 3.38,
+        "probability": 0.9916021227836609
+      },
+      {
+        "word": "replacement",
+        "start": 3.38,
+        "end": 3.8,
+        "probability": 0.9975247979164124
+      },
+      {
+        "word": "i",
+        "start": 3.8,
+        "end": 4.5,
+        "probability": 0.5049118995666504
+      },
+      {
+        "word": "will",
+        "start": 4.5,
+        "end": 4.64,
+        "probability": 0.990131139755249
+      },
+      {
+        "word": "confirm",
+        "start": 4.64,
+        "end": 5.0,
+        "probability": 0.9947906732559204
+      },
+      {
+        "word": "the",
+        "start": 5.0,
+        "end": 5.22,
+        "probability": 0.997328519821167
+      },
+      {
+        "word": "correct",
+        "start": 5.22,
+        "end": 5.52,
+        "probability": 0.9971299767494202
+      },
+      {
+        "word": "reservation",
+        "start": 5.52,
+        "end": 6.1,
+        "probability": 0.9923680424690247
+      },
+      {
+        "word": "before",
+        "start": 6.1,
+        "end": 6.6,
+        "probability": 0.992797315120697
+      },
+      {
+        "word": "finalizing",
+        "start": 6.6,
+        "end": 7.32,
+        "probability": 0.9890979528427124
+      },
+      {
+        "word": "your",
+        "start": 7.32,
+        "end": 7.52,
+        "probability": 0.9920094013214111
+      },
+      {
+        "word": "request",
+        "start": 7.52,
+        "end": 7.96,
+        "probability": 0.9964942336082458
+      },
+      {
+        "word": "i",
+        "start": 7.96,
+        "end": 8.68,
+        "probability": 0.8991125822067261
+      },
+      {
+        "word": "can",
+        "start": 8.68,
+        "end": 8.84,
+        "probability": 0.9839874505996704
+      },
+      {
+        "word": "cancel",
+        "start": 8.84,
+        "end": 9.18,
+        "probability": 0.9977551102638245
+      },
+      {
+        "word": "the",
+        "start": 9.18,
+        "end": 9.36,
+        "probability": 0.9991957545280457
+      },
+      {
+        "word": "upcoming",
+        "start": 9.36,
+        "end": 9.76,
+        "probability": 0.9974988102912903
+      },
+      {
+        "word": "consultation",
+        "start": 9.76,
+        "end": 10.42,
+        "probability": 0.9969760179519653
+      },
+      {
+        "word": "without",
+        "start": 10.42,
+        "end": 10.9,
+        "probability": 0.9970833659172058
+      },
+      {
+        "word": "choosing",
+        "start": 10.9,
+        "end": 11.34,
+        "probability": 0.9977506995201111
+      },
+      {
+        "word": "a",
+        "start": 11.34,
+        "end": 11.54,
+        "probability": 0.99652099609375
+      },
+      {
+        "word": "replacement",
+        "start": 11.54,
+        "end": 12.0,
+        "probability": 0.9990512728691101
+      },
+      {
+        "word": "i",
+        "start": 12.0,
+        "end": 12.78,
+        "probability": 0.9360858798027039
+      },
+      {
+        "word": "will",
+        "start": 12.78,
+        "end": 12.94,
+        "probability": 0.9984311461448669
+      },
+      {
+        "word": "confirm",
+        "start": 12.94,
+        "end": 13.3,
+        "probability": 0.9989564418792725
+      },
+      {
+        "word": "the",
+        "start": 13.3,
+        "end": 13.52,
+        "probability": 0.9992101192474365
+      },
+      {
+        "word": "correct",
+        "start": 13.52,
+        "end": 13.84,
+        "probability": 0.9975658655166626
+      },
+      {
+        "word": "reservation",
+        "start": 13.84,
+        "end": 14.46,
+        "probability": 0.9980418682098389
+      },
+      {
+        "word": "before",
+        "start": 14.46,
+        "end": 14.9,
+        "probability": 0.9981276392936707
+      },
+      {
+        "word": "finalizing",
+        "start": 14.9,
+        "end": 15.62,
+        "probability": 0.9984072148799896
+      },
+      {
+        "word": "your",
+        "start": 15.62,
+        "end": 15.84,
+        "probability": 0.9967030882835388
+      },
+      {
+        "word": "request",
+        "start": 15.84,
+        "end": 16.2,
+        "probability": 0.9982718229293823
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 23.85,
+      "rms": 0.055901,
+      "peak": 0.656372,
+      "asr_text": "i can cancel the upcoming consultation without choosing a replacement i will confirm the correct reservation before finalizing your request i can cancel the upcoming consultation without choosing a replacement i will confirm the correct reservation before finalizing your request",
+      "expected_duplicate_similarity": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_015__phrase_repetition_loop",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text contains the full phrase 'i can cancel the upcoming consultation without choosing a replacement i will confirm the correct reservation before finalizing your request' repeated twice.",
+      "expected_duplicate_similarity is 1.0, confirming exact phrase repetition."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.744355+00:00"
+}

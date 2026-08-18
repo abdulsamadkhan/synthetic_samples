@@ -1,0 +1,12 @@
+[
+  {
+    "speaker": "user",
+    "text": "Is there a follow-up slot available early on Friday?"
+  },
+  {
+    "speaker": "agent",
+    "expected_text": "I can look for an early Friday follow-up slot. I will check the schedule and tell you which times can be booked.",
+    "text": null,
+    "status": "requires_asr"
+  }
+]

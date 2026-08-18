@@ -1,0 +1,269 @@
+{
+  "clip_id": "dlg_012__phrase_repetition_loop",
+  "class_label": "phrase_repetition_loop",
+  "whisper_agent": {
+    "text": "I will review openings during the following week. After you select an option, I can update next Monday's existing reservation. I will review openings during the following week. After you select an option, I can update next Monday's existing reservation.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.5,
+        "probability": 0.9013594388961792
+      },
+      {
+        "word": "will",
+        "start": 0.5,
+        "end": 0.62,
+        "probability": 0.9967086315155029
+      },
+      {
+        "word": "review",
+        "start": 0.62,
+        "end": 0.92,
+        "probability": 0.9939458966255188
+      },
+      {
+        "word": "openings",
+        "start": 0.92,
+        "end": 1.4,
+        "probability": 0.9127424359321594
+      },
+      {
+        "word": "during",
+        "start": 1.4,
+        "end": 1.72,
+        "probability": 0.997619092464447
+      },
+      {
+        "word": "the",
+        "start": 1.72,
+        "end": 1.9,
+        "probability": 0.9985067248344421
+      },
+      {
+        "word": "following",
+        "start": 1.9,
+        "end": 2.16,
+        "probability": 0.9992702603340149
+      },
+      {
+        "word": "week.",
+        "start": 2.16,
+        "end": 2.6,
+        "probability": 0.9978950023651123
+      },
+      {
+        "word": "After",
+        "start": 3.2,
+        "end": 3.3,
+        "probability": 0.9911144971847534
+      },
+      {
+        "word": "you",
+        "start": 3.3,
+        "end": 3.52,
+        "probability": 0.9992589354515076
+      },
+      {
+        "word": "select",
+        "start": 3.52,
+        "end": 3.82,
+        "probability": 0.997908353805542
+      },
+      {
+        "word": "an",
+        "start": 3.82,
+        "end": 4.02,
+        "probability": 0.9964385032653809
+      },
+      {
+        "word": "option,",
+        "start": 4.02,
+        "end": 4.32,
+        "probability": 0.9953944683074951
+      },
+      {
+        "word": "I",
+        "start": 4.58,
+        "end": 4.74,
+        "probability": 0.9963340759277344
+      },
+      {
+        "word": "can",
+        "start": 4.74,
+        "end": 4.86,
+        "probability": 0.9976835250854492
+      },
+      {
+        "word": "update",
+        "start": 4.86,
+        "end": 5.22,
+        "probability": 0.9968904852867126
+      },
+      {
+        "word": "next",
+        "start": 5.22,
+        "end": 5.56,
+        "probability": 0.9531738758087158
+      },
+      {
+        "word": "Monday's",
+        "start": 5.56,
+        "end": 6.16,
+        "probability": 0.9822236895561218
+      },
+      {
+        "word": "existing",
+        "start": 6.16,
+        "end": 6.64,
+        "probability": 0.9915033578872681
+      },
+      {
+        "word": "reservation.",
+        "start": 6.64,
+        "end": 7.16,
+        "probability": 0.9724351763725281
+      },
+      {
+        "word": "I",
+        "start": 7.9,
+        "end": 8.06,
+        "probability": 0.9361231327056885
+      },
+      {
+        "word": "will",
+        "start": 8.06,
+        "end": 8.2,
+        "probability": 0.9990056157112122
+      },
+      {
+        "word": "review",
+        "start": 8.2,
+        "end": 8.5,
+        "probability": 0.9988215565681458
+      },
+      {
+        "word": "openings",
+        "start": 8.5,
+        "end": 9.04,
+        "probability": 0.9941589832305908
+      },
+      {
+        "word": "during",
+        "start": 9.04,
+        "end": 9.32,
+        "probability": 0.9982945322990417
+      },
+      {
+        "word": "the",
+        "start": 9.32,
+        "end": 9.5,
+        "probability": 0.9992918968200684
+      },
+      {
+        "word": "following",
+        "start": 9.5,
+        "end": 9.82,
+        "probability": 0.999731719493866
+      },
+      {
+        "word": "week.",
+        "start": 9.82,
+        "end": 10.22,
+        "probability": 0.9989995360374451
+      },
+      {
+        "word": "After",
+        "start": 10.8,
+        "end": 11.0,
+        "probability": 0.997692346572876
+      },
+      {
+        "word": "you",
+        "start": 11.0,
+        "end": 11.18,
+        "probability": 0.9996812343597412
+      },
+      {
+        "word": "select",
+        "start": 11.18,
+        "end": 11.46,
+        "probability": 0.9986718893051147
+      },
+      {
+        "word": "an",
+        "start": 11.46,
+        "end": 11.66,
+        "probability": 0.9961948394775391
+      },
+      {
+        "word": "option,",
+        "start": 11.66,
+        "end": 11.98,
+        "probability": 0.9993394017219543
+      },
+      {
+        "word": "I",
+        "start": 12.26,
+        "end": 12.36,
+        "probability": 0.9989457726478577
+      },
+      {
+        "word": "can",
+        "start": 12.36,
+        "end": 12.48,
+        "probability": 0.9992358684539795
+      },
+      {
+        "word": "update",
+        "start": 12.48,
+        "end": 12.88,
+        "probability": 0.9991884827613831
+      },
+      {
+        "word": "next",
+        "start": 12.88,
+        "end": 13.2,
+        "probability": 0.9958558678627014
+      },
+      {
+        "word": "Monday's",
+        "start": 13.2,
+        "end": 13.82,
+        "probability": 0.9975571930408478
+      },
+      {
+        "word": "existing",
+        "start": 13.82,
+        "end": 14.26,
+        "probability": 0.9980923533439636
+      },
+      {
+        "word": "reservation.",
+        "start": 14.26,
+        "end": 14.84,
+        "probability": 0.9992901086807251
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 21.35,
+      "rms": 0.056705,
+      "peak": 0.697449,
+      "asr_text": "I will review openings during the following week. After you select an option, I can update next Monday's existing reservation. I will review openings during the following week. After you select an option, I can update next Monday's existing reservation.",
+      "expected_duplicate_similarity": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_012__phrase_repetition_loop",
+    "verdict": "pass",
+    "reasons": []
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.733555+00:00"
+}

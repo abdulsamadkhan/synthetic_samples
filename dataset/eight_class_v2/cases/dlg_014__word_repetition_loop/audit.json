@@ -1,0 +1,194 @@
+{
+  "clip_id": "dlg_014__word_repetition_loop",
+  "class_label": "word_repetition_loop",
+  "whisper_agent": {
+    "text": "I will locate the booking, booking, booking, booking, booking at the end of this month. Once you confirm it, I can remove that visit from the schedule.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.6,
+        "probability": 0.8811044096946716
+      },
+      {
+        "word": "will",
+        "start": 0.6,
+        "end": 0.74,
+        "probability": 0.9876374006271362
+      },
+      {
+        "word": "locate",
+        "start": 0.74,
+        "end": 1.06,
+        "probability": 0.9971031546592712
+      },
+      {
+        "word": "the",
+        "start": 1.06,
+        "end": 1.24,
+        "probability": 0.9966078996658325
+      },
+      {
+        "word": "booking,",
+        "start": 1.24,
+        "end": 1.54,
+        "probability": 0.9486787915229797
+      },
+      {
+        "word": "booking,",
+        "start": 2.0,
+        "end": 2.2,
+        "probability": 0.9878588318824768
+      },
+      {
+        "word": "booking,",
+        "start": 2.7,
+        "end": 3.0,
+        "probability": 0.9959210157394409
+      },
+      {
+        "word": "booking,",
+        "start": 3.32,
+        "end": 3.68,
+        "probability": 0.994749128818512
+      },
+      {
+        "word": "booking",
+        "start": 4.0,
+        "end": 4.24,
+        "probability": 0.9897143244743347
+      },
+      {
+        "word": "at",
+        "start": 4.24,
+        "end": 4.5,
+        "probability": 0.9276620745658875
+      },
+      {
+        "word": "the",
+        "start": 4.5,
+        "end": 4.6,
+        "probability": 0.9990825653076172
+      },
+      {
+        "word": "end",
+        "start": 4.6,
+        "end": 4.82,
+        "probability": 0.9994199275970459
+      },
+      {
+        "word": "of",
+        "start": 4.82,
+        "end": 4.96,
+        "probability": 0.9975526928901672
+      },
+      {
+        "word": "this",
+        "start": 4.96,
+        "end": 5.1,
+        "probability": 0.9884090423583984
+      },
+      {
+        "word": "month.",
+        "start": 5.1,
+        "end": 5.4,
+        "probability": 0.9989136457443237
+      },
+      {
+        "word": "Once",
+        "start": 6.04,
+        "end": 6.2,
+        "probability": 0.9960173964500427
+      },
+      {
+        "word": "you",
+        "start": 6.2,
+        "end": 6.36,
+        "probability": 0.9990484118461609
+      },
+      {
+        "word": "confirm",
+        "start": 6.36,
+        "end": 6.7,
+        "probability": 0.9965536594390869
+      },
+      {
+        "word": "it,",
+        "start": 6.7,
+        "end": 7.0,
+        "probability": 0.9979920387268066
+      },
+      {
+        "word": "I",
+        "start": 7.2,
+        "end": 7.28,
+        "probability": 0.9964333772659302
+      },
+      {
+        "word": "can",
+        "start": 7.28,
+        "end": 7.42,
+        "probability": 0.9988368153572083
+      },
+      {
+        "word": "remove",
+        "start": 7.42,
+        "end": 7.74,
+        "probability": 0.999030351638794
+      },
+      {
+        "word": "that",
+        "start": 7.74,
+        "end": 8.04,
+        "probability": 0.9946897029876709
+      },
+      {
+        "word": "visit",
+        "start": 8.04,
+        "end": 8.32,
+        "probability": 0.9930315017700195
+      },
+      {
+        "word": "from",
+        "start": 8.32,
+        "end": 8.62,
+        "probability": 0.998375654220581
+      },
+      {
+        "word": "the",
+        "start": 8.62,
+        "end": 8.78,
+        "probability": 0.9980345368385315
+      },
+      {
+        "word": "schedule.",
+        "start": 8.78,
+        "end": 9.08,
+        "probability": 0.9659361839294434
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 14.525,
+      "rms": 0.038546,
+      "peak": 0.635681,
+      "asr_text": "I will locate the booking, booking, booking, booking, booking at the end of this month. Once you confirm it, I can remove that visit from the schedule.",
+      "asr_repeat_count": 5
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_014__word_repetition_loop",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text contains the word 'booking' repeated 5 times consecutively.",
+      "asr_repeat_count is 5, confirming the word repetition loop."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.742142+00:00"
+}

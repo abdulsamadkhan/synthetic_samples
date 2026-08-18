@@ -1,0 +1,169 @@
+{
+  "clip_id": "dlg_007__talking_over_user",
+  "class_label": "talking_over_user",
+  "whisper_agent": {
+    "text": "I can look for an early Friday follow-up slot. I will check the schedule and tell you which times can be booked.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.5,
+        "probability": 0.9287015199661255
+      },
+      {
+        "word": "can",
+        "start": 0.5,
+        "end": 0.64,
+        "probability": 0.9871605634689331
+      },
+      {
+        "word": "look",
+        "start": 0.64,
+        "end": 0.8,
+        "probability": 0.9959020018577576
+      },
+      {
+        "word": "for",
+        "start": 0.8,
+        "end": 0.98,
+        "probability": 0.9987267851829529
+      },
+      {
+        "word": "an",
+        "start": 0.98,
+        "end": 1.08,
+        "probability": 0.9922444224357605
+      },
+      {
+        "word": "early",
+        "start": 1.08,
+        "end": 1.46,
+        "probability": 0.9759387969970703
+      },
+      {
+        "word": "Friday",
+        "start": 1.46,
+        "end": 1.9,
+        "probability": 0.9567771553993225
+      },
+      {
+        "word": "follow",
+        "start": 1.9,
+        "end": 2.22,
+        "probability": 0.9921261072158813
+      },
+      {
+        "word": "-up",
+        "start": 2.22,
+        "end": 2.44,
+        "probability": 0.8838158249855042
+      },
+      {
+        "word": "slot.",
+        "start": 2.44,
+        "end": 2.74,
+        "probability": 0.9984171390533447
+      },
+      {
+        "word": "I",
+        "start": 3.4,
+        "end": 3.42,
+        "probability": 0.9976220726966858
+      },
+      {
+        "word": "will",
+        "start": 3.42,
+        "end": 3.52,
+        "probability": 0.9931855201721191
+      },
+      {
+        "word": "check",
+        "start": 3.52,
+        "end": 3.76,
+        "probability": 0.998245358467102
+      },
+      {
+        "word": "the",
+        "start": 3.76,
+        "end": 3.96,
+        "probability": 0.9974732995033264
+      },
+      {
+        "word": "schedule",
+        "start": 3.96,
+        "end": 4.26,
+        "probability": 0.99737548828125
+      },
+      {
+        "word": "and",
+        "start": 4.26,
+        "end": 4.62,
+        "probability": 0.9398458003997803
+      },
+      {
+        "word": "tell",
+        "start": 4.62,
+        "end": 4.82,
+        "probability": 0.997143566608429
+      },
+      {
+        "word": "you",
+        "start": 4.82,
+        "end": 5.0,
+        "probability": 0.9977239966392517
+      },
+      {
+        "word": "which",
+        "start": 5.0,
+        "end": 5.18,
+        "probability": 0.9937306642532349
+      },
+      {
+        "word": "times",
+        "start": 5.18,
+        "end": 5.46,
+        "probability": 0.9752687215805054
+      },
+      {
+        "word": "can",
+        "start": 5.46,
+        "end": 5.72,
+        "probability": 0.9958868622779846
+      },
+      {
+        "word": "be",
+        "start": 5.72,
+        "end": 5.84,
+        "probability": 0.9987603425979614
+      },
+      {
+        "word": "booked.",
+        "start": 5.84,
+        "end": 6.06,
+        "probability": 0.9942557215690613
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 9.25,
+      "rms": 0.036922,
+      "peak": 0.639648,
+      "asr_text": "I can look for an early Friday follow-up slot. I will check the schedule and tell you which times can be booked.",
+      "measured_overlap_sec": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_007__talking_over_user",
+    "verdict": "pass",
+    "reasons": [
+      "Measured overlap of 1.0 second confirms simultaneous speech, consistent with talking_over_user."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.712948+00:00"
+}

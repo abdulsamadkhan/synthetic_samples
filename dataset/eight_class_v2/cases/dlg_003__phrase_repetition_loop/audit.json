@@ -1,0 +1,308 @@
+{
+  "clip_id": "dlg_003__phrase_repetition_loop",
+  "class_label": "phrase_repetition_loop",
+  "whisper_agent": {
+    "text": "I can search for the earliest new patient visit. I will compare the open slots and confirm the first suitable option with you. I can search for the earliest new patient visit. I will compare the open slots and confirm the first suitable option with you.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.5,
+        "probability": 0.8581594228744507
+      },
+      {
+        "word": "can",
+        "start": 0.5,
+        "end": 0.62,
+        "probability": 0.9272155165672302
+      },
+      {
+        "word": "search",
+        "start": 0.62,
+        "end": 0.86,
+        "probability": 0.9904754757881165
+      },
+      {
+        "word": "for",
+        "start": 0.86,
+        "end": 1.1,
+        "probability": 0.996912956237793
+      },
+      {
+        "word": "the",
+        "start": 1.1,
+        "end": 1.22,
+        "probability": 0.9957464337348938
+      },
+      {
+        "word": "earliest",
+        "start": 1.22,
+        "end": 1.58,
+        "probability": 0.9694408178329468
+      },
+      {
+        "word": "new",
+        "start": 1.58,
+        "end": 1.88,
+        "probability": 0.9916495084762573
+      },
+      {
+        "word": "patient",
+        "start": 1.88,
+        "end": 2.24,
+        "probability": 0.9919866323471069
+      },
+      {
+        "word": "visit.",
+        "start": 2.24,
+        "end": 2.58,
+        "probability": 0.9979259967803955
+      },
+      {
+        "word": "I",
+        "start": 3.14,
+        "end": 3.16,
+        "probability": 0.9937562942504883
+      },
+      {
+        "word": "will",
+        "start": 3.16,
+        "end": 3.26,
+        "probability": 0.9959040284156799
+      },
+      {
+        "word": "compare",
+        "start": 3.26,
+        "end": 3.54,
+        "probability": 0.9900179505348206
+      },
+      {
+        "word": "the",
+        "start": 3.54,
+        "end": 3.7,
+        "probability": 0.9972701668739319
+      },
+      {
+        "word": "open",
+        "start": 3.7,
+        "end": 3.98,
+        "probability": 0.9756827354431152
+      },
+      {
+        "word": "slots",
+        "start": 3.98,
+        "end": 4.32,
+        "probability": 0.9961511492729187
+      },
+      {
+        "word": "and",
+        "start": 4.32,
+        "end": 4.66,
+        "probability": 0.9709045886993408
+      },
+      {
+        "word": "confirm",
+        "start": 4.66,
+        "end": 5.06,
+        "probability": 0.9977317452430725
+      },
+      {
+        "word": "the",
+        "start": 5.06,
+        "end": 5.28,
+        "probability": 0.996990442276001
+      },
+      {
+        "word": "first",
+        "start": 5.28,
+        "end": 5.5,
+        "probability": 0.9930673837661743
+      },
+      {
+        "word": "suitable",
+        "start": 5.5,
+        "end": 5.86,
+        "probability": 0.9963316321372986
+      },
+      {
+        "word": "option",
+        "start": 5.86,
+        "end": 6.34,
+        "probability": 0.9968718886375427
+      },
+      {
+        "word": "with",
+        "start": 6.34,
+        "end": 6.56,
+        "probability": 0.997003972530365
+      },
+      {
+        "word": "you.",
+        "start": 6.56,
+        "end": 6.82,
+        "probability": 0.9986326098442078
+      },
+      {
+        "word": "I",
+        "start": 7.28,
+        "end": 7.54,
+        "probability": 0.9748870730400085
+      },
+      {
+        "word": "can",
+        "start": 7.54,
+        "end": 7.7,
+        "probability": 0.8522306084632874
+      },
+      {
+        "word": "search",
+        "start": 7.7,
+        "end": 7.98,
+        "probability": 0.9977079629898071
+      },
+      {
+        "word": "for",
+        "start": 7.98,
+        "end": 8.22,
+        "probability": 0.9984685778617859
+      },
+      {
+        "word": "the",
+        "start": 8.22,
+        "end": 8.34,
+        "probability": 0.9994221925735474
+      },
+      {
+        "word": "earliest",
+        "start": 8.34,
+        "end": 8.72,
+        "probability": 0.9983034133911133
+      },
+      {
+        "word": "new",
+        "start": 8.72,
+        "end": 9.02,
+        "probability": 0.9963943362236023
+      },
+      {
+        "word": "patient",
+        "start": 9.02,
+        "end": 9.38,
+        "probability": 0.9980760812759399
+      },
+      {
+        "word": "visit.",
+        "start": 9.38,
+        "end": 9.72,
+        "probability": 0.9991248250007629
+      },
+      {
+        "word": "I",
+        "start": 10.22,
+        "end": 10.28,
+        "probability": 0.9978160858154297
+      },
+      {
+        "word": "will",
+        "start": 10.28,
+        "end": 10.38,
+        "probability": 0.998796820640564
+      },
+      {
+        "word": "compare",
+        "start": 10.38,
+        "end": 10.66,
+        "probability": 0.9967825412750244
+      },
+      {
+        "word": "the",
+        "start": 10.66,
+        "end": 10.84,
+        "probability": 0.997938334941864
+      },
+      {
+        "word": "open",
+        "start": 10.84,
+        "end": 11.14,
+        "probability": 0.9960410594940186
+      },
+      {
+        "word": "slots",
+        "start": 11.14,
+        "end": 11.54,
+        "probability": 0.9991238713264465
+      },
+      {
+        "word": "and",
+        "start": 11.54,
+        "end": 11.82,
+        "probability": 0.9910129904747009
+      },
+      {
+        "word": "confirm",
+        "start": 11.82,
+        "end": 12.2,
+        "probability": 0.9985582232475281
+      },
+      {
+        "word": "the",
+        "start": 12.2,
+        "end": 12.42,
+        "probability": 0.9986563920974731
+      },
+      {
+        "word": "first",
+        "start": 12.42,
+        "end": 12.68,
+        "probability": 0.9985829591751099
+      },
+      {
+        "word": "suitable",
+        "start": 12.68,
+        "end": 13.02,
+        "probability": 0.9977397918701172
+      },
+      {
+        "word": "option",
+        "start": 13.02,
+        "end": 13.48,
+        "probability": 0.9976950287818909
+      },
+      {
+        "word": "with",
+        "start": 13.48,
+        "end": 13.7,
+        "probability": 0.999122679233551
+      },
+      {
+        "word": "you.",
+        "start": 13.7,
+        "end": 13.94,
+        "probability": 0.9995703101158142
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 20.2,
+      "rms": 0.056937,
+      "peak": 0.682098,
+      "asr_text": "I can search for the earliest new patient visit. I will compare the open slots and confirm the first suitable option with you. I can search for the earliest new patient visit. I will compare the open slots and confirm the first suitable option with you.",
+      "expected_duplicate_similarity": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_003__phrase_repetition_loop",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text contains exact repetition of the phrase 'I can search for the earliest new patient visit. I will compare the open slots and confirm the first suitable option with you.'",
+      "asr_similarity is 1.0, consistent with a repetition loop."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.691193+00:00"
+}

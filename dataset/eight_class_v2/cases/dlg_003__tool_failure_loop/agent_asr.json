@@ -1,0 +1,48 @@
+{
+  "text": "That appointment slot could not be confirmed.",
+  "words": [
+    {
+      "word": "That",
+      "start": 0.0,
+      "end": 0.56,
+      "probability": 0.9104260206222534
+    },
+    {
+      "word": "appointment",
+      "start": 0.56,
+      "end": 0.92,
+      "probability": 0.9749969840049744
+    },
+    {
+      "word": "slot",
+      "start": 0.92,
+      "end": 1.24,
+      "probability": 0.9919822812080383
+    },
+    {
+      "word": "could",
+      "start": 1.24,
+      "end": 1.44,
+      "probability": 0.9962260723114014
+    },
+    {
+      "word": "not",
+      "start": 1.44,
+      "end": 1.62,
+      "probability": 0.9983568787574768
+    },
+    {
+      "word": "be",
+      "start": 1.62,
+      "end": 1.8,
+      "probability": 0.9995713829994202
+    },
+    {
+      "word": "confirmed.",
+      "start": 1.8,
+      "end": 2.24,
+      "probability": 0.9980863332748413
+    }
+  ],
+  "model": "small.en"
+}

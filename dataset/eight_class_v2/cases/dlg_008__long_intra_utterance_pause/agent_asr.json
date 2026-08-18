@@ -1,0 +1,150 @@
+{
+  "text": "I will search for a routine follow-up in two weeks. I can then confirm the date and time that best match your request.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.64,
+      "probability": 0.9473181366920471
+    },
+    {
+      "word": "will",
+      "start": 0.64,
+      "end": 0.8,
+      "probability": 0.9928621649742126
+    },
+    {
+      "word": "search",
+      "start": 0.8,
+      "end": 1.0,
+      "probability": 0.998193085193634
+    },
+    {
+      "word": "for",
+      "start": 1.0,
+      "end": 1.26,
+      "probability": 0.9982665777206421
+    },
+    {
+      "word": "a",
+      "start": 1.26,
+      "end": 1.42,
+      "probability": 0.9956499934196472
+    },
+    {
+      "word": "routine",
+      "start": 1.42,
+      "end": 1.72,
+      "probability": 0.8471232056617737
+    },
+    {
+      "word": "follow",
+      "start": 1.72,
+      "end": 2.08,
+      "probability": 0.9934879541397095
+    },
+    {
+      "word": "-up",
+      "start": 2.08,
+      "end": 2.36,
+      "probability": 0.8421393930912018
+    },
+    {
+      "word": "in",
+      "start": 2.36,
+      "end": 2.54,
+      "probability": 0.998494029045105
+    },
+    {
+      "word": "two",
+      "start": 2.54,
+      "end": 2.76,
+      "probability": 0.8696919679641724
+    },
+    {
+      "word": "weeks.",
+      "start": 2.76,
+      "end": 3.14,
+      "probability": 0.9990376234054565
+    },
+    {
+      "word": "I",
+      "start": 6.88,
+      "end": 7.32,
+      "probability": 0.992687463760376
+    },
+    {
+      "word": "can",
+      "start": 7.32,
+      "end": 7.42,
+      "probability": 0.9977298378944397
+    },
+    {
+      "word": "then",
+      "start": 7.42,
+      "end": 7.56,
+      "probability": 0.9943789839744568
+    },
+    {
+      "word": "confirm",
+      "start": 7.56,
+      "end": 7.96,
+      "probability": 0.9992559552192688
+    },
+    {
+      "word": "the",
+      "start": 7.96,
+      "end": 8.2,
+      "probability": 0.9987375140190125
+    },
+    {
+      "word": "date",
+      "start": 8.2,
+      "end": 8.44,
+      "probability": 0.9975124597549438
+    },
+    {
+      "word": "and",
+      "start": 8.44,
+      "end": 8.7,
+      "probability": 0.9961766004562378
+    },
+    {
+      "word": "time",
+      "start": 8.7,
+      "end": 9.0,
+      "probability": 0.9972338080406189
+    },
+    {
+      "word": "that",
+      "start": 9.0,
+      "end": 9.3,
+      "probability": 0.9959279894828796
+    },
+    {
+      "word": "best",
+      "start": 9.3,
+      "end": 9.54,
+      "probability": 0.9975454211235046
+    },
+    {
+      "word": "match",
+      "start": 9.54,
+      "end": 9.8,
+      "probability": 0.9682155847549438
+    },
+    {
+      "word": "your",
+      "start": 9.8,
+      "end": 10.02,
+      "probability": 0.9972986578941345
+    },
+    {
+      "word": "request.",
+      "start": 10.02,
+      "end": 10.4,
+      "probability": 0.9950887560844421
+    }
+  ],
+  "model": "small.en"
+}

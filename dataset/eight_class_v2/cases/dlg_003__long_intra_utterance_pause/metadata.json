@@ -1,0 +1,51 @@
+{
+  "clip_id": "dlg_003__long_intra_utterance_pause",
+  "dialogue_id": "dlg_003",
+  "intent_subtype": "new_patient",
+  "class_label": "long_intra_utterance_pause",
+  "agent_voice": "am_adam",
+  "patient_voice": "af_nicole",
+  "seed": 10002,
+  "status": "generated",
+  "tts_model": "hexgrad/Kokoro-82M",
+  "generation": {
+    "method": "waveform_silence_insertion",
+    "parameters": {
+      "pause_sec": 3.5,
+      "boundary_method": "minimum_rms_near_midpoint"
+    }
+  },
+  "incident": {
+    "start_sec": 8.598041666666667,
+    "end_sec": 12.098041666666667,
+    "evidence": "3.5 seconds of inserted zeros"
+  },
+  "audio": {
+    "user": {
+      "duration_sec": 16.8,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.027268,
+      "peak": 0.434204
+    },
+    "agent": {
+      "duration_sec": 16.8,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.055169,
+      "peak": 0.665955
+    },
+    "mixed": {
+      "duration_sec": 16.8,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.06154,
+      "peak": 0.665955
+    }
+  },
+  "source_cache": [
+    "_cache/kokoro/c73fba9fed40fda4ad3a383a7e634b1eb53d43439af182bb7b64e5e388edd25a.wav",
+    "_cache/kokoro/e48dd85eead1916afcbe84041c1f7487b0131a7436e773d0627c091351fe9f2e.wav"
+  ],
+  "validation_status": "accepted"
+}

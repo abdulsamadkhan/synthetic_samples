@@ -1,0 +1,170 @@
+{
+  "clip_id": "dlg_005__talking_over_user",
+  "class_label": "talking_over_user",
+  "whisper_agent": {
+    "text": "I can check Tuesday afternoon availability for your follow-up visit. I will verify the clinician, time, and location before completing the booking.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.64,
+        "probability": 0.8882160186767578
+      },
+      {
+        "word": "can",
+        "start": 0.64,
+        "end": 0.8,
+        "probability": 0.956802248954773
+      },
+      {
+        "word": "check",
+        "start": 0.8,
+        "end": 1.12,
+        "probability": 0.9909693598747253
+      },
+      {
+        "word": "Tuesday",
+        "start": 1.12,
+        "end": 1.62,
+        "probability": 0.9955325126647949
+      },
+      {
+        "word": "afternoon",
+        "start": 1.62,
+        "end": 2.3,
+        "probability": 0.983737051486969
+      },
+      {
+        "word": "availability",
+        "start": 2.3,
+        "end": 2.94,
+        "probability": 0.9979302883148193
+      },
+      {
+        "word": "for",
+        "start": 2.94,
+        "end": 3.34,
+        "probability": 0.9949797987937927
+      },
+      {
+        "word": "your",
+        "start": 3.34,
+        "end": 3.48,
+        "probability": 0.9959800243377686
+      },
+      {
+        "word": "follow",
+        "start": 3.48,
+        "end": 3.74,
+        "probability": 0.9935697317123413
+      },
+      {
+        "word": "-up",
+        "start": 3.74,
+        "end": 3.96,
+        "probability": 0.9237914085388184
+      },
+      {
+        "word": "visit.",
+        "start": 3.96,
+        "end": 4.28,
+        "probability": 0.9942675232887268
+      },
+      {
+        "word": "I",
+        "start": 4.96,
+        "end": 5.1,
+        "probability": 0.9971526861190796
+      },
+      {
+        "word": "will",
+        "start": 5.1,
+        "end": 5.24,
+        "probability": 0.9984695315361023
+      },
+      {
+        "word": "verify",
+        "start": 5.24,
+        "end": 5.62,
+        "probability": 0.9993926286697388
+      },
+      {
+        "word": "the",
+        "start": 5.62,
+        "end": 5.84,
+        "probability": 0.9982954859733582
+      },
+      {
+        "word": "clinician,",
+        "start": 5.84,
+        "end": 6.32,
+        "probability": 0.9940714538097382
+      },
+      {
+        "word": "time,",
+        "start": 6.78,
+        "end": 7.12,
+        "probability": 0.998439610004425
+      },
+      {
+        "word": "and",
+        "start": 7.64,
+        "end": 7.7,
+        "probability": 0.9985450506210327
+      },
+      {
+        "word": "location",
+        "start": 7.7,
+        "end": 8.24,
+        "probability": 0.9985561966896057
+      },
+      {
+        "word": "before",
+        "start": 8.24,
+        "end": 8.74,
+        "probability": 0.982612133026123
+      },
+      {
+        "word": "completing",
+        "start": 8.74,
+        "end": 9.2,
+        "probability": 0.998680055141449
+      },
+      {
+        "word": "the",
+        "start": 9.2,
+        "end": 9.4,
+        "probability": 0.998198926448822
+      },
+      {
+        "word": "booking.",
+        "start": 9.4,
+        "end": 9.62,
+        "probability": 0.9978162050247192
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 13.2,
+      "rms": 0.026087,
+      "peak": 0.418365,
+      "asr_text": "I can check Tuesday afternoon availability for your follow-up visit. I will verify the clinician, time, and location before completing the booking.",
+      "measured_overlap_sec": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_005__talking_over_user",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence shows 1.0 seconds of measured overlap, consistent with the 'talking_over_user' label.",
+      "Local verdict is 'pass' and no contradictory evidence was found."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.703731+00:00"
+}

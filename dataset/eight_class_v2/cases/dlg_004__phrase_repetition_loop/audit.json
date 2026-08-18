@@ -1,0 +1,321 @@
+{
+  "clip_id": "dlg_004__phrase_repetition_loop",
+  "class_label": "phrase_repetition_loop",
+  "whisper_agent": {
+    "text": "I will check the schedule for first-time visits after 3 o'clock. Then I can offer the available choices and confirm your selection. I will check the schedule for first-time visits after 3 o'clock. Then I can offer the available choices and confirm your selection.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.54,
+        "probability": 0.8954673409461975
+      },
+      {
+        "word": "will",
+        "start": 0.54,
+        "end": 0.68,
+        "probability": 0.9958227872848511
+      },
+      {
+        "word": "check",
+        "start": 0.68,
+        "end": 0.9,
+        "probability": 0.9948533177375793
+      },
+      {
+        "word": "the",
+        "start": 0.9,
+        "end": 1.14,
+        "probability": 0.9974243640899658
+      },
+      {
+        "word": "schedule",
+        "start": 1.14,
+        "end": 1.42,
+        "probability": 0.9861472249031067
+      },
+      {
+        "word": "for",
+        "start": 1.42,
+        "end": 1.7,
+        "probability": 0.997894823551178
+      },
+      {
+        "word": "first",
+        "start": 1.7,
+        "end": 1.94,
+        "probability": 0.988481879234314
+      },
+      {
+        "word": "-time",
+        "start": 1.94,
+        "end": 2.18,
+        "probability": 0.7973662912845612
+      },
+      {
+        "word": "visits",
+        "start": 2.18,
+        "end": 2.5,
+        "probability": 0.9976576566696167
+      },
+      {
+        "word": "after",
+        "start": 2.5,
+        "end": 2.98,
+        "probability": 0.9961859583854675
+      },
+      {
+        "word": "3",
+        "start": 2.98,
+        "end": 3.36,
+        "probability": 0.5105100274085999
+      },
+      {
+        "word": "o",
+        "start": 3.36,
+        "end": 3.46,
+        "probability": 0.9643934965133667
+      },
+      {
+        "word": "'clock.",
+        "start": 3.46,
+        "end": 3.8,
+        "probability": 0.9908606112003326
+      },
+      {
+        "word": "Then",
+        "start": 4.36,
+        "end": 4.6,
+        "probability": 0.9899555444717407
+      },
+      {
+        "word": "I",
+        "start": 4.6,
+        "end": 4.84,
+        "probability": 0.6136797070503235
+      },
+      {
+        "word": "can",
+        "start": 4.84,
+        "end": 4.98,
+        "probability": 0.9975908994674683
+      },
+      {
+        "word": "offer",
+        "start": 4.98,
+        "end": 5.24,
+        "probability": 0.9987068176269531
+      },
+      {
+        "word": "the",
+        "start": 5.24,
+        "end": 5.48,
+        "probability": 0.9964860677719116
+      },
+      {
+        "word": "available",
+        "start": 5.48,
+        "end": 5.86,
+        "probability": 0.9972447156906128
+      },
+      {
+        "word": "choices",
+        "start": 5.86,
+        "end": 6.38,
+        "probability": 0.9927819967269897
+      },
+      {
+        "word": "and",
+        "start": 6.38,
+        "end": 6.88,
+        "probability": 0.9516451954841614
+      },
+      {
+        "word": "confirm",
+        "start": 6.88,
+        "end": 7.28,
+        "probability": 0.9989149570465088
+      },
+      {
+        "word": "your",
+        "start": 7.28,
+        "end": 7.52,
+        "probability": 0.9980337023735046
+      },
+      {
+        "word": "selection.",
+        "start": 7.52,
+        "end": 8.02,
+        "probability": 0.9987006187438965
+      },
+      {
+        "word": "I",
+        "start": 8.62,
+        "end": 8.9,
+        "probability": 0.9923264980316162
+      },
+      {
+        "word": "will",
+        "start": 8.9,
+        "end": 9.06,
+        "probability": 0.9990344047546387
+      },
+      {
+        "word": "check",
+        "start": 9.06,
+        "end": 9.28,
+        "probability": 0.9984138011932373
+      },
+      {
+        "word": "the",
+        "start": 9.28,
+        "end": 9.5,
+        "probability": 0.9984706044197083
+      },
+      {
+        "word": "schedule",
+        "start": 9.5,
+        "end": 9.8,
+        "probability": 0.9978208541870117
+      },
+      {
+        "word": "for",
+        "start": 9.8,
+        "end": 10.08,
+        "probability": 0.9984002709388733
+      },
+      {
+        "word": "first",
+        "start": 10.08,
+        "end": 10.32,
+        "probability": 0.9966961145401001
+      },
+      {
+        "word": "-time",
+        "start": 10.32,
+        "end": 10.62,
+        "probability": 0.9679617583751678
+      },
+      {
+        "word": "visits",
+        "start": 10.62,
+        "end": 10.92,
+        "probability": 0.9973558187484741
+      },
+      {
+        "word": "after",
+        "start": 10.92,
+        "end": 11.38,
+        "probability": 0.9989357590675354
+      },
+      {
+        "word": "3",
+        "start": 11.38,
+        "end": 11.72,
+        "probability": 0.9848891496658325
+      },
+      {
+        "word": "o",
+        "start": 11.72,
+        "end": 11.84,
+        "probability": 0.998852014541626
+      },
+      {
+        "word": "'clock.",
+        "start": 11.84,
+        "end": 12.14,
+        "probability": 0.9990401566028595
+      },
+      {
+        "word": "Then",
+        "start": 12.74,
+        "end": 12.96,
+        "probability": 0.9962539672851562
+      },
+      {
+        "word": "I",
+        "start": 12.96,
+        "end": 13.24,
+        "probability": 0.8656883835792542
+      },
+      {
+        "word": "can",
+        "start": 13.24,
+        "end": 13.38,
+        "probability": 0.9990845918655396
+      },
+      {
+        "word": "offer",
+        "start": 13.38,
+        "end": 13.64,
+        "probability": 0.9990091323852539
+      },
+      {
+        "word": "the",
+        "start": 13.64,
+        "end": 13.86,
+        "probability": 0.9974834322929382
+      },
+      {
+        "word": "available",
+        "start": 13.86,
+        "end": 14.24,
+        "probability": 0.9991945624351501
+      },
+      {
+        "word": "choices",
+        "start": 14.24,
+        "end": 14.78,
+        "probability": 0.9982377290725708
+      },
+      {
+        "word": "and",
+        "start": 14.78,
+        "end": 15.28,
+        "probability": 0.9897747039794922
+      },
+      {
+        "word": "confirm",
+        "start": 15.28,
+        "end": 15.68,
+        "probability": 0.9994156360626221
+      },
+      {
+        "word": "your",
+        "start": 15.68,
+        "end": 15.9,
+        "probability": 0.9986910223960876
+      },
+      {
+        "word": "selection.",
+        "start": 15.9,
+        "end": 16.28,
+        "probability": 0.9991940855979919
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 0.9772,
+      "duration_sec": 21.675,
+      "rms": 0.044274,
+      "peak": 0.642487,
+      "asr_text": "I will check the schedule for first-time visits after 3 o'clock. Then I can offer the available choices and confirm your selection. I will check the schedule for first-time visits after 3 o'clock. Then I can offer the available choices and confirm your selection.",
+      "expected_duplicate_similarity": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_004__phrase_repetition_loop",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text contains the full sentence repeated twice.",
+      "Evidence includes 'expected_duplicate_similarity': 1.0, confirming exact phrase duplication.",
+      "Local verdict 'pass' is consistent with the evidence supporting the label."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.696096+00:00"
+}

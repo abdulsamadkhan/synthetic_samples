@@ -1,0 +1,159 @@
+{
+  "clip_id": "dlg_001__talking_over_user",
+  "class_label": "talking_over_user",
+  "whisper_agent": {
+    "text": "I can help arrange your first visit. I will check next week's openings and explain which appointment times are currently available.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.48,
+        "probability": 0.9362382888793945
+      },
+      {
+        "word": "can",
+        "start": 0.48,
+        "end": 0.62,
+        "probability": 0.9779364466667175
+      },
+      {
+        "word": "help",
+        "start": 0.62,
+        "end": 0.84,
+        "probability": 0.9990023970603943
+      },
+      {
+        "word": "arrange",
+        "start": 0.84,
+        "end": 1.16,
+        "probability": 0.9974072575569153
+      },
+      {
+        "word": "your",
+        "start": 1.16,
+        "end": 1.38,
+        "probability": 0.9973535537719727
+      },
+      {
+        "word": "first",
+        "start": 1.38,
+        "end": 1.62,
+        "probability": 0.9974492192268372
+      },
+      {
+        "word": "visit.",
+        "start": 1.62,
+        "end": 1.98,
+        "probability": 0.9984124898910522
+      },
+      {
+        "word": "I",
+        "start": 2.62,
+        "end": 2.7,
+        "probability": 0.9973815083503723
+      },
+      {
+        "word": "will",
+        "start": 2.7,
+        "end": 2.86,
+        "probability": 0.9966369867324829
+      },
+      {
+        "word": "check",
+        "start": 2.86,
+        "end": 3.08,
+        "probability": 0.9983899593353271
+      },
+      {
+        "word": "next",
+        "start": 3.08,
+        "end": 3.44,
+        "probability": 0.9971579313278198
+      },
+      {
+        "word": "week's",
+        "start": 3.44,
+        "end": 3.8,
+        "probability": 0.9722960889339447
+      },
+      {
+        "word": "openings",
+        "start": 3.8,
+        "end": 4.1,
+        "probability": 0.9859309196472168
+      },
+      {
+        "word": "and",
+        "start": 4.1,
+        "end": 4.72,
+        "probability": 0.8166428208351135
+      },
+      {
+        "word": "explain",
+        "start": 4.72,
+        "end": 5.16,
+        "probability": 0.9983810186386108
+      },
+      {
+        "word": "which",
+        "start": 5.16,
+        "end": 5.44,
+        "probability": 0.9963358640670776
+      },
+      {
+        "word": "appointment",
+        "start": 5.44,
+        "end": 5.82,
+        "probability": 0.9963022470474243
+      },
+      {
+        "word": "times",
+        "start": 5.82,
+        "end": 6.22,
+        "probability": 0.996737539768219
+      },
+      {
+        "word": "are",
+        "start": 6.22,
+        "end": 6.52,
+        "probability": 0.9981269240379333
+      },
+      {
+        "word": "currently",
+        "start": 6.52,
+        "end": 6.9,
+        "probability": 0.9991845488548279
+      },
+      {
+        "word": "available.",
+        "start": 6.9,
+        "end": 7.34,
+        "probability": 0.9994966983795166
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 10.925,
+      "rms": 0.036474,
+      "peak": 0.672546,
+      "asr_text": "I can help arrange your first visit. I will check next week's openings and explain which appointment times are currently available.",
+      "measured_overlap_sec": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_001__talking_over_user",
+    "verdict": "pass",
+    "reasons": [
+      "Measured overlap is 1.0 seconds, indicating the agent spoke over the user.",
+      "ASR text is complete and coherent, consistent with a talking-over scenario rather than truncation.",
+      "Local verdict is pass and evidence supports the label."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:03:12.698124+00:00"
+}

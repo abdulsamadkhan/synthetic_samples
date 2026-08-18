@@ -1,0 +1,188 @@
+{
+  "clip_id": "dlg_019__word_repetition_loop",
+  "class_label": "word_repetition_loop",
+  "whisper_agent": {
+    "text": "No specialist openings, openings, openings, openings, openings remain before next month. I can review the earliest later dates and check whether a waiting list is available.",
+    "words": [
+      {
+        "word": "No",
+        "start": 0.0,
+        "end": 0.6,
+        "probability": 0.8998575806617737
+      },
+      {
+        "word": "specialist",
+        "start": 0.6,
+        "end": 1.12,
+        "probability": 0.8730005621910095
+      },
+      {
+        "word": "openings,",
+        "start": 1.12,
+        "end": 1.7,
+        "probability": 0.9955220222473145
+      },
+      {
+        "word": "openings,",
+        "start": 2.2,
+        "end": 2.52,
+        "probability": 0.9958447813987732
+      },
+      {
+        "word": "openings,",
+        "start": 2.96,
+        "end": 3.3,
+        "probability": 0.9992176294326782
+      },
+      {
+        "word": "openings,",
+        "start": 3.74,
+        "end": 4.14,
+        "probability": 0.9993649125099182
+      },
+      {
+        "word": "openings",
+        "start": 4.64,
+        "end": 5.0,
+        "probability": 0.9991275668144226
+      },
+      {
+        "word": "remain",
+        "start": 5.0,
+        "end": 5.54,
+        "probability": 0.7805072665214539
+      },
+      {
+        "word": "before",
+        "start": 5.54,
+        "end": 5.98,
+        "probability": 0.9984893798828125
+      },
+      {
+        "word": "next",
+        "start": 5.98,
+        "end": 6.3,
+        "probability": 0.9988386034965515
+      },
+      {
+        "word": "month.",
+        "start": 6.3,
+        "end": 6.6,
+        "probability": 0.9992451667785645
+      },
+      {
+        "word": "I",
+        "start": 7.32,
+        "end": 7.4,
+        "probability": 0.9981476068496704
+      },
+      {
+        "word": "can",
+        "start": 7.4,
+        "end": 7.52,
+        "probability": 0.9997329115867615
+      },
+      {
+        "word": "review",
+        "start": 7.52,
+        "end": 7.8,
+        "probability": 0.9986177682876587
+      },
+      {
+        "word": "the",
+        "start": 7.8,
+        "end": 8.0,
+        "probability": 0.9991834759712219
+      },
+      {
+        "word": "earliest",
+        "start": 8.0,
+        "end": 8.44,
+        "probability": 0.9948285222053528
+      },
+      {
+        "word": "later",
+        "start": 8.44,
+        "end": 8.72,
+        "probability": 0.9564300775527954
+      },
+      {
+        "word": "dates",
+        "start": 8.72,
+        "end": 9.14,
+        "probability": 0.9965788722038269
+      },
+      {
+        "word": "and",
+        "start": 9.14,
+        "end": 9.58,
+        "probability": 0.9062997698783875
+      },
+      {
+        "word": "check",
+        "start": 9.58,
+        "end": 9.84,
+        "probability": 0.9986692667007446
+      },
+      {
+        "word": "whether",
+        "start": 9.84,
+        "end": 10.1,
+        "probability": 0.9976623058319092
+      },
+      {
+        "word": "a",
+        "start": 10.1,
+        "end": 10.32,
+        "probability": 0.9989601373672485
+      },
+      {
+        "word": "waiting",
+        "start": 10.32,
+        "end": 10.56,
+        "probability": 0.9763364791870117
+      },
+      {
+        "word": "list",
+        "start": 10.56,
+        "end": 10.86,
+        "probability": 0.9971058964729309
+      },
+      {
+        "word": "is",
+        "start": 10.86,
+        "end": 11.06,
+        "probability": 0.999161958694458
+      },
+      {
+        "word": "available.",
+        "start": 11.06,
+        "end": 11.36,
+        "probability": 0.9994656443595886
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 16.9,
+      "rms": 0.044527,
+      "peak": 0.745697,
+      "asr_text": "No specialist openings, openings, openings, openings, openings remain before next month. I can review the earliest later dates and check whether a waiting list is available.",
+      "asr_repeat_count": 5
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_019__word_repetition_loop",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text contains the word 'openings' repeated 5 times consecutively.",
+      "The 'asr_repeat_count' of 5 confirms the word repetition loop."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.750141+00:00"
+}

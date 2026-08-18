@@ -1,0 +1,150 @@
+{
+  "text": "I will review openings, openings, openings, openings, openings during the following week. After you select an option, I can update next Monday's existing reservation.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.9391041398048401
+    },
+    {
+      "word": "will",
+      "start": 0.48,
+      "end": 0.58,
+      "probability": 0.9947421550750732
+    },
+    {
+      "word": "review",
+      "start": 0.58,
+      "end": 0.88,
+      "probability": 0.9947876930236816
+    },
+    {
+      "word": "openings,",
+      "start": 0.88,
+      "end": 1.36,
+      "probability": 0.8775691390037537
+    },
+    {
+      "word": "openings,",
+      "start": 1.74,
+      "end": 2.04,
+      "probability": 0.9931015968322754
+    },
+    {
+      "word": "openings,",
+      "start": 2.38,
+      "end": 2.78,
+      "probability": 0.9988656044006348
+    },
+    {
+      "word": "openings,",
+      "start": 3.04,
+      "end": 3.46,
+      "probability": 0.998974084854126
+    },
+    {
+      "word": "openings",
+      "start": 3.78,
+      "end": 4.14,
+      "probability": 0.9977654218673706
+    },
+    {
+      "word": "during",
+      "start": 4.14,
+      "end": 4.44,
+      "probability": 0.9226819276809692
+    },
+    {
+      "word": "the",
+      "start": 4.44,
+      "end": 4.64,
+      "probability": 0.998461127281189
+    },
+    {
+      "word": "following",
+      "start": 4.64,
+      "end": 4.92,
+      "probability": 0.999144434928894
+    },
+    {
+      "word": "week.",
+      "start": 4.92,
+      "end": 5.34,
+      "probability": 0.9976955056190491
+    },
+    {
+      "word": "After",
+      "start": 6.02,
+      "end": 6.22,
+      "probability": 0.9960026144981384
+    },
+    {
+      "word": "you",
+      "start": 6.22,
+      "end": 6.42,
+      "probability": 0.999117910861969
+    },
+    {
+      "word": "select",
+      "start": 6.42,
+      "end": 6.7,
+      "probability": 0.9960958361625671
+    },
+    {
+      "word": "an",
+      "start": 6.7,
+      "end": 6.9,
+      "probability": 0.9955703616142273
+    },
+    {
+      "word": "option,",
+      "start": 6.9,
+      "end": 7.2,
+      "probability": 0.9969227910041809
+    },
+    {
+      "word": "I",
+      "start": 7.54,
+      "end": 7.66,
+      "probability": 0.9967315196990967
+    },
+    {
+      "word": "can",
+      "start": 7.66,
+      "end": 7.78,
+      "probability": 0.9988138675689697
+    },
+    {
+      "word": "update",
+      "start": 7.78,
+      "end": 8.16,
+      "probability": 0.9970688223838806
+    },
+    {
+      "word": "next",
+      "start": 8.16,
+      "end": 8.5,
+      "probability": 0.9863666892051697
+    },
+    {
+      "word": "Monday's",
+      "start": 8.5,
+      "end": 9.06,
+      "probability": 0.9771663248538971
+    },
+    {
+      "word": "existing",
+      "start": 9.06,
+      "end": 9.56,
+      "probability": 0.9916998744010925
+    },
+    {
+      "word": "reservation.",
+      "start": 9.56,
+      "end": 10.04,
+      "probability": 0.9592291712760925
+    }
+  ],
+  "model": "small.en"
+}

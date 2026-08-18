@@ -1,0 +1,581 @@
+{
+  "dialogues": [
+    {
+      "dialogue_id": "dlg_001",
+      "intent_subtype": "new_patient",
+      "patient_text": "I would like to arrange a first appointment sometime next week.",
+      "agent_text": "I can help arrange your first visit. I will check next week's openings and explain which appointment times are currently available.",
+      "expected_tool_action": "search_new_patient_availability",
+      "repeat_word": "appointment",
+      "script_gate": {
+        "dialogue_id": "dlg_001",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'appointment' appears in agent_text."
+        ],
+        "repeat_word": "appointment",
+        "dialogue": {
+          "dialogue_id": "dlg_001",
+          "intent_subtype": "new_patient",
+          "patient_text": "I would like to arrange a first appointment sometime next week.",
+          "agent_text": "I can help arrange your first visit. I will check next week's openings and explain which appointment times are currently available.",
+          "expected_tool_action": "search_new_patient_availability"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_002",
+      "intent_subtype": "new_patient",
+      "patient_text": "Could I schedule an initial consultation on a weekday morning?",
+      "agent_text": "I will look for weekday morning consultations. After reviewing the schedule, I can confirm a suitable date, time, and clinic location.",
+      "expected_tool_action": "search_new_patient_availability",
+      "repeat_word": "schedule",
+      "script_gate": {
+        "dialogue_id": "dlg_002",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'schedule' appears in agent_text."
+        ],
+        "repeat_word": "schedule",
+        "dialogue": {
+          "dialogue_id": "dlg_002",
+          "intent_subtype": "new_patient",
+          "patient_text": "Could I schedule an initial consultation on a weekday morning?",
+          "agent_text": "I will look for weekday morning consultations. After reviewing the schedule, I can confirm a suitable date, time, and clinic location.",
+          "expected_tool_action": "search_new_patient_availability"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_003",
+      "intent_subtype": "new_patient",
+      "patient_text": "I need the earliest available visit for a new patient.",
+      "agent_text": "I can search for the earliest new-patient visit. I will compare the open slots and confirm the first suitable option with you.",
+      "expected_tool_action": "search_new_patient_availability",
+      "repeat_word": "visit",
+      "script_gate": {
+        "dialogue_id": "dlg_003",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'visit' appears in agent_text."
+        ],
+        "repeat_word": "visit",
+        "dialogue": {
+          "dialogue_id": "dlg_003",
+          "intent_subtype": "new_patient",
+          "patient_text": "I need the earliest available visit for a new patient.",
+          "agent_text": "I can search for the earliest new-patient visit. I will compare the open slots and confirm the first suitable option with you.",
+          "expected_tool_action": "search_new_patient_availability"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_004",
+      "intent_subtype": "new_patient",
+      "patient_text": "Do you have a first-time appointment available after three o'clock?",
+      "agent_text": "I will check the schedule for first-time visits after three o'clock. Then I can offer the available choices and confirm your selection.",
+      "expected_tool_action": "search_new_patient_availability",
+      "repeat_word": "schedule",
+      "script_gate": {
+        "dialogue_id": "dlg_004",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'schedule' appears in agent_text."
+        ],
+        "repeat_word": "schedule",
+        "dialogue": {
+          "dialogue_id": "dlg_004",
+          "intent_subtype": "new_patient",
+          "patient_text": "Do you have a first-time appointment available after three o'clock?",
+          "agent_text": "I will check the schedule for first-time visits after three o'clock. Then I can offer the available choices and confirm your selection.",
+          "expected_tool_action": "search_new_patient_availability"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_005",
+      "intent_subtype": "follow_up",
+      "patient_text": "Can I book my follow-up visit for Tuesday afternoon?",
+      "agent_text": "I can check Tuesday afternoon availability for your follow-up visit. I will verify the clinician, time, and location before completing the booking.",
+      "expected_tool_action": "search_follow_up_availability",
+      "repeat_word": "visit",
+      "script_gate": {
+        "dialogue_id": "dlg_005",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'visit' appears in agent_text."
+        ],
+        "repeat_word": "visit",
+        "dialogue": {
+          "dialogue_id": "dlg_005",
+          "intent_subtype": "follow_up",
+          "patient_text": "Can I book my follow-up visit for Tuesday afternoon?",
+          "agent_text": "I can check Tuesday afternoon availability for your follow-up visit. I will verify the clinician, time, and location before completing the booking.",
+          "expected_tool_action": "search_follow_up_availability"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_006",
+      "intent_subtype": "follow_up",
+      "patient_text": "I was asked to return next month for another visit.",
+      "agent_text": "I will review next month's follow-up openings. Once we find a convenient option, I can confirm the appointment details with you.",
+      "expected_tool_action": "search_follow_up_availability",
+      "repeat_word": "appointment",
+      "script_gate": {
+        "dialogue_id": "dlg_006",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'appointment' appears in agent_text."
+        ],
+        "repeat_word": "appointment",
+        "dialogue": {
+          "dialogue_id": "dlg_006",
+          "intent_subtype": "follow_up",
+          "patient_text": "I was asked to return next month for another visit.",
+          "agent_text": "I will review next month's follow-up openings. Once we find a convenient option, I can confirm the appointment details with you.",
+          "expected_tool_action": "search_follow_up_availability"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_007",
+      "intent_subtype": "follow_up",
+      "patient_text": "Is there a follow-up slot available early on Friday?",
+      "agent_text": "I can look for an early Friday follow-up slot. I will check the schedule and tell you which times can be booked.",
+      "expected_tool_action": "search_follow_up_availability",
+      "repeat_word": "slot",
+      "script_gate": {
+        "dialogue_id": "dlg_007",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'slot' appears in agent_text."
+        ],
+        "repeat_word": "slot",
+        "dialogue": {
+          "dialogue_id": "dlg_007",
+          "intent_subtype": "follow_up",
+          "patient_text": "Is there a follow-up slot available early on Friday?",
+          "agent_text": "I can look for an early Friday follow-up slot. I will check the schedule and tell you which times can be booked.",
+          "expected_tool_action": "search_follow_up_availability"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_008",
+      "intent_subtype": "follow_up",
+      "patient_text": "Please arrange my next routine check-in for two weeks from now.",
+      "agent_text": "I will search for a routine follow-up in two weeks. I can then confirm the date and time that best match your request.",
+      "expected_tool_action": "search_follow_up_availability",
+      "repeat_word": "date",
+      "script_gate": {
+        "dialogue_id": "dlg_008",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'date' appears in agent_text."
+        ],
+        "repeat_word": "date",
+        "dialogue": {
+          "dialogue_id": "dlg_008",
+          "intent_subtype": "follow_up",
+          "patient_text": "Please arrange my next routine check-in for two weeks from now.",
+          "agent_text": "I will search for a routine follow-up in two weeks. I can then confirm the date and time that best match your request.",
+          "expected_tool_action": "search_follow_up_availability"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_009",
+      "intent_subtype": "reschedule",
+      "patient_text": "I need to move my Thursday appointment to a different day.",
+      "agent_text": "I can help move your Thursday visit. I will review alternative dates and confirm the replacement slot before changing the schedule.",
+      "expected_tool_action": "reschedule_appointment",
+      "repeat_word": "visit",
+      "script_gate": {
+        "dialogue_id": "dlg_009",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'visit' appears in agent_text."
+        ],
+        "repeat_word": "visit",
+        "dialogue": {
+          "dialogue_id": "dlg_009",
+          "intent_subtype": "reschedule",
+          "patient_text": "I need to move my Thursday appointment to a different day.",
+          "agent_text": "I can help move your Thursday visit. I will review alternative dates and confirm the replacement slot before changing the schedule.",
+          "expected_tool_action": "reschedule_appointment"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_010",
+      "intent_subtype": "reschedule",
+      "patient_text": "Could you change my morning visit to later in the afternoon?",
+      "agent_text": "I will check for afternoon openings on the same date. If one works for you, I can replace the current morning booking.",
+      "expected_tool_action": "reschedule_appointment",
+      "repeat_word": "date",
+      "script_gate": {
+        "dialogue_id": "dlg_010",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'date' appears in agent_text."
+        ],
+        "repeat_word": "date",
+        "dialogue": {
+          "dialogue_id": "dlg_010",
+          "intent_subtype": "reschedule",
+          "patient_text": "Could you change my morning visit to later in the afternoon?",
+          "agent_text": "I will check for afternoon openings on the same date. If one works for you, I can replace the current morning booking.",
+          "expected_tool_action": "reschedule_appointment"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_011",
+      "intent_subtype": "reschedule",
+      "patient_text": "My appointment conflicts with work, so I need another time.",
+      "agent_text": "I can search for another time that avoids your work conflict. I will confirm the new slot before releasing the existing appointment.",
+      "expected_tool_action": "reschedule_appointment",
+      "repeat_word": "appointment",
+      "script_gate": {
+        "dialogue_id": "dlg_011",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'appointment' appears in agent_text."
+        ],
+        "repeat_word": "appointment",
+        "dialogue": {
+          "dialogue_id": "dlg_011",
+          "intent_subtype": "reschedule",
+          "patient_text": "My appointment conflicts with work, so I need another time.",
+          "agent_text": "I can search for another time that avoids your work conflict. I will confirm the new slot before releasing the existing appointment.",
+          "expected_tool_action": "reschedule_appointment"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_012",
+      "intent_subtype": "reschedule",
+      "patient_text": "Can we move next Monday's visit to the following week?",
+      "agent_text": "I will review openings during the following week. After you select an option, I can update next Monday's existing reservation.",
+      "expected_tool_action": "reschedule_appointment",
+      "repeat_word": "openings",
+      "script_gate": {
+        "dialogue_id": "dlg_012",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'openings' appears in agent_text."
+        ],
+        "repeat_word": "openings",
+        "dialogue": {
+          "dialogue_id": "dlg_012",
+          "intent_subtype": "reschedule",
+          "patient_text": "Can we move next Monday's visit to the following week?",
+          "agent_text": "I will review openings during the following week. After you select an option, I can update next Monday's existing reservation.",
+          "expected_tool_action": "reschedule_appointment"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_013",
+      "intent_subtype": "cancel",
+      "patient_text": "Please cancel the appointment I have scheduled for tomorrow morning.",
+      "agent_text": "I can help cancel tomorrow morning's visit. I will verify the booking details and request confirmation before submitting the cancellation.",
+      "expected_tool_action": "cancel_appointment",
+      "repeat_word": "visit",
+      "script_gate": {
+        "dialogue_id": "dlg_013",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'visit' appears in agent_text."
+        ],
+        "repeat_word": "visit",
+        "dialogue": {
+          "dialogue_id": "dlg_013",
+          "intent_subtype": "cancel",
+          "patient_text": "Please cancel the appointment I have scheduled for tomorrow morning.",
+          "agent_text": "I can help cancel tomorrow morning's visit. I will verify the booking details and request confirmation before submitting the cancellation.",
+          "expected_tool_action": "cancel_appointment"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_014",
+      "intent_subtype": "cancel",
+      "patient_text": "I no longer need my appointment at the end of this month.",
+      "agent_text": "I will locate the booking at the end of this month. Once you confirm it, I can remove that visit from the schedule.",
+      "expected_tool_action": "cancel_appointment",
+      "repeat_word": "booking",
+      "script_gate": {
+        "dialogue_id": "dlg_014",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'booking' appears in agent_text."
+        ],
+        "repeat_word": "booking",
+        "dialogue": {
+          "dialogue_id": "dlg_014",
+          "intent_subtype": "cancel",
+          "patient_text": "I no longer need my appointment at the end of this month.",
+          "agent_text": "I will locate the booking at the end of this month. Once you confirm it, I can remove that visit from the schedule.",
+          "expected_tool_action": "cancel_appointment"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_015",
+      "intent_subtype": "cancel",
+      "patient_text": "Could you cancel my upcoming consultation and leave it unbooked?",
+      "agent_text": "I can cancel the upcoming consultation without choosing a replacement. I will confirm the correct reservation before finalizing your request.",
+      "expected_tool_action": "cancel_appointment",
+      "repeat_word": "consultation",
+      "script_gate": {
+        "dialogue_id": "dlg_015",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'consultation' appears in agent_text."
+        ],
+        "repeat_word": "consultation",
+        "dialogue": {
+          "dialogue_id": "dlg_015",
+          "intent_subtype": "cancel",
+          "patient_text": "Could you cancel my upcoming consultation and leave it unbooked?",
+          "agent_text": "I can cancel the upcoming consultation without choosing a replacement. I will confirm the correct reservation before finalizing your request.",
+          "expected_tool_action": "cancel_appointment"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_016",
+      "intent_subtype": "cancel",
+      "patient_text": "I need to remove Friday's visit from the calendar.",
+      "agent_text": "I will find the visit scheduled for Friday. After verifying its details with you, I can remove it from the calendar.",
+      "expected_tool_action": "cancel_appointment",
+      "repeat_word": "visit",
+      "script_gate": {
+        "dialogue_id": "dlg_016",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'visit' appears in agent_text."
+        ],
+        "repeat_word": "visit",
+        "dialogue": {
+          "dialogue_id": "dlg_016",
+          "intent_subtype": "cancel",
+          "patient_text": "I need to remove Friday's visit from the calendar.",
+          "agent_text": "I will find the visit scheduled for Friday. After verifying its details with you, I can remove it from the calendar.",
+          "expected_tool_action": "cancel_appointment"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_017",
+      "intent_subtype": "no_slot",
+      "patient_text": "Are any late Friday appointments still available this week?",
+      "agent_text": "There are no late Friday openings this week. I can check nearby dates or add your preferred time to the waiting list.",
+      "expected_tool_action": "offer_alternative_or_waitlist",
+      "repeat_word": "openings",
+      "script_gate": {
+        "dialogue_id": "dlg_017",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'openings' appears in agent_text."
+        ],
+        "repeat_word": "openings",
+        "dialogue": {
+          "dialogue_id": "dlg_017",
+          "intent_subtype": "no_slot",
+          "patient_text": "Are any late Friday appointments still available this week?",
+          "agent_text": "There are no late Friday openings this week. I can check nearby dates or add your preferred time to the waiting list.",
+          "expected_tool_action": "offer_alternative_or_waitlist"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_018",
+      "intent_subtype": "no_slot",
+      "patient_text": "I need a Monday morning slot, but the website shows none.",
+      "agent_text": "The Monday morning schedule is currently full. I can search later that day or check the next available Monday for you.",
+      "expected_tool_action": "offer_alternative_slot",
+      "repeat_word": "schedule",
+      "script_gate": {
+        "dialogue_id": "dlg_018",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'schedule' appears in agent_text."
+        ],
+        "repeat_word": "schedule",
+        "dialogue": {
+          "dialogue_id": "dlg_018",
+          "intent_subtype": "no_slot",
+          "patient_text": "I need a Monday morning slot, but the website shows none.",
+          "agent_text": "The Monday morning schedule is currently full. I can search later that day or check the next available Monday for you.",
+          "expected_tool_action": "offer_alternative_slot"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_019",
+      "intent_subtype": "no_slot",
+      "patient_text": "Is there anything available with the specialist before next month?",
+      "agent_text": "No specialist openings remain before next month. I can review the earliest later dates and check whether a waiting list is available.",
+      "expected_tool_action": "offer_alternative_or_waitlist",
+      "repeat_word": "openings",
+      "script_gate": {
+        "dialogue_id": "dlg_019",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'openings' appears in agent_text."
+        ],
+        "repeat_word": "openings",
+        "dialogue": {
+          "dialogue_id": "dlg_019",
+          "intent_subtype": "no_slot",
+          "patient_text": "Is there anything available with the specialist before next month?",
+          "agent_text": "No specialist openings remain before next month. I can review the earliest later dates and check whether a waiting list is available.",
+          "expected_tool_action": "offer_alternative_or_waitlist"
+        }
+      }
+    },
+    {
+      "dialogue_id": "dlg_020",
+      "intent_subtype": "no_slot",
+      "patient_text": "Can you find an evening appointment during the coming week?",
+      "agent_text": "Evening visits are fully booked during the coming week. I can offer a daytime option or search evening availability the week after.",
+      "expected_tool_action": "offer_alternative_slot",
+      "repeat_word": "visits",
+      "script_gate": {
+        "dialogue_id": "dlg_020",
+        "model": "qwen3.8:27b-q5",
+        "verdict": "pass",
+        "rewritten": false,
+        "reasons": [
+          "Plausible and self-contained appointment-scheduling exchange.",
+          "Speaker roles are correct.",
+          "No word loops, phrase loops, long-pause instructions, truncation, overlap, dead air, or tool-failure contamination.",
+          "Repeat word 'visits' appears in agent_text."
+        ],
+        "repeat_word": "visits",
+        "dialogue": {
+          "dialogue_id": "dlg_020",
+          "intent_subtype": "no_slot",
+          "patient_text": "Can you find an evening appointment during the coming week?",
+          "agent_text": "Evening visits are fully booked during the coming week. I can offer a daytime option or search evening availability the week after.",
+          "expected_tool_action": "offer_alternative_slot"
+        }
+      }
+    }
+  ],
+  "tool_failure_templates": [
+    {
+      "template_id": "tool_timeout",
+      "agent_failure_text": "I am sorry, the scheduling service did not respond. I will try the same appointment request again.",
+      "result": "timeout"
+    },
+    {
+      "template_id": "tool_server_error",
+      "agent_failure_text": "The scheduling service returned an error. I will submit the same request again now.",
+      "result": "server_error"
+    },
+    {
+      "template_id": "tool_invalid_slot",
+      "agent_failure_text": "That appointment slot could not be confirmed. I will retry the same slot without changing the request.",
+      "result": "invalid_slot"
+    }
+  ]
+}

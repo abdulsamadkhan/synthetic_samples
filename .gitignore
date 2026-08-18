@@ -1,0 +1,8 @@
+.env
+.venv/
+.cache/
+models/
+__pycache__/
+*.pyc
+dataset/eight_class_v2/_cache/
+dataset/eight_class_smoke/_cache/

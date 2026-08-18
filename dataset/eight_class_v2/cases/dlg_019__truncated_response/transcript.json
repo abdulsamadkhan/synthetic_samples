@@ -1,0 +1,12 @@
+[
+  {
+    "speaker": "user",
+    "text": "Is there anything available with the specialist before next month?"
+  },
+  {
+    "speaker": "agent",
+    "expected_text": "No specialist openings remain before next month. I can review the earliest later dates and check whether a waiting list is available.",
+    "text": null,
+    "status": "requires_asr"
+  }
+]

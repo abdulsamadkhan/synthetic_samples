@@ -1,0 +1,176 @@
+{
+  "clip_id": "dlg_015__word_repetition_loop",
+  "class_label": "word_repetition_loop",
+  "whisper_agent": {
+    "text": "I can cancel the upcoming consultation, consultation, consultation, consultation, consultation without choosing a replacement. I will confirm the correct reservation before finalizing your request.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.5,
+        "probability": 0.9563848376274109
+      },
+      {
+        "word": "can",
+        "start": 0.5,
+        "end": 0.66,
+        "probability": 0.988321840763092
+      },
+      {
+        "word": "cancel",
+        "start": 0.66,
+        "end": 0.96,
+        "probability": 0.997602641582489
+      },
+      {
+        "word": "the",
+        "start": 0.96,
+        "end": 1.18,
+        "probability": 0.9991030693054199
+      },
+      {
+        "word": "upcoming",
+        "start": 1.18,
+        "end": 1.62,
+        "probability": 0.9869365096092224
+      },
+      {
+        "word": "consultation,",
+        "start": 1.62,
+        "end": 2.28,
+        "probability": 0.871644914150238
+      },
+      {
+        "word": "consultation,",
+        "start": 2.88,
+        "end": 3.26,
+        "probability": 0.9794337153434753
+      },
+      {
+        "word": "consultation,",
+        "start": 3.94,
+        "end": 4.38,
+        "probability": 0.9977461695671082
+      },
+      {
+        "word": "consultation,",
+        "start": 5.0,
+        "end": 5.58,
+        "probability": 0.9976334571838379
+      },
+      {
+        "word": "consultation",
+        "start": 6.18,
+        "end": 6.6,
+        "probability": 0.9920974969863892
+      },
+      {
+        "word": "without",
+        "start": 6.6,
+        "end": 7.3,
+        "probability": 0.7767626643180847
+      },
+      {
+        "word": "choosing",
+        "start": 7.3,
+        "end": 7.72,
+        "probability": 0.9979380965232849
+      },
+      {
+        "word": "a",
+        "start": 7.72,
+        "end": 7.94,
+        "probability": 0.9982786178588867
+      },
+      {
+        "word": "replacement.",
+        "start": 7.94,
+        "end": 8.34,
+        "probability": 0.999224066734314
+      },
+      {
+        "word": "I",
+        "start": 9.12,
+        "end": 9.3,
+        "probability": 0.9966542720794678
+      },
+      {
+        "word": "will",
+        "start": 9.3,
+        "end": 9.46,
+        "probability": 0.9982216954231262
+      },
+      {
+        "word": "confirm",
+        "start": 9.46,
+        "end": 9.82,
+        "probability": 0.9993357062339783
+      },
+      {
+        "word": "the",
+        "start": 9.82,
+        "end": 10.02,
+        "probability": 0.998930037021637
+      },
+      {
+        "word": "correct",
+        "start": 10.02,
+        "end": 10.3,
+        "probability": 0.9983171224594116
+      },
+      {
+        "word": "reservation",
+        "start": 10.3,
+        "end": 10.92,
+        "probability": 0.9932340979576111
+      },
+      {
+        "word": "before",
+        "start": 10.92,
+        "end": 11.4,
+        "probability": 0.994996190071106
+      },
+      {
+        "word": "finalizing",
+        "start": 11.4,
+        "end": 12.12,
+        "probability": 0.9733225405216217
+      },
+      {
+        "word": "your",
+        "start": 12.12,
+        "end": 12.32,
+        "probability": 0.9982289671897888
+      },
+      {
+        "word": "request.",
+        "start": 12.32,
+        "end": 12.68,
+        "probability": 0.9977918863296509
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 20.35,
+      "rms": 0.053276,
+      "peak": 0.722015,
+      "asr_text": "I can cancel the upcoming consultation, consultation, consultation, consultation, consultation without choosing a replacement. I will confirm the correct reservation before finalizing your request.",
+      "asr_repeat_count": 5
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_015__word_repetition_loop",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text contains the word 'consultation' repeated 5 times consecutively, matching the 'word_repetition_loop' label.",
+      "asr_repeat_count is 5, confirming the repetition."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.744167+00:00"
+}

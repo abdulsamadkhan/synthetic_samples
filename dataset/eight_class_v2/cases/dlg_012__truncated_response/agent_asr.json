@@ -1,0 +1,96 @@
+{
+  "text": "I will review openings during the following week. After you select an option, I can...",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.52,
+      "probability": 0.9075762033462524
+    },
+    {
+      "word": "will",
+      "start": 0.52,
+      "end": 0.64,
+      "probability": 0.9933698177337646
+    },
+    {
+      "word": "review",
+      "start": 0.64,
+      "end": 0.96,
+      "probability": 0.9942078590393066
+    },
+    {
+      "word": "openings",
+      "start": 0.96,
+      "end": 1.42,
+      "probability": 0.9352186322212219
+    },
+    {
+      "word": "during",
+      "start": 1.42,
+      "end": 1.78,
+      "probability": 0.9943373799324036
+    },
+    {
+      "word": "the",
+      "start": 1.78,
+      "end": 1.94,
+      "probability": 0.9978790283203125
+    },
+    {
+      "word": "following",
+      "start": 1.94,
+      "end": 2.18,
+      "probability": 0.9987683892250061
+    },
+    {
+      "word": "week.",
+      "start": 2.18,
+      "end": 2.68,
+      "probability": 0.9978615641593933
+    },
+    {
+      "word": "After",
+      "start": 3.32,
+      "end": 3.4,
+      "probability": 0.9908298254013062
+    },
+    {
+      "word": "you",
+      "start": 3.4,
+      "end": 3.62,
+      "probability": 0.9986323714256287
+    },
+    {
+      "word": "select",
+      "start": 3.62,
+      "end": 3.92,
+      "probability": 0.9950234889984131
+    },
+    {
+      "word": "an",
+      "start": 3.92,
+      "end": 4.12,
+      "probability": 0.991772472858429
+    },
+    {
+      "word": "option,",
+      "start": 4.12,
+      "end": 4.44,
+      "probability": 0.9958237409591675
+    },
+    {
+      "word": "I",
+      "start": 4.78,
+      "end": 4.86,
+      "probability": 0.9917114973068237
+    },
+    {
+      "word": "can...",
+      "start": 4.86,
+      "end": 5.0,
+      "probability": 0.6700796186923981
+    }
+  ],
+  "model": "small.en"
+}

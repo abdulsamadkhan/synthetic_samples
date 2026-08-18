@@ -1,0 +1,11 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 13.45,
+    "rms": 0.049291,
+    "peak": 0.687042,
+    "asr_text": "I can help move your Thursday visit. I will review alternative dates and confirm the replacement slot before changing the schedule."
+  }
+}

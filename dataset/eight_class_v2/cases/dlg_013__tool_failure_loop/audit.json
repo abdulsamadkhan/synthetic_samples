@@ -1,0 +1,342 @@
+{
+  "clip_id": "dlg_013__tool_failure_loop",
+  "class_label": "tool_failure_loop",
+  "whisper_agent": {
+    "text": "I am sorry. The scheduling service did not respond. I will try the same appointment request again. I am sorry. The scheduling service did not respond. I will try the same appointment request again. I am sorry. The scheduling service did not respond. I will try the same appointment request again.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.56,
+        "probability": 0.7834540605545044
+      },
+      {
+        "word": "am",
+        "start": 0.56,
+        "end": 0.68,
+        "probability": 0.9700084924697876
+      },
+      {
+        "word": "sorry.",
+        "start": 0.68,
+        "end": 0.98,
+        "probability": 0.9948786497116089
+      },
+      {
+        "word": "The",
+        "start": 1.48,
+        "end": 1.5,
+        "probability": 0.9607616662979126
+      },
+      {
+        "word": "scheduling",
+        "start": 1.5,
+        "end": 1.88,
+        "probability": 0.9765157103538513
+      },
+      {
+        "word": "service",
+        "start": 1.88,
+        "end": 2.24,
+        "probability": 0.9972203969955444
+      },
+      {
+        "word": "did",
+        "start": 2.24,
+        "end": 2.56,
+        "probability": 0.9981520771980286
+      },
+      {
+        "word": "not",
+        "start": 2.56,
+        "end": 2.74,
+        "probability": 0.9993072748184204
+      },
+      {
+        "word": "respond.",
+        "start": 2.74,
+        "end": 3.14,
+        "probability": 0.9989991784095764
+      },
+      {
+        "word": "I",
+        "start": 3.8,
+        "end": 3.9,
+        "probability": 0.9926658272743225
+      },
+      {
+        "word": "will",
+        "start": 3.9,
+        "end": 4.02,
+        "probability": 0.9979009628295898
+      },
+      {
+        "word": "try",
+        "start": 4.02,
+        "end": 4.26,
+        "probability": 0.9989689588546753
+      },
+      {
+        "word": "the",
+        "start": 4.26,
+        "end": 4.44,
+        "probability": 0.9977877140045166
+      },
+      {
+        "word": "same",
+        "start": 4.44,
+        "end": 4.72,
+        "probability": 0.9994068145751953
+      },
+      {
+        "word": "appointment",
+        "start": 4.72,
+        "end": 5.14,
+        "probability": 0.9965977072715759
+      },
+      {
+        "word": "request",
+        "start": 5.14,
+        "end": 5.52,
+        "probability": 0.9980087876319885
+      },
+      {
+        "word": "again.",
+        "start": 5.52,
+        "end": 5.9,
+        "probability": 0.99616938829422
+      },
+      {
+        "word": "I",
+        "start": 7.38,
+        "end": 7.64,
+        "probability": 0.9598372578620911
+      },
+      {
+        "word": "am",
+        "start": 7.64,
+        "end": 7.76,
+        "probability": 0.9756126999855042
+      },
+      {
+        "word": "sorry.",
+        "start": 7.76,
+        "end": 8.08,
+        "probability": 0.9984650611877441
+      },
+      {
+        "word": "The",
+        "start": 8.52,
+        "end": 8.6,
+        "probability": 0.9905301928520203
+      },
+      {
+        "word": "scheduling",
+        "start": 8.6,
+        "end": 8.94,
+        "probability": 0.9990986585617065
+      },
+      {
+        "word": "service",
+        "start": 8.94,
+        "end": 9.36,
+        "probability": 0.9988829493522644
+      },
+      {
+        "word": "did",
+        "start": 9.36,
+        "end": 9.66,
+        "probability": 0.998948872089386
+      },
+      {
+        "word": "not",
+        "start": 9.66,
+        "end": 9.84,
+        "probability": 0.999625563621521
+      },
+      {
+        "word": "respond.",
+        "start": 9.84,
+        "end": 10.28,
+        "probability": 0.9987995624542236
+      },
+      {
+        "word": "I",
+        "start": 10.82,
+        "end": 11.0,
+        "probability": 0.9978979825973511
+      },
+      {
+        "word": "will",
+        "start": 11.0,
+        "end": 11.12,
+        "probability": 0.9994020462036133
+      },
+      {
+        "word": "try",
+        "start": 11.12,
+        "end": 11.36,
+        "probability": 0.9994087219238281
+      },
+      {
+        "word": "the",
+        "start": 11.36,
+        "end": 11.54,
+        "probability": 0.9989721775054932
+      },
+      {
+        "word": "same",
+        "start": 11.54,
+        "end": 11.82,
+        "probability": 0.999703586101532
+      },
+      {
+        "word": "appointment",
+        "start": 11.82,
+        "end": 12.26,
+        "probability": 0.9992768168449402
+      },
+      {
+        "word": "request",
+        "start": 12.26,
+        "end": 12.66,
+        "probability": 0.9990242719650269
+      },
+      {
+        "word": "again.",
+        "start": 12.66,
+        "end": 13.02,
+        "probability": 0.9990781545639038
+      },
+      {
+        "word": "I",
+        "start": 14.040000000000001,
+        "end": 14.72,
+        "probability": 0.7125250101089478
+      },
+      {
+        "word": "am",
+        "start": 14.72,
+        "end": 14.86,
+        "probability": 0.9234175086021423
+      },
+      {
+        "word": "sorry.",
+        "start": 14.86,
+        "end": 15.2,
+        "probability": 0.9954830408096313
+      },
+      {
+        "word": "The",
+        "start": 15.62,
+        "end": 15.72,
+        "probability": 0.981968104839325
+      },
+      {
+        "word": "scheduling",
+        "start": 15.72,
+        "end": 16.06,
+        "probability": 0.9771904349327087
+      },
+      {
+        "word": "service",
+        "start": 16.06,
+        "end": 16.46,
+        "probability": 0.9974299073219299
+      },
+      {
+        "word": "did",
+        "start": 16.46,
+        "end": 16.76,
+        "probability": 0.9959805011749268
+      },
+      {
+        "word": "not",
+        "start": 16.76,
+        "end": 16.94,
+        "probability": 0.9993707537651062
+      },
+      {
+        "word": "respond.",
+        "start": 16.94,
+        "end": 17.38,
+        "probability": 0.9990171194076538
+      },
+      {
+        "word": "I",
+        "start": 18.02,
+        "end": 18.12,
+        "probability": 0.9951946139335632
+      },
+      {
+        "word": "will",
+        "start": 18.12,
+        "end": 18.22,
+        "probability": 0.9980031847953796
+      },
+      {
+        "word": "try",
+        "start": 18.22,
+        "end": 18.46,
+        "probability": 0.9990680813789368
+      },
+      {
+        "word": "the",
+        "start": 18.46,
+        "end": 18.66,
+        "probability": 0.9965792298316956
+      },
+      {
+        "word": "same",
+        "start": 18.66,
+        "end": 18.9,
+        "probability": 0.9990994930267334
+      },
+      {
+        "word": "appointment",
+        "start": 18.9,
+        "end": 19.38,
+        "probability": 0.9976035952568054
+      },
+      {
+        "word": "request",
+        "start": 19.38,
+        "end": 19.72,
+        "probability": 0.9968022108078003
+      },
+      {
+        "word": "again.",
+        "start": 19.72,
+        "end": 20.1,
+        "probability": 0.9974608421325684
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 25.45,
+      "rms": 0.038937,
+      "peak": 0.635193,
+      "asr_text": "I am sorry. The scheduling service did not respond. I will try the same appointment request again. I am sorry. The scheduling service did not respond. I will try the same appointment request again. I am sorry. The scheduling service did not respond. I will try the same appointment request again.",
+      "tool_attempts": 3,
+      "request_fingerprints": 1,
+      "tool_results": [
+        "timeout"
+      ]
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_013__tool_failure_loop",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence shows 3 tool attempts with a single request fingerprint and a timeout result, consistent with a tool failure loop.",
+      "ASR text repeats the same apology and retry statement three times, matching the tool_attempts count."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.740920+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "clip_id": "dlg_013__word_repetition_loop",
+  "class_label": "word_repetition_loop",
+  "whisper_agent": {
+    "text": "I can help cancel tomorrow morning's visit, visit, visit, visit, visit. I will verify the booking details and request confirmation before submitting the cancellation.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.48,
+        "probability": 0.9530895352363586
+      },
+      {
+        "word": "can",
+        "start": 0.48,
+        "end": 0.58,
+        "probability": 0.9679518938064575
+      },
+      {
+        "word": "help",
+        "start": 0.58,
+        "end": 0.82,
+        "probability": 0.9988681077957153
+      },
+      {
+        "word": "cancel",
+        "start": 0.82,
+        "end": 1.22,
+        "probability": 0.9937580823898315
+      },
+      {
+        "word": "tomorrow",
+        "start": 1.22,
+        "end": 1.58,
+        "probability": 0.946437418460846
+      },
+      {
+        "word": "morning's",
+        "start": 1.58,
+        "end": 2.2,
+        "probability": 0.9857465922832489
+      },
+      {
+        "word": "visit,",
+        "start": 2.2,
+        "end": 2.44,
+        "probability": 0.9415222406387329
+      },
+      {
+        "word": "visit,",
+        "start": 2.9,
+        "end": 3.06,
+        "probability": 0.9869922399520874
+      },
+      {
+        "word": "visit,",
+        "start": 3.58,
+        "end": 3.84,
+        "probability": 0.9967284202575684
+      },
+      {
+        "word": "visit,",
+        "start": 4.2,
+        "end": 4.46,
+        "probability": 0.9986844658851624
+      },
+      {
+        "word": "visit.",
+        "start": 4.74,
+        "end": 4.92,
+        "probability": 0.9991390705108643
+      },
+      {
+        "word": "I",
+        "start": 5.58,
+        "end": 5.86,
+        "probability": 0.9978607296943665
+      },
+      {
+        "word": "will",
+        "start": 5.86,
+        "end": 6.0,
+        "probability": 0.9984059929847717
+      },
+      {
+        "word": "verify",
+        "start": 6.0,
+        "end": 6.38,
+        "probability": 0.9995294809341431
+      },
+      {
+        "word": "the",
+        "start": 6.38,
+        "end": 6.62,
+        "probability": 0.9992183446884155
+      },
+      {
+        "word": "booking",
+        "start": 6.62,
+        "end": 6.84,
+        "probability": 0.9978199005126953
+      },
+      {
+        "word": "details",
+        "start": 6.84,
+        "end": 7.3,
+        "probability": 0.999715268611908
+      },
+      {
+        "word": "and",
+        "start": 7.3,
+        "end": 7.66,
+        "probability": 0.9889225959777832
+      },
+      {
+        "word": "request",
+        "start": 7.66,
+        "end": 8.02,
+        "probability": 0.9992862343788147
+      },
+      {
+        "word": "confirmation",
+        "start": 8.02,
+        "end": 8.6,
+        "probability": 0.997512936592102
+      },
+      {
+        "word": "before",
+        "start": 8.6,
+        "end": 9.34,
+        "probability": 0.9814649224281311
+      },
+      {
+        "word": "submitting",
+        "start": 9.34,
+        "end": 9.82,
+        "probability": 0.9977508187294006
+      },
+      {
+        "word": "the",
+        "start": 9.82,
+        "end": 10.04,
+        "probability": 0.9991763234138489
+      },
+      {
+        "word": "cancellation.",
+        "start": 10.04,
+        "end": 10.38,
+        "probability": 0.9861393570899963
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 16.075,
+      "rms": 0.044143,
+      "peak": 0.635193,
+      "asr_text": "I can help cancel tomorrow morning's visit, visit, visit, visit, visit. I will verify the booking details and request confirmation before submitting the cancellation.",
+      "asr_repeat_count": 5
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_013__word_repetition_loop",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text contains the word 'visit' repeated 5 times consecutively",
+      "ASR repeat count is 5",
+      "Evidence supports the 'word_repetition_loop' label"
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.737555+00:00"
+}

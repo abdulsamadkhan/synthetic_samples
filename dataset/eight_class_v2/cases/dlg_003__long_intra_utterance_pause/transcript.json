@@ -1,0 +1,10 @@
+[
+  {
+    "speaker": "user",
+    "text": "I need the earliest available visit for a new patient."
+  },
+  {
+    "speaker": "agent",
+    "text": "I can search for the earliest new-patient visit. I will compare the open slots and confirm the first suitable option with you."
+  }
+]

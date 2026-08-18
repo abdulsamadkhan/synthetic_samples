@@ -1,0 +1,12 @@
+[
+  {
+    "speaker": "user",
+    "text": "Do you have a first-time appointment available after three o'clock?"
+  },
+  {
+    "speaker": "agent",
+    "expected_text": "I will check the schedule for first-time visits after three o'clock. Then I can offer the available choices and confirm your selection.",
+    "text": null,
+    "status": "requires_asr"
+  }
+]

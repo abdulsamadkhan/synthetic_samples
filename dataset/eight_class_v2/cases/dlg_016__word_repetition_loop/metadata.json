@@ -1,0 +1,51 @@
+{
+  "clip_id": "dlg_016__word_repetition_loop",
+  "dialogue_id": "dlg_016",
+  "intent_subtype": "cancel",
+  "class_label": "word_repetition_loop",
+  "agent_voice": "af_heart",
+  "patient_voice": "am_adam",
+  "seed": 10015,
+  "status": "generated",
+  "tts_model": "hexgrad/Kokoro-82M",
+  "generation": {
+    "method": "text_word_repetition",
+    "parameters": {
+      "word": "visit",
+      "count": 5
+    }
+  },
+  "incident": {
+    "start_sec": 4.2,
+    "end_sec": 13.875,
+    "evidence": "visit repeated five times"
+  },
+  "audio": {
+    "user": {
+      "duration_sec": 13.875,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.038501,
+      "peak": 0.712646
+    },
+    "agent": {
+      "duration_sec": 13.875,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.044551,
+      "peak": 0.713228
+    },
+    "mixed": {
+      "duration_sec": 13.875,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.058882,
+      "peak": 0.713228
+    }
+  },
+  "source_cache": [
+    "_cache/kokoro/9285f7489f0d655636bf01e1185dfe0768475cc88604cb001e0feebb56f82cd7.wav",
+    "_cache/kokoro/74c29ba14cfaf4897cd434f71ed4ce1ac69b8819da16901ced31761287d0f9a3.wav"
+  ],
+  "validation_status": "accepted"
+}

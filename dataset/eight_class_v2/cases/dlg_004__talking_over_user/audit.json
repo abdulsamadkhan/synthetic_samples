@@ -1,0 +1,175 @@
+{
+  "clip_id": "dlg_004__talking_over_user",
+  "class_label": "talking_over_user",
+  "whisper_agent": {
+    "text": "I will check the schedule for first-time visits after 3 o'clock. Then, I can offer the available choices and confirm your selection.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.52,
+        "probability": 0.9535714387893677
+      },
+      {
+        "word": "will",
+        "start": 0.52,
+        "end": 0.64,
+        "probability": 0.9948245286941528
+      },
+      {
+        "word": "check",
+        "start": 0.64,
+        "end": 0.88,
+        "probability": 0.9963982105255127
+      },
+      {
+        "word": "the",
+        "start": 0.88,
+        "end": 1.12,
+        "probability": 0.9966142773628235
+      },
+      {
+        "word": "schedule",
+        "start": 1.12,
+        "end": 1.38,
+        "probability": 0.9886040687561035
+      },
+      {
+        "word": "for",
+        "start": 1.38,
+        "end": 1.68,
+        "probability": 0.9978281855583191
+      },
+      {
+        "word": "first",
+        "start": 1.68,
+        "end": 1.9,
+        "probability": 0.9890009164810181
+      },
+      {
+        "word": "-time",
+        "start": 1.9,
+        "end": 2.2,
+        "probability": 0.7968742549419403
+      },
+      {
+        "word": "visits",
+        "start": 2.2,
+        "end": 2.5,
+        "probability": 0.997179388999939
+      },
+      {
+        "word": "after",
+        "start": 2.5,
+        "end": 2.98,
+        "probability": 0.9915830492973328
+      },
+      {
+        "word": "3",
+        "start": 2.98,
+        "end": 3.34,
+        "probability": 0.4365977346897125
+      },
+      {
+        "word": "o",
+        "start": 3.34,
+        "end": 3.42,
+        "probability": 0.9509741067886353
+      },
+      {
+        "word": "'clock.",
+        "start": 3.42,
+        "end": 3.8,
+        "probability": 0.9910652935504913
+      },
+      {
+        "word": "Then,",
+        "start": 4.44,
+        "end": 4.64,
+        "probability": 0.9950857758522034
+      },
+      {
+        "word": "I",
+        "start": 4.78,
+        "end": 4.98,
+        "probability": 0.9989137649536133
+      },
+      {
+        "word": "can",
+        "start": 4.98,
+        "end": 5.1,
+        "probability": 0.998690664768219
+      },
+      {
+        "word": "offer",
+        "start": 5.1,
+        "end": 5.34,
+        "probability": 0.9974362254142761
+      },
+      {
+        "word": "the",
+        "start": 5.34,
+        "end": 5.56,
+        "probability": 0.9959912896156311
+      },
+      {
+        "word": "available",
+        "start": 5.56,
+        "end": 5.92,
+        "probability": 0.9979167580604553
+      },
+      {
+        "word": "choices",
+        "start": 5.92,
+        "end": 6.44,
+        "probability": 0.9904274940490723
+      },
+      {
+        "word": "and",
+        "start": 6.44,
+        "end": 7.0,
+        "probability": 0.9243462681770325
+      },
+      {
+        "word": "confirm",
+        "start": 7.0,
+        "end": 7.38,
+        "probability": 0.9987603425979614
+      },
+      {
+        "word": "your",
+        "start": 7.38,
+        "end": 7.56,
+        "probability": 0.9979450106620789
+      },
+      {
+        "word": "selection.",
+        "start": 7.56,
+        "end": 7.96,
+        "probability": 0.9990549683570862
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 0.9771,
+      "duration_sec": 11.625,
+      "rms": 0.035567,
+      "peak": 0.642487,
+      "asr_text": "I will check the schedule for first-time visits after 3 o'clock. Then, I can offer the available choices and confirm your selection.",
+      "measured_overlap_sec": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_004__talking_over_user",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence shows a 1.0 second overlap, which is consistent with the 'talking_over_user' label."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.698419+00:00"
+}

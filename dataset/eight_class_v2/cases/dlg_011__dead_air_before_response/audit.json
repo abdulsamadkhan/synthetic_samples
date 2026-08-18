@@ -1,0 +1,164 @@
+{
+  "clip_id": "dlg_011__dead_air_before_response",
+  "class_label": "dead_air_before_response",
+  "whisper_agent": {
+    "text": "I can search for another time that avoids your work conflict. I will confirm the new slot before releasing the existing appointment.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.62,
+        "probability": 0.9352322816848755
+      },
+      {
+        "word": "can",
+        "start": 0.62,
+        "end": 0.76,
+        "probability": 0.9762381911277771
+      },
+      {
+        "word": "search",
+        "start": 0.76,
+        "end": 1.02,
+        "probability": 0.9980416297912598
+      },
+      {
+        "word": "for",
+        "start": 1.02,
+        "end": 1.28,
+        "probability": 0.9982631802558899
+      },
+      {
+        "word": "another",
+        "start": 1.28,
+        "end": 1.54,
+        "probability": 0.9964983463287354
+      },
+      {
+        "word": "time",
+        "start": 1.54,
+        "end": 1.98,
+        "probability": 0.9973190426826477
+      },
+      {
+        "word": "that",
+        "start": 1.98,
+        "end": 2.42,
+        "probability": 0.9766592383384705
+      },
+      {
+        "word": "avoids",
+        "start": 2.42,
+        "end": 2.78,
+        "probability": 0.9954447746276855
+      },
+      {
+        "word": "your",
+        "start": 2.78,
+        "end": 3.0,
+        "probability": 0.996525228023529
+      },
+      {
+        "word": "work",
+        "start": 3.0,
+        "end": 3.22,
+        "probability": 0.9869784116744995
+      },
+      {
+        "word": "conflict.",
+        "start": 3.22,
+        "end": 3.78,
+        "probability": 0.986657440662384
+      },
+      {
+        "word": "I",
+        "start": 4.42,
+        "end": 4.62,
+        "probability": 0.9965189695358276
+      },
+      {
+        "word": "will",
+        "start": 4.62,
+        "end": 4.76,
+        "probability": 0.9980676770210266
+      },
+      {
+        "word": "confirm",
+        "start": 4.76,
+        "end": 5.12,
+        "probability": 0.9989761114120483
+      },
+      {
+        "word": "the",
+        "start": 5.12,
+        "end": 5.32,
+        "probability": 0.9984157085418701
+      },
+      {
+        "word": "new",
+        "start": 5.32,
+        "end": 5.48,
+        "probability": 0.9954391121864319
+      },
+      {
+        "word": "slot",
+        "start": 5.48,
+        "end": 5.86,
+        "probability": 0.9942922592163086
+      },
+      {
+        "word": "before",
+        "start": 5.86,
+        "end": 6.44,
+        "probability": 0.9684706330299377
+      },
+      {
+        "word": "releasing",
+        "start": 6.44,
+        "end": 6.86,
+        "probability": 0.998295247554779
+      },
+      {
+        "word": "the",
+        "start": 6.86,
+        "end": 7.14,
+        "probability": 0.9986024498939514
+      },
+      {
+        "word": "existing",
+        "start": 7.14,
+        "end": 7.58,
+        "probability": 0.9969159364700317
+      },
+      {
+        "word": "appointment.",
+        "start": 7.58,
+        "end": 8.08,
+        "probability": 0.9934066534042358
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 18.25,
+      "rms": 0.028582,
+      "peak": 0.449524,
+      "asr_text": "I can search for another time that avoids your work conflict. I will confirm the new slot before releasing the existing appointment.",
+      "measured_gap_sec": 5.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_011__dead_air_before_response",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence shows a 5.0s measured gap, consistent with dead air before a response.",
+      "ASR similarity is 1.0, indicating the response content is intact."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.730304+00:00"
+}

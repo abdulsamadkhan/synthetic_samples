@@ -1,0 +1,52 @@
+{
+  "clip_id": "dlg_008__tool_failure_loop",
+  "dialogue_id": "dlg_008",
+  "intent_subtype": "follow_up",
+  "class_label": "tool_failure_loop",
+  "agent_voice": "af_bella",
+  "patient_voice": "am_michael",
+  "seed": 10007,
+  "status": "generated",
+  "tts_model": "hexgrad/Kokoro-82M",
+  "generation": {
+    "method": "mock_tool_failure_loop",
+    "parameters": {
+      "template_id": "tool_server_error",
+      "attempts": 3,
+      "result": "server_error"
+    }
+  },
+  "incident": {
+    "start_sec": 11.8,
+    "end_sec": 24.15,
+    "evidence": "three equivalent failed tool attempts"
+  },
+  "audio": {
+    "user": {
+      "duration_sec": 24.15,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.017001,
+      "peak": 0.34549
+    },
+    "agent": {
+      "duration_sec": 24.15,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.044868,
+      "peak": 0.581153
+    },
+    "mixed": {
+      "duration_sec": 24.15,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.047981,
+      "peak": 0.581153
+    }
+  },
+  "source_cache": [
+    "_cache/kokoro/1fcb17cc804677938680b158b04786ecfaf2b58687bbdaa52ca678e223f5613f.wav",
+    "_cache/kokoro/ba5efee568a0b50543d787c0405fe1c5a7604a14d035241484c7f5ecefd12a7c.wav"
+  ],
+  "validation_status": "accepted"
+}

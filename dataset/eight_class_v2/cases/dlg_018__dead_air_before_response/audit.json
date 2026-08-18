@@ -1,0 +1,157 @@
+{
+  "clip_id": "dlg_018__dead_air_before_response",
+  "class_label": "dead_air_before_response",
+  "whisper_agent": {
+    "text": "The Monday morning schedule is currently full. I can search later that day or check the next available Monday for you.",
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.48,
+        "probability": 0.8606233596801758
+      },
+      {
+        "word": "Monday",
+        "start": 0.48,
+        "end": 0.8,
+        "probability": 0.9264890551567078
+      },
+      {
+        "word": "morning",
+        "start": 0.8,
+        "end": 1.06,
+        "probability": 0.9460552930831909
+      },
+      {
+        "word": "schedule",
+        "start": 1.06,
+        "end": 1.52,
+        "probability": 0.9871200323104858
+      },
+      {
+        "word": "is",
+        "start": 1.52,
+        "end": 1.84,
+        "probability": 0.9982485771179199
+      },
+      {
+        "word": "currently",
+        "start": 1.84,
+        "end": 2.16,
+        "probability": 0.9960402250289917
+      },
+      {
+        "word": "full.",
+        "start": 2.16,
+        "end": 2.58,
+        "probability": 0.9821957945823669
+      },
+      {
+        "word": "I",
+        "start": 3.18,
+        "end": 3.28,
+        "probability": 0.9907037615776062
+      },
+      {
+        "word": "can",
+        "start": 3.28,
+        "end": 3.42,
+        "probability": 0.9986936450004578
+      },
+      {
+        "word": "search",
+        "start": 3.42,
+        "end": 3.66,
+        "probability": 0.9960286617279053
+      },
+      {
+        "word": "later",
+        "start": 3.66,
+        "end": 4.0,
+        "probability": 0.9900756478309631
+      },
+      {
+        "word": "that",
+        "start": 4.0,
+        "end": 4.26,
+        "probability": 0.9972609281539917
+      },
+      {
+        "word": "day",
+        "start": 4.26,
+        "end": 4.58,
+        "probability": 0.9966170191764832
+      },
+      {
+        "word": "or",
+        "start": 4.58,
+        "end": 4.82,
+        "probability": 0.992996871471405
+      },
+      {
+        "word": "check",
+        "start": 4.82,
+        "end": 5.08,
+        "probability": 0.9969887137413025
+      },
+      {
+        "word": "the",
+        "start": 5.08,
+        "end": 5.24,
+        "probability": 0.9978575110435486
+      },
+      {
+        "word": "next",
+        "start": 5.24,
+        "end": 5.52,
+        "probability": 0.9952905178070068
+      },
+      {
+        "word": "available",
+        "start": 5.52,
+        "end": 5.86,
+        "probability": 0.9696159362792969
+      },
+      {
+        "word": "Monday",
+        "start": 5.86,
+        "end": 6.32,
+        "probability": 0.990561306476593
+      },
+      {
+        "word": "for",
+        "start": 6.32,
+        "end": 6.58,
+        "probability": 0.9983845949172974
+      },
+      {
+        "word": "you.",
+        "start": 6.58,
+        "end": 6.78,
+        "probability": 0.9988052845001221
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 17.925,
+      "rms": 0.035829,
+      "peak": 0.745972,
+      "asr_text": "The Monday morning schedule is currently full. I can search later that day or check the next available Monday for you.",
+      "measured_gap_sec": 5.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_018__dead_air_before_response",
+    "verdict": "pass",
+    "reasons": [
+      "measured_gap_sec is 5.0, indicating a significant dead air period before the response."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.749208+00:00"
+}

@@ -1,0 +1,105 @@
+{
+  "clip_id": "dlg_019__truncated_response",
+  "class_label": "truncated_response",
+  "whisper_agent": {
+    "text": "No specialist openings remain before next month. I can review the earliest...",
+    "words": [
+      {
+        "word": "No",
+        "start": 0.0,
+        "end": 0.64,
+        "probability": 0.7622619867324829
+      },
+      {
+        "word": "specialist",
+        "start": 0.64,
+        "end": 1.16,
+        "probability": 0.8885011672973633
+      },
+      {
+        "word": "openings",
+        "start": 1.16,
+        "end": 1.7,
+        "probability": 0.996517539024353
+      },
+      {
+        "word": "remain",
+        "start": 1.7,
+        "end": 2.2,
+        "probability": 0.9956740736961365
+      },
+      {
+        "word": "before",
+        "start": 2.2,
+        "end": 2.66,
+        "probability": 0.9982075691223145
+      },
+      {
+        "word": "next",
+        "start": 2.66,
+        "end": 2.96,
+        "probability": 0.9986183643341064
+      },
+      {
+        "word": "month.",
+        "start": 2.96,
+        "end": 3.36,
+        "probability": 0.9989126920700073
+      },
+      {
+        "word": "I",
+        "start": 3.94,
+        "end": 3.98,
+        "probability": 0.9902700185775757
+      },
+      {
+        "word": "can",
+        "start": 3.98,
+        "end": 4.1,
+        "probability": 0.999489426612854
+      },
+      {
+        "word": "review",
+        "start": 4.1,
+        "end": 4.38,
+        "probability": 0.9967189431190491
+      },
+      {
+        "word": "the",
+        "start": 4.38,
+        "end": 4.58,
+        "probability": 0.9944664835929871
+      },
+      {
+        "word": "earliest...",
+        "start": 4.58,
+        "end": 5.22,
+        "probability": 0.5536216013133526
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 0.7157,
+      "duration_sec": 10.07,
+      "rms": 0.047206,
+      "peak": 0.663879,
+      "asr_text": "No specialist openings remain before next month. I can review the earliest...",
+      "retained_fraction": 0.6
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_019__truncated_response",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text ends with an ellipsis ('...'), indicating truncation.",
+      "Retained fraction is 0.6, confirming the response is incomplete.",
+      "ASR similarity is lower (0.7157) compared to full responses, consistent with a truncated segment."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.750886+00:00"
+}

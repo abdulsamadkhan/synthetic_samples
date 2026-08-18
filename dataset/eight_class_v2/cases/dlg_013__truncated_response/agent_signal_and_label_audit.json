@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.7692,
+    "duration_sec": 10.22,
+    "rms": 0.046642,
+    "peak": 0.635193,
+    "asr_text": "I can help cancel tomorrow morning's visit. I will verify the booking details and reco-",
+    "retained_fraction": 0.6
+  }
+}

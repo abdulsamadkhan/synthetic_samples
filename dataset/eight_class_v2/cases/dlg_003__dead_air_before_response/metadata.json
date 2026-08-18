@@ -1,0 +1,50 @@
+{
+  "clip_id": "dlg_003__dead_air_before_response",
+  "dialogue_id": "dlg_003",
+  "intent_subtype": "new_patient",
+  "class_label": "dead_air_before_response",
+  "agent_voice": "am_adam",
+  "patient_voice": "af_nicole",
+  "seed": 10002,
+  "status": "generated",
+  "tts_model": "hexgrad/Kokoro-82M",
+  "generation": {
+    "method": "waveform_turn_delay",
+    "parameters": {
+      "gap_sec": 5.0
+    }
+  },
+  "incident": {
+    "start_sec": 4.925,
+    "end_sec": 9.925,
+    "evidence": "5 seconds of dead air"
+  },
+  "audio": {
+    "user": {
+      "duration_sec": 17.6,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.026641,
+      "peak": 0.434204
+    },
+    "agent": {
+      "duration_sec": 17.6,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.0539,
+      "peak": 0.665955
+    },
+    "mixed": {
+      "duration_sec": 17.6,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.060125,
+      "peak": 0.665955
+    }
+  },
+  "source_cache": [
+    "_cache/kokoro/c73fba9fed40fda4ad3a383a7e634b1eb53d43439af182bb7b64e5e388edd25a.wav",
+    "_cache/kokoro/e48dd85eead1916afcbe84041c1f7487b0131a7436e773d0627c091351fe9f2e.wav"
+  ],
+  "validation_status": "accepted"
+}

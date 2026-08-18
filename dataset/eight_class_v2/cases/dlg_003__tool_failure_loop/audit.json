@@ -1,0 +1,79 @@
+{
+  "clip_id": "dlg_003__tool_failure_loop",
+  "class_label": "tool_failure_loop",
+  "whisper_agent": {
+    "text": "That appointment slot could not be confirmed.",
+    "words": [
+      {
+        "word": "That",
+        "start": 0.0,
+        "end": 0.56,
+        "probability": 0.9104260206222534
+      },
+      {
+        "word": "appointment",
+        "start": 0.56,
+        "end": 0.92,
+        "probability": 0.9749969840049744
+      },
+      {
+        "word": "slot",
+        "start": 0.92,
+        "end": 1.24,
+        "probability": 0.9919822812080383
+      },
+      {
+        "word": "could",
+        "start": 1.24,
+        "end": 1.44,
+        "probability": 0.9962260723114014
+      },
+      {
+        "word": "not",
+        "start": 1.44,
+        "end": 1.62,
+        "probability": 0.9983568787574768
+      },
+      {
+        "word": "be",
+        "start": 1.62,
+        "end": 1.8,
+        "probability": 0.9995713829994202
+      },
+      {
+        "word": "confirmed.",
+        "start": 1.8,
+        "end": 2.24,
+        "probability": 0.9980863332748413
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 0.2543,
+      "duration_sec": 25.7,
+      "rms": 0.05209,
+      "peak": 0.643311,
+      "asr_text": "That appointment slot could not be confirmed.",
+      "tool_attempts": 3,
+      "request_fingerprints": 1,
+      "tool_results": [
+        "invalid_slot"
+      ]
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_003__tool_failure_loop",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence shows 3 tool attempts with an 'invalid_slot' result, consistent with a tool failure loop.",
+      "ASR text confirms the failure context ('could not be confirmed').",
+      "Local verdict 'pass' is consistent with the evidence supporting the label."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.694384+00:00"
+}

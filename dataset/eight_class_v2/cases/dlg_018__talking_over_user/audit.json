@@ -1,0 +1,157 @@
+{
+  "clip_id": "dlg_018__talking_over_user",
+  "class_label": "talking_over_user",
+  "whisper_agent": {
+    "text": "The Monday morning schedule is currently full. I can search later that day or check the next available Monday for you.",
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.48,
+        "probability": 0.8222357630729675
+      },
+      {
+        "word": "Monday",
+        "start": 0.48,
+        "end": 0.8,
+        "probability": 0.9105856418609619
+      },
+      {
+        "word": "morning",
+        "start": 0.8,
+        "end": 1.06,
+        "probability": 0.9437941908836365
+      },
+      {
+        "word": "schedule",
+        "start": 1.06,
+        "end": 1.5,
+        "probability": 0.9884108304977417
+      },
+      {
+        "word": "is",
+        "start": 1.5,
+        "end": 1.84,
+        "probability": 0.9981799125671387
+      },
+      {
+        "word": "currently",
+        "start": 1.84,
+        "end": 2.14,
+        "probability": 0.9960108995437622
+      },
+      {
+        "word": "full.",
+        "start": 2.14,
+        "end": 2.58,
+        "probability": 0.9833133816719055
+      },
+      {
+        "word": "I",
+        "start": 3.2,
+        "end": 3.26,
+        "probability": 0.9893922805786133
+      },
+      {
+        "word": "can",
+        "start": 3.26,
+        "end": 3.42,
+        "probability": 0.9985191226005554
+      },
+      {
+        "word": "search",
+        "start": 3.42,
+        "end": 3.66,
+        "probability": 0.9958263039588928
+      },
+      {
+        "word": "later",
+        "start": 3.66,
+        "end": 4.0,
+        "probability": 0.9904258847236633
+      },
+      {
+        "word": "that",
+        "start": 4.0,
+        "end": 4.26,
+        "probability": 0.9969887137413025
+      },
+      {
+        "word": "day",
+        "start": 4.26,
+        "end": 4.58,
+        "probability": 0.996170699596405
+      },
+      {
+        "word": "or",
+        "start": 4.58,
+        "end": 4.82,
+        "probability": 0.9935826659202576
+      },
+      {
+        "word": "check",
+        "start": 4.82,
+        "end": 5.08,
+        "probability": 0.9968997240066528
+      },
+      {
+        "word": "the",
+        "start": 5.08,
+        "end": 5.24,
+        "probability": 0.9976018071174622
+      },
+      {
+        "word": "next",
+        "start": 5.24,
+        "end": 5.52,
+        "probability": 0.9952012300491333
+      },
+      {
+        "word": "available",
+        "start": 5.52,
+        "end": 5.88,
+        "probability": 0.9684924483299255
+      },
+      {
+        "word": "Monday",
+        "start": 5.88,
+        "end": 6.32,
+        "probability": 0.9887479543685913
+      },
+      {
+        "word": "for",
+        "start": 6.32,
+        "end": 6.58,
+        "probability": 0.9982585310935974
+      },
+      {
+        "word": "you.",
+        "start": 6.58,
+        "end": 6.78,
+        "probability": 0.9987119436264038
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 11.925,
+      "rms": 0.03436,
+      "peak": 0.62207,
+      "asr_text": "The Monday morning schedule is currently full. I can search later that day or check the next available Monday for you.",
+      "measured_overlap_sec": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_018__talking_over_user",
+    "verdict": "pass",
+    "reasons": [
+      "measured_overlap_sec is 1.0, indicating the system is talking over the user."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.749520+00:00"
+}

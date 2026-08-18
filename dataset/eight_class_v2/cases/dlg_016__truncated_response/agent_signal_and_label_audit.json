@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.765,
+    "duration_sec": 8.655,
+    "rms": 0.045111,
+    "peak": 0.712646,
+    "asr_text": "I will find the visit scheduled for Friday. After verifying its details...",
+    "retained_fraction": 0.6
+  }
+}

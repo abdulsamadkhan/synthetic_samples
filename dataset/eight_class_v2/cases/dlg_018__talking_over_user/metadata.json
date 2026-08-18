@@ -1,0 +1,51 @@
+{
+  "clip_id": "dlg_018__talking_over_user",
+  "dialogue_id": "dlg_018",
+  "intent_subtype": "no_slot",
+  "class_label": "talking_over_user",
+  "agent_voice": "am_adam",
+  "patient_voice": "af_nicole",
+  "seed": 10017,
+  "status": "generated",
+  "tts_model": "hexgrad/Kokoro-82M",
+  "generation": {
+    "method": "waveform_overlap",
+    "parameters": {
+      "overlap_sec": 1.0,
+      "agent_gain_db": -6.0
+    }
+  },
+  "incident": {
+    "start_sec": 4.525,
+    "end_sec": 5.525,
+    "evidence": "agent begins one second before user ends"
+  },
+  "audio": {
+    "user": {
+      "duration_sec": 11.925,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.032451,
+      "peak": 0.62207
+    },
+    "agent": {
+      "duration_sec": 11.925,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.031106,
+      "peak": 0.373871
+    },
+    "mixed": {
+      "duration_sec": 11.925,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.044952,
+      "peak": 0.62207
+    }
+  },
+  "source_cache": [
+    "_cache/kokoro/49a51d60fe19f98b11157a5819374ed57a2e09f3479212354709737e0ae51b9d.wav",
+    "_cache/kokoro/b57fe0fcf0fb359f63bf8bb418398c3005a091f3f8a990ae2e5d87be02ae367d.wav"
+  ],
+  "validation_status": "accepted"
+}

@@ -1,0 +1,152 @@
+{
+  "clip_id": "dlg_012__talking_over_user",
+  "class_label": "talking_over_user",
+  "whisper_agent": {
+    "text": "I will review openings during the following week. After you select an option, I can update next Monday's existing reservation.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.52,
+        "probability": 0.9318795204162598
+      },
+      {
+        "word": "will",
+        "start": 0.52,
+        "end": 0.64,
+        "probability": 0.9954458475112915
+      },
+      {
+        "word": "review",
+        "start": 0.64,
+        "end": 0.96,
+        "probability": 0.9968302845954895
+      },
+      {
+        "word": "openings",
+        "start": 0.96,
+        "end": 1.44,
+        "probability": 0.9513207077980042
+      },
+      {
+        "word": "during",
+        "start": 1.44,
+        "end": 1.76,
+        "probability": 0.9960850477218628
+      },
+      {
+        "word": "the",
+        "start": 1.76,
+        "end": 1.94,
+        "probability": 0.9986028075218201
+      },
+      {
+        "word": "following",
+        "start": 1.94,
+        "end": 2.18,
+        "probability": 0.999289870262146
+      },
+      {
+        "word": "week.",
+        "start": 2.18,
+        "end": 2.62,
+        "probability": 0.9984873533248901
+      },
+      {
+        "word": "After",
+        "start": 3.3,
+        "end": 3.4,
+        "probability": 0.995114803314209
+      },
+      {
+        "word": "you",
+        "start": 3.4,
+        "end": 3.62,
+        "probability": 0.9991067051887512
+      },
+      {
+        "word": "select",
+        "start": 3.62,
+        "end": 3.92,
+        "probability": 0.9970824122428894
+      },
+      {
+        "word": "an",
+        "start": 3.92,
+        "end": 4.12,
+        "probability": 0.9956028461456299
+      },
+      {
+        "word": "option,",
+        "start": 4.12,
+        "end": 4.42,
+        "probability": 0.997208297252655
+      },
+      {
+        "word": "I",
+        "start": 4.82,
+        "end": 4.86,
+        "probability": 0.9963977336883545
+      },
+      {
+        "word": "can",
+        "start": 4.86,
+        "end": 4.98,
+        "probability": 0.9991570711135864
+      },
+      {
+        "word": "update",
+        "start": 4.98,
+        "end": 5.36,
+        "probability": 0.9968024492263794
+      },
+      {
+        "word": "next",
+        "start": 5.36,
+        "end": 5.72,
+        "probability": 0.9877310395240784
+      },
+      {
+        "word": "Monday's",
+        "start": 5.72,
+        "end": 6.38,
+        "probability": 0.9789669513702393
+      },
+      {
+        "word": "existing",
+        "start": 6.38,
+        "end": 6.86,
+        "probability": 0.9904559254646301
+      },
+      {
+        "word": "reservation.",
+        "start": 6.86,
+        "end": 7.36,
+        "probability": 0.951609194278717
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 12.2,
+      "rms": 0.034551,
+      "peak": 0.502563,
+      "asr_text": "I will review openings during the following week. After you select an option, I can update next Monday's existing reservation.",
+      "measured_overlap_sec": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_012__talking_over_user",
+    "verdict": "pass",
+    "reasons": [
+      "Measured overlap is 1.0 second, indicating the system spoke over the user",
+      "Evidence supports the 'talking_over_user' label"
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.735727+00:00"
+}

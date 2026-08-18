@@ -1,0 +1,12 @@
+[
+  {
+    "speaker": "user",
+    "text": "Could you change my morning visit to later in the afternoon?"
+  },
+  {
+    "speaker": "agent",
+    "expected_text": "I will check for afternoon openings on the same date. If one works for you, I can replace the current morning booking.",
+    "text": null,
+    "status": "requires_asr"
+  }
+]

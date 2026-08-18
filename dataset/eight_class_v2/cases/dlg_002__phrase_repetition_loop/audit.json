@@ -1,0 +1,281 @@
+{
+  "clip_id": "dlg_002__phrase_repetition_loop",
+  "class_label": "phrase_repetition_loop",
+  "whisper_agent": {
+    "text": "I will look for weekday morning consultations. After reviewing the schedule, I can confirm a suitable date, time, and clinic location. I will look for weekday morning consultations. After reviewing the schedule, I can confirm a suitable date, time, and clinic location.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.6,
+        "probability": 0.8099285364151001
+      },
+      {
+        "word": "will",
+        "start": 0.6,
+        "end": 0.74,
+        "probability": 0.9937919974327087
+      },
+      {
+        "word": "look",
+        "start": 0.74,
+        "end": 0.88,
+        "probability": 0.9976887702941895
+      },
+      {
+        "word": "for",
+        "start": 0.88,
+        "end": 1.12,
+        "probability": 0.9991139769554138
+      },
+      {
+        "word": "weekday",
+        "start": 1.12,
+        "end": 1.5,
+        "probability": 0.9730081558227539
+      },
+      {
+        "word": "morning",
+        "start": 1.5,
+        "end": 1.88,
+        "probability": 0.9502241015434265
+      },
+      {
+        "word": "consultations.",
+        "start": 1.88,
+        "end": 2.68,
+        "probability": 0.9835970997810364
+      },
+      {
+        "word": "After",
+        "start": 3.56,
+        "end": 3.72,
+        "probability": 0.9947956204414368
+      },
+      {
+        "word": "reviewing",
+        "start": 3.72,
+        "end": 4.08,
+        "probability": 0.9968523383140564
+      },
+      {
+        "word": "the",
+        "start": 4.08,
+        "end": 4.32,
+        "probability": 0.9977163076400757
+      },
+      {
+        "word": "schedule,",
+        "start": 4.32,
+        "end": 4.62,
+        "probability": 0.9937293529510498
+      },
+      {
+        "word": "I",
+        "start": 5.02,
+        "end": 5.12,
+        "probability": 0.9984612464904785
+      },
+      {
+        "word": "can",
+        "start": 5.12,
+        "end": 5.24,
+        "probability": 0.9969757795333862
+      },
+      {
+        "word": "confirm",
+        "start": 5.24,
+        "end": 5.6,
+        "probability": 0.9986972212791443
+      },
+      {
+        "word": "a",
+        "start": 5.6,
+        "end": 5.84,
+        "probability": 0.9982097148895264
+      },
+      {
+        "word": "suitable",
+        "start": 5.84,
+        "end": 6.12,
+        "probability": 0.9952884912490845
+      },
+      {
+        "word": "date,",
+        "start": 6.12,
+        "end": 6.58,
+        "probability": 0.9933185577392578
+      },
+      {
+        "word": "time,",
+        "start": 6.94,
+        "end": 7.24,
+        "probability": 0.9994251728057861
+      },
+      {
+        "word": "and",
+        "start": 7.48,
+        "end": 7.54,
+        "probability": 0.9982909560203552
+      },
+      {
+        "word": "clinic",
+        "start": 7.54,
+        "end": 7.8,
+        "probability": 0.99591463804245
+      },
+      {
+        "word": "location.",
+        "start": 7.8,
+        "end": 8.36,
+        "probability": 0.9988328814506531
+      },
+      {
+        "word": "I",
+        "start": 8.94,
+        "end": 9.22,
+        "probability": 0.9640361666679382
+      },
+      {
+        "word": "will",
+        "start": 9.22,
+        "end": 9.36,
+        "probability": 0.9986633062362671
+      },
+      {
+        "word": "look",
+        "start": 9.36,
+        "end": 9.54,
+        "probability": 0.9989114999771118
+      },
+      {
+        "word": "for",
+        "start": 9.54,
+        "end": 9.76,
+        "probability": 0.9996398687362671
+      },
+      {
+        "word": "weekday",
+        "start": 9.76,
+        "end": 10.16,
+        "probability": 0.9764034152030945
+      },
+      {
+        "word": "morning",
+        "start": 10.16,
+        "end": 10.54,
+        "probability": 0.9930769205093384
+      },
+      {
+        "word": "consultations.",
+        "start": 10.54,
+        "end": 11.34,
+        "probability": 0.9934576153755188
+      },
+      {
+        "word": "After",
+        "start": 12.18,
+        "end": 12.4,
+        "probability": 0.9985544085502625
+      },
+      {
+        "word": "reviewing",
+        "start": 12.4,
+        "end": 12.76,
+        "probability": 0.9968332648277283
+      },
+      {
+        "word": "the",
+        "start": 12.76,
+        "end": 13.0,
+        "probability": 0.9988391995429993
+      },
+      {
+        "word": "schedule,",
+        "start": 13.0,
+        "end": 13.3,
+        "probability": 0.9992005228996277
+      },
+      {
+        "word": "I",
+        "start": 13.64,
+        "end": 13.72,
+        "probability": 0.9993780851364136
+      },
+      {
+        "word": "can",
+        "start": 13.72,
+        "end": 13.86,
+        "probability": 0.998390793800354
+      },
+      {
+        "word": "confirm",
+        "start": 13.86,
+        "end": 14.22,
+        "probability": 0.9993489384651184
+      },
+      {
+        "word": "a",
+        "start": 14.22,
+        "end": 14.44,
+        "probability": 0.999314546585083
+      },
+      {
+        "word": "suitable",
+        "start": 14.44,
+        "end": 14.78,
+        "probability": 0.9989463686943054
+      },
+      {
+        "word": "date,",
+        "start": 14.78,
+        "end": 15.22,
+        "probability": 0.9981629252433777
+      },
+      {
+        "word": "time,",
+        "start": 15.52,
+        "end": 15.88,
+        "probability": 0.999819815158844
+      },
+      {
+        "word": "and",
+        "start": 16.16,
+        "end": 16.22,
+        "probability": 0.9994086027145386
+      },
+      {
+        "word": "clinic",
+        "start": 16.22,
+        "end": 16.48,
+        "probability": 0.9987906813621521
+      },
+      {
+        "word": "location.",
+        "start": 16.48,
+        "end": 17.02,
+        "probability": 0.9995088577270508
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 23.175,
+      "rms": 0.042666,
+      "peak": 0.667297,
+      "asr_text": "I will look for weekday morning consultations. After reviewing the schedule, I can confirm a suitable date, time, and clinic location. I will look for weekday morning consultations. After reviewing the schedule, I can confirm a suitable date, time, and clinic location.",
+      "expected_duplicate_similarity": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_002__phrase_repetition_loop",
+    "verdict": "pass",
+    "reasons": []
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.681965+00:00"
+}

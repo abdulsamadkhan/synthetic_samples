@@ -1,0 +1,270 @@
+{
+  "text": "No specialist openings remain before next month. I can review the earliest later dates and check whether a waiting list is available. No specialist openings remain before next month. I can review the earliest later dates and check whether a waiting list is available.",
+  "words": [
+    {
+      "word": "No",
+      "start": 0.0,
+      "end": 0.64,
+      "probability": 0.7005105018615723
+    },
+    {
+      "word": "specialist",
+      "start": 0.64,
+      "end": 1.14,
+      "probability": 0.7444055676460266
+    },
+    {
+      "word": "openings",
+      "start": 1.14,
+      "end": 1.72,
+      "probability": 0.9969539642333984
+    },
+    {
+      "word": "remain",
+      "start": 1.72,
+      "end": 2.22,
+      "probability": 0.9978100657463074
+    },
+    {
+      "word": "before",
+      "start": 2.22,
+      "end": 2.66,
+      "probability": 0.9990553259849548
+    },
+    {
+      "word": "next",
+      "start": 2.66,
+      "end": 3.0,
+      "probability": 0.9987150430679321
+    },
+    {
+      "word": "month.",
+      "start": 3.0,
+      "end": 3.3,
+      "probability": 0.9990932941436768
+    },
+    {
+      "word": "I",
+      "start": 3.9,
+      "end": 3.94,
+      "probability": 0.9962989687919617
+    },
+    {
+      "word": "can",
+      "start": 3.94,
+      "end": 4.06,
+      "probability": 0.9996840953826904
+    },
+    {
+      "word": "review",
+      "start": 4.06,
+      "end": 4.32,
+      "probability": 0.9985955357551575
+    },
+    {
+      "word": "the",
+      "start": 4.32,
+      "end": 4.54,
+      "probability": 0.9989675283432007
+    },
+    {
+      "word": "earliest",
+      "start": 4.54,
+      "end": 4.96,
+      "probability": 0.9941403269767761
+    },
+    {
+      "word": "later",
+      "start": 4.96,
+      "end": 5.24,
+      "probability": 0.9329342246055603
+    },
+    {
+      "word": "dates",
+      "start": 5.24,
+      "end": 5.66,
+      "probability": 0.9967247843742371
+    },
+    {
+      "word": "and",
+      "start": 5.66,
+      "end": 6.14,
+      "probability": 0.9145799875259399
+    },
+    {
+      "word": "check",
+      "start": 6.14,
+      "end": 6.44,
+      "probability": 0.9987537860870361
+    },
+    {
+      "word": "whether",
+      "start": 6.44,
+      "end": 6.72,
+      "probability": 0.9979060888290405
+    },
+    {
+      "word": "a",
+      "start": 6.72,
+      "end": 6.96,
+      "probability": 0.9980029463768005
+    },
+    {
+      "word": "waiting",
+      "start": 6.96,
+      "end": 7.2,
+      "probability": 0.9872121214866638
+    },
+    {
+      "word": "list",
+      "start": 7.2,
+      "end": 7.48,
+      "probability": 0.9978680610656738
+    },
+    {
+      "word": "is",
+      "start": 7.48,
+      "end": 7.68,
+      "probability": 0.9988836646080017
+    },
+    {
+      "word": "available.",
+      "start": 7.68,
+      "end": 8.06,
+      "probability": 0.9996126294136047
+    },
+    {
+      "word": "No",
+      "start": 8.9,
+      "end": 9.1,
+      "probability": 0.9779537916183472
+    },
+    {
+      "word": "specialist",
+      "start": 9.1,
+      "end": 9.62,
+      "probability": 0.9833138585090637
+    },
+    {
+      "word": "openings",
+      "start": 9.62,
+      "end": 10.24,
+      "probability": 0.9982532858848572
+    },
+    {
+      "word": "remain",
+      "start": 10.24,
+      "end": 10.74,
+      "probability": 0.9968057870864868
+    },
+    {
+      "word": "before",
+      "start": 10.74,
+      "end": 11.22,
+      "probability": 0.9995067119598389
+    },
+    {
+      "word": "next",
+      "start": 11.22,
+      "end": 11.56,
+      "probability": 0.9990422129631042
+    },
+    {
+      "word": "month.",
+      "start": 11.56,
+      "end": 11.84,
+      "probability": 0.9996519088745117
+    },
+    {
+      "word": "I",
+      "start": 12.46,
+      "end": 12.54,
+      "probability": 0.999121367931366
+    },
+    {
+      "word": "can",
+      "start": 12.54,
+      "end": 12.68,
+      "probability": 0.9997673630714417
+    },
+    {
+      "word": "review",
+      "start": 12.68,
+      "end": 12.96,
+      "probability": 0.9988215565681458
+    },
+    {
+      "word": "the",
+      "start": 12.96,
+      "end": 13.14,
+      "probability": 0.9996200799942017
+    },
+    {
+      "word": "earliest",
+      "start": 13.14,
+      "end": 13.58,
+      "probability": 0.9974507689476013
+    },
+    {
+      "word": "later",
+      "start": 13.58,
+      "end": 13.9,
+      "probability": 0.995250940322876
+    },
+    {
+      "word": "dates",
+      "start": 13.9,
+      "end": 14.32,
+      "probability": 0.9983698725700378
+    },
+    {
+      "word": "and",
+      "start": 14.32,
+      "end": 14.74,
+      "probability": 0.9793024659156799
+    },
+    {
+      "word": "check",
+      "start": 14.74,
+      "end": 15.02,
+      "probability": 0.9992934465408325
+    },
+    {
+      "word": "whether",
+      "start": 15.02,
+      "end": 15.32,
+      "probability": 0.9987595081329346
+    },
+    {
+      "word": "a",
+      "start": 15.32,
+      "end": 15.56,
+      "probability": 0.9989928603172302
+    },
+    {
+      "word": "waiting",
+      "start": 15.56,
+      "end": 15.82,
+      "probability": 0.9982978701591492
+    },
+    {
+      "word": "list",
+      "start": 15.82,
+      "end": 16.1,
+      "probability": 0.9991051554679871
+    },
+    {
+      "word": "is",
+      "start": 16.1,
+      "end": 16.28,
+      "probability": 0.9991301894187927
+    },
+    {
+      "word": "available.",
+      "start": 16.28,
+      "end": 16.62,
+      "probability": 0.9997089505195618
+    }
+  ],
+  "model": "small.en"
+}

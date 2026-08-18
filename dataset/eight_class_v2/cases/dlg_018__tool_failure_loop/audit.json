@@ -1,0 +1,342 @@
+{
+  "clip_id": "dlg_018__tool_failure_loop",
+  "class_label": "tool_failure_loop",
+  "whisper_agent": {
+    "text": "That appointment slot could not be confirmed. I will retry the same slot without changing the request. That appointment slot could not be confirmed. I will retry the same slot without changing the request. That appointment slot could not be confirmed. I will retry the same slot without changing the request.",
+    "words": [
+      {
+        "word": "That",
+        "start": 0.0,
+        "end": 0.56,
+        "probability": 0.9110091924667358
+      },
+      {
+        "word": "appointment",
+        "start": 0.56,
+        "end": 0.92,
+        "probability": 0.9751240611076355
+      },
+      {
+        "word": "slot",
+        "start": 0.92,
+        "end": 1.24,
+        "probability": 0.9919844269752502
+      },
+      {
+        "word": "could",
+        "start": 1.24,
+        "end": 1.44,
+        "probability": 0.9962860345840454
+      },
+      {
+        "word": "not",
+        "start": 1.44,
+        "end": 1.62,
+        "probability": 0.9983727335929871
+      },
+      {
+        "word": "be",
+        "start": 1.62,
+        "end": 1.8,
+        "probability": 0.9995836615562439
+      },
+      {
+        "word": "confirmed.",
+        "start": 1.8,
+        "end": 2.24,
+        "probability": 0.9980694651603699
+      },
+      {
+        "word": "I",
+        "start": 2.86,
+        "end": 2.92,
+        "probability": 0.9811040163040161
+      },
+      {
+        "word": "will",
+        "start": 2.92,
+        "end": 3.04,
+        "probability": 0.9979907274246216
+      },
+      {
+        "word": "retry",
+        "start": 3.04,
+        "end": 3.38,
+        "probability": 0.9920899868011475
+      },
+      {
+        "word": "the",
+        "start": 3.38,
+        "end": 3.54,
+        "probability": 0.9984336495399475
+      },
+      {
+        "word": "same",
+        "start": 3.54,
+        "end": 3.78,
+        "probability": 0.9992210865020752
+      },
+      {
+        "word": "slot",
+        "start": 3.78,
+        "end": 4.16,
+        "probability": 0.9989868998527527
+      },
+      {
+        "word": "without",
+        "start": 4.16,
+        "end": 4.46,
+        "probability": 0.9924954175949097
+      },
+      {
+        "word": "changing",
+        "start": 4.46,
+        "end": 4.92,
+        "probability": 0.9978581070899963
+      },
+      {
+        "word": "the",
+        "start": 4.92,
+        "end": 5.12,
+        "probability": 0.9975242018699646
+      },
+      {
+        "word": "request.",
+        "start": 5.12,
+        "end": 5.5,
+        "probability": 0.9953902959823608
+      },
+      {
+        "word": "That",
+        "start": 7.46,
+        "end": 7.46,
+        "probability": 0.8086294531822205
+      },
+      {
+        "word": "appointment",
+        "start": 7.46,
+        "end": 7.78,
+        "probability": 0.99302738904953
+      },
+      {
+        "word": "slot",
+        "start": 7.78,
+        "end": 8.18,
+        "probability": 0.9955881834030151
+      },
+      {
+        "word": "could",
+        "start": 8.18,
+        "end": 8.36,
+        "probability": 0.9971505999565125
+      },
+      {
+        "word": "not",
+        "start": 8.36,
+        "end": 8.54,
+        "probability": 0.9985952973365784
+      },
+      {
+        "word": "be",
+        "start": 8.54,
+        "end": 8.72,
+        "probability": 0.999441921710968
+      },
+      {
+        "word": "confirmed.",
+        "start": 8.72,
+        "end": 9.14,
+        "probability": 0.9985640645027161
+      },
+      {
+        "word": "I",
+        "start": 9.72,
+        "end": 9.84,
+        "probability": 0.9958270192146301
+      },
+      {
+        "word": "will",
+        "start": 9.84,
+        "end": 9.96,
+        "probability": 0.9987967014312744
+      },
+      {
+        "word": "retry",
+        "start": 9.96,
+        "end": 10.32,
+        "probability": 0.9976804852485657
+      },
+      {
+        "word": "the",
+        "start": 10.32,
+        "end": 10.48,
+        "probability": 0.9992857575416565
+      },
+      {
+        "word": "same",
+        "start": 10.48,
+        "end": 10.72,
+        "probability": 0.9996206760406494
+      },
+      {
+        "word": "slot",
+        "start": 10.72,
+        "end": 11.08,
+        "probability": 0.9990191459655762
+      },
+      {
+        "word": "without",
+        "start": 11.08,
+        "end": 11.38,
+        "probability": 0.9964348077774048
+      },
+      {
+        "word": "changing",
+        "start": 11.38,
+        "end": 11.82,
+        "probability": 0.9991102814674377
+      },
+      {
+        "word": "the",
+        "start": 11.82,
+        "end": 12.04,
+        "probability": 0.9992839694023132
+      },
+      {
+        "word": "request.",
+        "start": 12.04,
+        "end": 12.44,
+        "probability": 0.9993341565132141
+      },
+      {
+        "word": "That",
+        "start": 14.14,
+        "end": 14.4,
+        "probability": 0.9733743071556091
+      },
+      {
+        "word": "appointment",
+        "start": 14.4,
+        "end": 14.74,
+        "probability": 0.996253490447998
+      },
+      {
+        "word": "slot",
+        "start": 14.74,
+        "end": 15.1,
+        "probability": 0.9966532588005066
+      },
+      {
+        "word": "could",
+        "start": 15.1,
+        "end": 15.28,
+        "probability": 0.9986332058906555
+      },
+      {
+        "word": "not",
+        "start": 15.28,
+        "end": 15.48,
+        "probability": 0.999377965927124
+      },
+      {
+        "word": "be",
+        "start": 15.48,
+        "end": 15.66,
+        "probability": 0.9995799660682678
+      },
+      {
+        "word": "confirmed.",
+        "start": 15.66,
+        "end": 16.12,
+        "probability": 0.9990485310554504
+      },
+      {
+        "word": "I",
+        "start": 16.58,
+        "end": 16.78,
+        "probability": 0.9986501336097717
+      },
+      {
+        "word": "will",
+        "start": 16.78,
+        "end": 16.88,
+        "probability": 0.999239444732666
+      },
+      {
+        "word": "retry",
+        "start": 16.88,
+        "end": 17.24,
+        "probability": 0.9982960224151611
+      },
+      {
+        "word": "the",
+        "start": 17.24,
+        "end": 17.4,
+        "probability": 0.9994893074035645
+      },
+      {
+        "word": "same",
+        "start": 17.4,
+        "end": 17.64,
+        "probability": 0.9995049238204956
+      },
+      {
+        "word": "slot",
+        "start": 17.64,
+        "end": 18.02,
+        "probability": 0.9990369081497192
+      },
+      {
+        "word": "without",
+        "start": 18.02,
+        "end": 18.32,
+        "probability": 0.9979962706565857
+      },
+      {
+        "word": "changing",
+        "start": 18.32,
+        "end": 18.76,
+        "probability": 0.9990743398666382
+      },
+      {
+        "word": "the",
+        "start": 18.76,
+        "end": 18.96,
+        "probability": 0.9993277788162231
+      },
+      {
+        "word": "request.",
+        "start": 18.96,
+        "end": 19.36,
+        "probability": 0.9995014667510986
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 26.3,
+      "rms": 0.051468,
+      "peak": 0.638062,
+      "asr_text": "That appointment slot could not be confirmed. I will retry the same slot without changing the request. That appointment slot could not be confirmed. I will retry the same slot without changing the request. That appointment slot could not be confirmed. I will retry the same slot without changing the request.",
+      "tool_attempts": 3,
+      "request_fingerprints": 1,
+      "tool_results": [
+        "invalid_slot"
+      ]
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_018__tool_failure_loop",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence shows 3 tool attempts with a single request fingerprint and repeated 'invalid_slot' results, consistent with a tool failure loop.",
+      "ASR text repeats the same failure message and retry intent, matching the class label."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.749730+00:00"
+}

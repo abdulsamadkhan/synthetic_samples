@@ -1,0 +1,158 @@
+{
+  "clip_id": "dlg_009__dead_air_before_response",
+  "class_label": "dead_air_before_response",
+  "whisper_agent": {
+    "text": "I can help move your Thursday visit. I will review alternative dates and confirm the replacement slot before changing the schedule.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.48,
+        "probability": 0.9287223219871521
+      },
+      {
+        "word": "can",
+        "start": 0.48,
+        "end": 0.6,
+        "probability": 0.9714207649230957
+      },
+      {
+        "word": "help",
+        "start": 0.6,
+        "end": 0.8,
+        "probability": 0.9972135424613953
+      },
+      {
+        "word": "move",
+        "start": 0.8,
+        "end": 1.04,
+        "probability": 0.988041877746582
+      },
+      {
+        "word": "your",
+        "start": 1.04,
+        "end": 1.26,
+        "probability": 0.9966394901275635
+      },
+      {
+        "word": "Thursday",
+        "start": 1.26,
+        "end": 1.6,
+        "probability": 0.9816964268684387
+      },
+      {
+        "word": "visit.",
+        "start": 1.6,
+        "end": 2.0,
+        "probability": 0.981951117515564
+      },
+      {
+        "word": "I",
+        "start": 2.66,
+        "end": 2.68,
+        "probability": 0.9981263279914856
+      },
+      {
+        "word": "will",
+        "start": 2.68,
+        "end": 2.78,
+        "probability": 0.9967103004455566
+      },
+      {
+        "word": "review",
+        "start": 2.78,
+        "end": 3.08,
+        "probability": 0.9974380731582642
+      },
+      {
+        "word": "alternative",
+        "start": 3.08,
+        "end": 3.54,
+        "probability": 0.9761604070663452
+      },
+      {
+        "word": "dates",
+        "start": 3.54,
+        "end": 3.94,
+        "probability": 0.9965195655822754
+      },
+      {
+        "word": "and",
+        "start": 3.94,
+        "end": 4.3,
+        "probability": 0.951593816280365
+      },
+      {
+        "word": "confirm",
+        "start": 4.3,
+        "end": 4.68,
+        "probability": 0.9980102181434631
+      },
+      {
+        "word": "the",
+        "start": 4.68,
+        "end": 4.88,
+        "probability": 0.998475968837738
+      },
+      {
+        "word": "replacement",
+        "start": 4.88,
+        "end": 5.28,
+        "probability": 0.995941698551178
+      },
+      {
+        "word": "slot",
+        "start": 5.28,
+        "end": 5.72,
+        "probability": 0.9965757727622986
+      },
+      {
+        "word": "before",
+        "start": 5.72,
+        "end": 6.08,
+        "probability": 0.9921883344650269
+      },
+      {
+        "word": "changing",
+        "start": 6.08,
+        "end": 6.48,
+        "probability": 0.9990997314453125
+      },
+      {
+        "word": "the",
+        "start": 6.48,
+        "end": 6.7,
+        "probability": 0.9984442591667175
+      },
+      {
+        "word": "schedule.",
+        "start": 6.7,
+        "end": 6.96,
+        "probability": 0.9967567324638367
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 17.75,
+      "rms": 0.037337,
+      "peak": 0.687042,
+      "asr_text": "I can help move your Thursday visit. I will review alternative dates and confirm the replacement slot before changing the schedule.",
+      "measured_gap_sec": 5.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_009__dead_air_before_response",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence shows a 5.0 second gap, which is consistent with the 'dead_air_before_response' label.",
+      "ASR similarity is 1.0, indicating the response content is intact despite the delay."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.720992+00:00"
+}

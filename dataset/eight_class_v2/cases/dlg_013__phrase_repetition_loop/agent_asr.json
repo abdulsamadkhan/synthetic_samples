@@ -1,0 +1,246 @@
+{
+  "text": "I can help cancel Tomorrow Morning's visit. I will verify the booking details and request confirmation before submitting the cancellation. I can help cancel Tomorrow Morning's visit. I will verify the booking details and request confirmation before submitting the cancellation.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.5,
+      "probability": 0.8322781324386597
+    },
+    {
+      "word": "can",
+      "start": 0.5,
+      "end": 0.64,
+      "probability": 0.9326040148735046
+    },
+    {
+      "word": "help",
+      "start": 0.64,
+      "end": 0.88,
+      "probability": 0.9986586570739746
+    },
+    {
+      "word": "cancel",
+      "start": 0.88,
+      "end": 1.32,
+      "probability": 0.9775581359863281
+    },
+    {
+      "word": "Tomorrow",
+      "start": 1.32,
+      "end": 1.82,
+      "probability": 0.22551880776882172
+    },
+    {
+      "word": "Morning's",
+      "start": 1.82,
+      "end": 2.34,
+      "probability": 0.9622969031333923
+    },
+    {
+      "word": "visit.",
+      "start": 2.34,
+      "end": 2.58,
+      "probability": 0.6318909525871277
+    },
+    {
+      "word": "I",
+      "start": 3.26,
+      "end": 3.32,
+      "probability": 0.9962584972381592
+    },
+    {
+      "word": "will",
+      "start": 3.32,
+      "end": 3.48,
+      "probability": 0.9978232383728027
+    },
+    {
+      "word": "verify",
+      "start": 3.48,
+      "end": 3.86,
+      "probability": 0.9987583160400391
+    },
+    {
+      "word": "the",
+      "start": 3.86,
+      "end": 4.1,
+      "probability": 0.9981327652931213
+    },
+    {
+      "word": "booking",
+      "start": 4.1,
+      "end": 4.36,
+      "probability": 0.9895808696746826
+    },
+    {
+      "word": "details",
+      "start": 4.36,
+      "end": 4.8,
+      "probability": 0.9997147917747498
+    },
+    {
+      "word": "and",
+      "start": 4.8,
+      "end": 5.18,
+      "probability": 0.9864717125892639
+    },
+    {
+      "word": "request",
+      "start": 5.18,
+      "end": 5.54,
+      "probability": 0.9956660270690918
+    },
+    {
+      "word": "confirmation",
+      "start": 5.54,
+      "end": 6.16,
+      "probability": 0.9951920509338379
+    },
+    {
+      "word": "before",
+      "start": 6.16,
+      "end": 7.02,
+      "probability": 0.9754399657249451
+    },
+    {
+      "word": "submitting",
+      "start": 7.02,
+      "end": 7.54,
+      "probability": 0.997312068939209
+    },
+    {
+      "word": "the",
+      "start": 7.54,
+      "end": 7.78,
+      "probability": 0.998914361000061
+    },
+    {
+      "word": "cancellation.",
+      "start": 7.78,
+      "end": 8.24,
+      "probability": 0.9600212574005127
+    },
+    {
+      "word": "I",
+      "start": 9.24,
+      "end": 9.32,
+      "probability": 0.9779437780380249
+    },
+    {
+      "word": "can",
+      "start": 9.32,
+      "end": 9.46,
+      "probability": 0.9454444646835327
+    },
+    {
+      "word": "help",
+      "start": 9.46,
+      "end": 9.72,
+      "probability": 0.9991569519042969
+    },
+    {
+      "word": "cancel",
+      "start": 9.72,
+      "end": 10.14,
+      "probability": 0.9937105178833008
+    },
+    {
+      "word": "Tomorrow",
+      "start": 10.14,
+      "end": 10.52,
+      "probability": 0.9845521450042725
+    },
+    {
+      "word": "Morning's",
+      "start": 10.52,
+      "end": 11.08,
+      "probability": 0.9960393011569977
+    },
+    {
+      "word": "visit.",
+      "start": 11.08,
+      "end": 11.36,
+      "probability": 0.9975304007530212
+    },
+    {
+      "word": "I",
+      "start": 11.96,
+      "end": 12.1,
+      "probability": 0.9990372657775879
+    },
+    {
+      "word": "will",
+      "start": 12.1,
+      "end": 12.24,
+      "probability": 0.9993553757667542
+    },
+    {
+      "word": "verify",
+      "start": 12.24,
+      "end": 12.66,
+      "probability": 0.9995653033256531
+    },
+    {
+      "word": "the",
+      "start": 12.66,
+      "end": 12.86,
+      "probability": 0.9995649456977844
+    },
+    {
+      "word": "booking",
+      "start": 12.86,
+      "end": 13.14,
+      "probability": 0.9989731311798096
+    },
+    {
+      "word": "details",
+      "start": 13.14,
+      "end": 13.6,
+      "probability": 0.9997327923774719
+    },
+    {
+      "word": "and",
+      "start": 13.6,
+      "end": 13.94,
+      "probability": 0.9984169006347656
+    },
+    {
+      "word": "request",
+      "start": 13.94,
+      "end": 14.3,
+      "probability": 0.9991092085838318
+    },
+    {
+      "word": "confirmation",
+      "start": 14.3,
+      "end": 14.96,
+      "probability": 0.9976818561553955
+    },
+    {
+      "word": "before",
+      "start": 14.96,
+      "end": 15.62,
+      "probability": 0.9969107508659363
+    },
+    {
+      "word": "submitting",
+      "start": 15.62,
+      "end": 16.1,
+      "probability": 0.9965386390686035
+    },
+    {
+      "word": "the",
+      "start": 16.1,
+      "end": 16.32,
+      "probability": 0.9996322393417358
+    },
+    {
+      "word": "cancellation.",
+      "start": 16.32,
+      "end": 16.74,
+      "probability": 0.9966256618499756
+    }
+  ],
+  "model": "small.en"
+}

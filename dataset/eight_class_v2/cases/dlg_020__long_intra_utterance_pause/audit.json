@@ -1,0 +1,164 @@
+{
+  "clip_id": "dlg_020__long_intra_utterance_pause",
+  "class_label": "long_intra_utterance_pause",
+  "whisper_agent": {
+    "text": "Evening visits are fully booked during the coming week. I can offer a daytime option or search evening availability the week after.",
+    "words": [
+      {
+        "word": "Evening",
+        "start": 0.0,
+        "end": 0.78,
+        "probability": 0.6773581504821777
+      },
+      {
+        "word": "visits",
+        "start": 0.78,
+        "end": 1.12,
+        "probability": 0.9805144667625427
+      },
+      {
+        "word": "are",
+        "start": 1.12,
+        "end": 1.42,
+        "probability": 0.9982407093048096
+      },
+      {
+        "word": "fully",
+        "start": 1.42,
+        "end": 1.74,
+        "probability": 0.9927701354026794
+      },
+      {
+        "word": "booked",
+        "start": 1.74,
+        "end": 2.06,
+        "probability": 0.9913119673728943
+      },
+      {
+        "word": "during",
+        "start": 2.06,
+        "end": 2.38,
+        "probability": 0.9957031607627869
+      },
+      {
+        "word": "the",
+        "start": 2.38,
+        "end": 2.56,
+        "probability": 0.9987021684646606
+      },
+      {
+        "word": "coming",
+        "start": 2.56,
+        "end": 2.8,
+        "probability": 0.9969393014907837
+      },
+      {
+        "word": "week.",
+        "start": 2.8,
+        "end": 3.16,
+        "probability": 0.9982398748397827
+      },
+      {
+        "word": "I",
+        "start": 6.96,
+        "end": 7.38,
+        "probability": 0.995192289352417
+      },
+      {
+        "word": "can",
+        "start": 7.38,
+        "end": 7.5,
+        "probability": 0.998795747756958
+      },
+      {
+        "word": "offer",
+        "start": 7.5,
+        "end": 7.72,
+        "probability": 0.9966959953308105
+      },
+      {
+        "word": "a",
+        "start": 7.72,
+        "end": 7.94,
+        "probability": 0.997310996055603
+      },
+      {
+        "word": "daytime",
+        "start": 7.94,
+        "end": 8.28,
+        "probability": 0.6329761147499084
+      },
+      {
+        "word": "option",
+        "start": 8.28,
+        "end": 8.84,
+        "probability": 0.9963908791542053
+      },
+      {
+        "word": "or",
+        "start": 8.84,
+        "end": 9.2,
+        "probability": 0.8803150057792664
+      },
+      {
+        "word": "search",
+        "start": 9.2,
+        "end": 9.58,
+        "probability": 0.9877079725265503
+      },
+      {
+        "word": "evening",
+        "start": 9.58,
+        "end": 9.98,
+        "probability": 0.9668868780136108
+      },
+      {
+        "word": "availability",
+        "start": 9.98,
+        "end": 10.5,
+        "probability": 0.998802900314331
+      },
+      {
+        "word": "the",
+        "start": 10.5,
+        "end": 10.86,
+        "probability": 0.9927250146865845
+      },
+      {
+        "word": "week",
+        "start": 10.86,
+        "end": 11.02,
+        "probability": 0.9980100989341736
+      },
+      {
+        "word": "after.",
+        "start": 11.02,
+        "end": 11.42,
+        "probability": 0.9988186955451965
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 16.65,
+      "rms": 0.028527,
+      "peak": 0.515106,
+      "asr_text": "Evening visits are fully booked during the coming week. I can offer a daytime option or search evening availability the week after.",
+      "pause_duration_sec": 3.5,
+      "pause_zero_ratio": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_020__long_intra_utterance_pause",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence reports a 3.5s pause with zero ratio 1.0, consistent with a long intra-utterance pause."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.752057+00:00"
+}

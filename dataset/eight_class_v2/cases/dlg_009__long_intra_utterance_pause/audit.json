@@ -1,0 +1,159 @@
+{
+  "clip_id": "dlg_009__long_intra_utterance_pause",
+  "class_label": "long_intra_utterance_pause",
+  "whisper_agent": {
+    "text": "I can help move your Thursday visit. I will review alternative dates and confirm the replacement slot before changing the schedule.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.48,
+        "probability": 0.8958606719970703
+      },
+      {
+        "word": "can",
+        "start": 0.48,
+        "end": 0.58,
+        "probability": 0.9223942160606384
+      },
+      {
+        "word": "help",
+        "start": 0.58,
+        "end": 0.8,
+        "probability": 0.9961613416671753
+      },
+      {
+        "word": "move",
+        "start": 0.8,
+        "end": 1.04,
+        "probability": 0.9812288880348206
+      },
+      {
+        "word": "your",
+        "start": 1.04,
+        "end": 1.26,
+        "probability": 0.9942160248756409
+      },
+      {
+        "word": "Thursday",
+        "start": 1.26,
+        "end": 1.6,
+        "probability": 0.974900484085083
+      },
+      {
+        "word": "visit.",
+        "start": 1.6,
+        "end": 2.0,
+        "probability": 0.977667510509491
+      },
+      {
+        "word": "I",
+        "start": 2.66,
+        "end": 2.68,
+        "probability": 0.9965223073959351
+      },
+      {
+        "word": "will",
+        "start": 2.68,
+        "end": 2.8,
+        "probability": 0.9954419136047363
+      },
+      {
+        "word": "review",
+        "start": 2.8,
+        "end": 3.08,
+        "probability": 0.9959933757781982
+      },
+      {
+        "word": "alternative",
+        "start": 3.08,
+        "end": 3.54,
+        "probability": 0.9658852219581604
+      },
+      {
+        "word": "dates",
+        "start": 3.54,
+        "end": 3.98,
+        "probability": 0.9962338805198669
+      },
+      {
+        "word": "and",
+        "start": 3.98,
+        "end": 4.3,
+        "probability": 0.94977205991745
+      },
+      {
+        "word": "confirm",
+        "start": 4.3,
+        "end": 4.7,
+        "probability": 0.9961559176445007
+      },
+      {
+        "word": "the",
+        "start": 4.7,
+        "end": 6.98,
+        "probability": 0.9756976962089539
+      },
+      {
+        "word": "replacement",
+        "start": 6.98,
+        "end": 6.98,
+        "probability": 0.9772748947143555
+      },
+      {
+        "word": "slot",
+        "start": 6.98,
+        "end": 9.2,
+        "probability": 0.509721040725708
+      },
+      {
+        "word": "before",
+        "start": 9.2,
+        "end": 9.56,
+        "probability": 0.983770489692688
+      },
+      {
+        "word": "changing",
+        "start": 9.56,
+        "end": 9.96,
+        "probability": 0.9975692629814148
+      },
+      {
+        "word": "the",
+        "start": 9.96,
+        "end": 10.2,
+        "probability": 0.9954429864883423
+      },
+      {
+        "word": "schedule.",
+        "start": 10.2,
+        "end": 10.52,
+        "probability": 0.9971913695335388
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 16.95,
+      "rms": 0.039131,
+      "peak": 0.687042,
+      "asr_text": "I can help move your Thursday visit. I will review alternative dates and confirm the replacement slot before changing the schedule.",
+      "pause_duration_sec": 3.5,
+      "pause_zero_ratio": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_009__long_intra_utterance_pause",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence includes pause_duration_sec of 3.5 and pause_zero_ratio of 1.0, indicating a long silence within the utterance.",
+      "ASR text is coherent and non-repetitive, consistent with a pause artifact rather than a repetition loop."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.720456+00:00"
+}

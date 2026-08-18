@@ -1,0 +1,289 @@
+{
+  "clip_id": "dlg_005__tool_failure_loop",
+  "class_label": "tool_failure_loop",
+  "whisper_agent": {
+    "text": "The scheduling service returned an error. I will submit the same request again now. The scheduling service returned an error. I will submit the same request again now. The scheduling service returned an error. I will submit the same request again now.",
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.62,
+        "probability": 0.9093292951583862
+      },
+      {
+        "word": "scheduling",
+        "start": 0.62,
+        "end": 0.96,
+        "probability": 0.8947491645812988
+      },
+      {
+        "word": "service",
+        "start": 0.96,
+        "end": 1.48,
+        "probability": 0.9977595806121826
+      },
+      {
+        "word": "returned",
+        "start": 1.48,
+        "end": 2.02,
+        "probability": 0.9940859079360962
+      },
+      {
+        "word": "an",
+        "start": 2.02,
+        "end": 2.24,
+        "probability": 0.9866170883178711
+      },
+      {
+        "word": "error.",
+        "start": 2.24,
+        "end": 2.52,
+        "probability": 0.9896759390830994
+      },
+      {
+        "word": "I",
+        "start": 3.28,
+        "end": 3.28,
+        "probability": 0.8498425483703613
+      },
+      {
+        "word": "will",
+        "start": 3.28,
+        "end": 3.42,
+        "probability": 0.996757447719574
+      },
+      {
+        "word": "submit",
+        "start": 3.42,
+        "end": 3.64,
+        "probability": 0.9985009431838989
+      },
+      {
+        "word": "the",
+        "start": 3.64,
+        "end": 3.9,
+        "probability": 0.9990530610084534
+      },
+      {
+        "word": "same",
+        "start": 3.9,
+        "end": 4.16,
+        "probability": 0.9994780421257019
+      },
+      {
+        "word": "request",
+        "start": 4.16,
+        "end": 4.56,
+        "probability": 0.9965489506721497
+      },
+      {
+        "word": "again",
+        "start": 4.56,
+        "end": 4.9,
+        "probability": 0.996961772441864
+      },
+      {
+        "word": "now.",
+        "start": 4.9,
+        "end": 5.34,
+        "probability": 0.946256160736084
+      },
+      {
+        "word": "The",
+        "start": 6.94,
+        "end": 7.12,
+        "probability": 0.9581979513168335
+      },
+      {
+        "word": "scheduling",
+        "start": 7.12,
+        "end": 7.44,
+        "probability": 0.9959141612052917
+      },
+      {
+        "word": "service",
+        "start": 7.44,
+        "end": 8.0,
+        "probability": 0.9986801743507385
+      },
+      {
+        "word": "returned",
+        "start": 8.0,
+        "end": 8.54,
+        "probability": 0.9976633787155151
+      },
+      {
+        "word": "an",
+        "start": 8.54,
+        "end": 8.76,
+        "probability": 0.9955780506134033
+      },
+      {
+        "word": "error.",
+        "start": 8.76,
+        "end": 9.08,
+        "probability": 0.9990547299385071
+      },
+      {
+        "word": "I",
+        "start": 9.62,
+        "end": 9.82,
+        "probability": 0.995581328868866
+      },
+      {
+        "word": "will",
+        "start": 9.82,
+        "end": 9.94,
+        "probability": 0.9986469149589539
+      },
+      {
+        "word": "submit",
+        "start": 9.94,
+        "end": 10.2,
+        "probability": 0.9989659786224365
+      },
+      {
+        "word": "the",
+        "start": 10.2,
+        "end": 10.42,
+        "probability": 0.9994864463806152
+      },
+      {
+        "word": "same",
+        "start": 10.42,
+        "end": 10.68,
+        "probability": 0.9994799494743347
+      },
+      {
+        "word": "request",
+        "start": 10.68,
+        "end": 11.08,
+        "probability": 0.9992831349372864
+      },
+      {
+        "word": "again",
+        "start": 11.08,
+        "end": 11.44,
+        "probability": 0.9987949132919312
+      },
+      {
+        "word": "now.",
+        "start": 11.44,
+        "end": 11.86,
+        "probability": 0.9838931560516357
+      },
+      {
+        "word": "The",
+        "start": 12.940000000000001,
+        "end": 13.64,
+        "probability": 0.8139097690582275
+      },
+      {
+        "word": "scheduling",
+        "start": 13.64,
+        "end": 13.98,
+        "probability": 0.927164614200592
+      },
+      {
+        "word": "service",
+        "start": 13.98,
+        "end": 14.54,
+        "probability": 0.9965049028396606
+      },
+      {
+        "word": "returned",
+        "start": 14.54,
+        "end": 15.1,
+        "probability": 0.9921044111251831
+      },
+      {
+        "word": "an",
+        "start": 15.1,
+        "end": 15.3,
+        "probability": 0.9922401905059814
+      },
+      {
+        "word": "error.",
+        "start": 15.3,
+        "end": 15.6,
+        "probability": 0.9976041913032532
+      },
+      {
+        "word": "I",
+        "start": 16.3,
+        "end": 16.34,
+        "probability": 0.9917764663696289
+      },
+      {
+        "word": "will",
+        "start": 16.34,
+        "end": 16.48,
+        "probability": 0.9922645092010498
+      },
+      {
+        "word": "submit",
+        "start": 16.48,
+        "end": 16.7,
+        "probability": 0.9985060691833496
+      },
+      {
+        "word": "the",
+        "start": 16.7,
+        "end": 16.96,
+        "probability": 0.9979277849197388
+      },
+      {
+        "word": "same",
+        "start": 16.96,
+        "end": 17.2,
+        "probability": 0.9969862103462219
+      },
+      {
+        "word": "request",
+        "start": 17.2,
+        "end": 17.6,
+        "probability": 0.9969797134399414
+      },
+      {
+        "word": "again",
+        "start": 17.6,
+        "end": 17.96,
+        "probability": 0.99679034948349
+      },
+      {
+        "word": "now.",
+        "start": 17.96,
+        "end": 18.34,
+        "probability": 0.9578774571418762
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 23.45,
+      "rms": 0.033591,
+      "peak": 0.587402,
+      "asr_text": "The scheduling service returned an error. I will submit the same request again now. The scheduling service returned an error. I will submit the same request again now. The scheduling service returned an error. I will submit the same request again now.",
+      "tool_attempts": 3,
+      "request_fingerprints": 1,
+      "tool_results": [
+        "server_error"
+      ]
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_005__tool_failure_loop",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence shows 3 tool attempts with identical request fingerprints and server errors, consistent with the 'tool_failure_loop' label.",
+      "ASR text confirms repeated error messages and retry attempts.",
+      "Local verdict is 'pass' and no contradictory evidence was found."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.704264+00:00"
+}

@@ -1,0 +1,296 @@
+{
+  "clip_id": "dlg_010__phrase_repetition_loop",
+  "class_label": "phrase_repetition_loop",
+  "whisper_agent": {
+    "text": "I will check for afternoon openings on the same date. If one works for you, I can replace the current morning booking. I will check for afternoon openings on the same date. If one works for you, I can replace the current morning booking.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.54,
+        "probability": 0.7748033404350281
+      },
+      {
+        "word": "will",
+        "start": 0.54,
+        "end": 0.68,
+        "probability": 0.9929816722869873
+      },
+      {
+        "word": "check",
+        "start": 0.68,
+        "end": 0.94,
+        "probability": 0.9965817332267761
+      },
+      {
+        "word": "for",
+        "start": 0.94,
+        "end": 1.18,
+        "probability": 0.9987372756004333
+      },
+      {
+        "word": "afternoon",
+        "start": 1.18,
+        "end": 1.66,
+        "probability": 0.9814292192459106
+      },
+      {
+        "word": "openings",
+        "start": 1.66,
+        "end": 2.14,
+        "probability": 0.996182382106781
+      },
+      {
+        "word": "on",
+        "start": 2.14,
+        "end": 2.42,
+        "probability": 0.9971368312835693
+      },
+      {
+        "word": "the",
+        "start": 2.42,
+        "end": 2.54,
+        "probability": 0.9993993043899536
+      },
+      {
+        "word": "same",
+        "start": 2.54,
+        "end": 2.76,
+        "probability": 0.9998130202293396
+      },
+      {
+        "word": "date.",
+        "start": 2.76,
+        "end": 3.1,
+        "probability": 0.9934093952178955
+      },
+      {
+        "word": "If",
+        "start": 3.6,
+        "end": 3.72,
+        "probability": 0.9868040680885315
+      },
+      {
+        "word": "one",
+        "start": 3.72,
+        "end": 3.9,
+        "probability": 0.9961026906967163
+      },
+      {
+        "word": "works",
+        "start": 3.9,
+        "end": 4.12,
+        "probability": 0.9993151426315308
+      },
+      {
+        "word": "for",
+        "start": 4.12,
+        "end": 4.32,
+        "probability": 0.9992371797561646
+      },
+      {
+        "word": "you,",
+        "start": 4.32,
+        "end": 4.52,
+        "probability": 0.9995014667510986
+      },
+      {
+        "word": "I",
+        "start": 4.78,
+        "end": 4.96,
+        "probability": 0.9980655312538147
+      },
+      {
+        "word": "can",
+        "start": 4.96,
+        "end": 5.1,
+        "probability": 0.9988648891448975
+      },
+      {
+        "word": "replace",
+        "start": 5.1,
+        "end": 5.44,
+        "probability": 0.999586284160614
+      },
+      {
+        "word": "the",
+        "start": 5.44,
+        "end": 5.72,
+        "probability": 0.9985151886940002
+      },
+      {
+        "word": "current",
+        "start": 5.72,
+        "end": 6.02,
+        "probability": 0.9968198537826538
+      },
+      {
+        "word": "morning",
+        "start": 6.02,
+        "end": 6.34,
+        "probability": 0.9920033812522888
+      },
+      {
+        "word": "booking.",
+        "start": 6.34,
+        "end": 6.64,
+        "probability": 0.9963738322257996
+      },
+      {
+        "word": "I",
+        "start": 7.3,
+        "end": 7.5,
+        "probability": 0.9500176310539246
+      },
+      {
+        "word": "will",
+        "start": 7.5,
+        "end": 7.66,
+        "probability": 0.9989550113677979
+      },
+      {
+        "word": "check",
+        "start": 7.66,
+        "end": 7.9,
+        "probability": 0.9988042116165161
+      },
+      {
+        "word": "for",
+        "start": 7.9,
+        "end": 8.12,
+        "probability": 0.9993083477020264
+      },
+      {
+        "word": "afternoon",
+        "start": 8.12,
+        "end": 8.6,
+        "probability": 0.9971567392349243
+      },
+      {
+        "word": "openings",
+        "start": 8.6,
+        "end": 9.1,
+        "probability": 0.9967329502105713
+      },
+      {
+        "word": "on",
+        "start": 9.1,
+        "end": 9.36,
+        "probability": 0.9989981055259705
+      },
+      {
+        "word": "the",
+        "start": 9.36,
+        "end": 9.5,
+        "probability": 0.9997050166130066
+      },
+      {
+        "word": "same",
+        "start": 9.5,
+        "end": 9.7,
+        "probability": 0.9998345375061035
+      },
+      {
+        "word": "date.",
+        "start": 9.7,
+        "end": 10.04,
+        "probability": 0.9959206581115723
+      },
+      {
+        "word": "If",
+        "start": 10.54,
+        "end": 10.68,
+        "probability": 0.9951582551002502
+      },
+      {
+        "word": "one",
+        "start": 10.68,
+        "end": 10.86,
+        "probability": 0.9993525147438049
+      },
+      {
+        "word": "works",
+        "start": 10.86,
+        "end": 11.08,
+        "probability": 0.9992665648460388
+      },
+      {
+        "word": "for",
+        "start": 11.08,
+        "end": 11.28,
+        "probability": 0.9997102618217468
+      },
+      {
+        "word": "you,",
+        "start": 11.28,
+        "end": 11.48,
+        "probability": 0.9997779726982117
+      },
+      {
+        "word": "I",
+        "start": 11.76,
+        "end": 11.94,
+        "probability": 0.9993001222610474
+      },
+      {
+        "word": "can",
+        "start": 11.94,
+        "end": 12.08,
+        "probability": 0.9993299245834351
+      },
+      {
+        "word": "replace",
+        "start": 12.08,
+        "end": 12.42,
+        "probability": 0.9994561076164246
+      },
+      {
+        "word": "the",
+        "start": 12.42,
+        "end": 12.68,
+        "probability": 0.9991574287414551
+      },
+      {
+        "word": "current",
+        "start": 12.68,
+        "end": 12.94,
+        "probability": 0.998432457447052
+      },
+      {
+        "word": "morning",
+        "start": 12.94,
+        "end": 13.2,
+        "probability": 0.9991707801818848
+      },
+      {
+        "word": "booking.",
+        "start": 13.2,
+        "end": 13.54,
+        "probability": 0.9978957176208496
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 18.55,
+      "rms": 0.044581,
+      "peak": 0.645905,
+      "asr_text": "I will check for afternoon openings on the same date. If one works for you, I can replace the current morning booking. I will check for afternoon openings on the same date. If one works for you, I can replace the current morning booking.",
+      "expected_duplicate_similarity": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_010__phrase_repetition_loop",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text contains the full phrase 'I will check for afternoon openings on the same date. If one works for you, I can replace the current morning booking.' repeated twice.",
+      "expected_duplicate_similarity is 1.0, confirming exact phrase repetition."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.724533+00:00"
+}

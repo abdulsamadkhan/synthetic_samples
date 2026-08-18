@@ -1,0 +1,50 @@
+{
+  "clip_id": "dlg_017__phrase_repetition_loop",
+  "dialogue_id": "dlg_017",
+  "intent_subtype": "no_slot",
+  "class_label": "phrase_repetition_loop",
+  "agent_voice": "af_bella",
+  "patient_voice": "am_michael",
+  "seed": 10016,
+  "status": "generated",
+  "tts_model": "hexgrad/Kokoro-82M",
+  "generation": {
+    "method": "text_phrase_duplication",
+    "parameters": {
+      "count": 2
+    }
+  },
+  "incident": {
+    "start_sec": 11.95,
+    "end_sec": 19.075,
+    "evidence": "full agent response duplicated"
+  },
+  "audio": {
+    "user": {
+      "duration_sec": 19.075,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.017877,
+      "peak": 0.476471
+    },
+    "agent": {
+      "duration_sec": 19.075,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.051981,
+      "peak": 0.536237
+    },
+    "mixed": {
+      "duration_sec": 19.075,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.054969,
+      "peak": 0.536237
+    }
+  },
+  "source_cache": [
+    "_cache/kokoro/37c9542f58cf951a0b578f92153c58dc507e74d14e3fc57c56501a9c62da0b2b.wav",
+    "_cache/kokoro/dde0c294ded912a3e7a76195050caaf285ea4a43208d86b6013111baa98ee662.wav"
+  ],
+  "validation_status": "accepted"
+}

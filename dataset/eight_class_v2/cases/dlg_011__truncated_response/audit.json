@@ -1,0 +1,122 @@
+{
+  "clip_id": "dlg_011__truncated_response",
+  "class_label": "truncated_response",
+  "whisper_agent": {
+    "text": "I can search for another time that avoids your work conflict. I will confirm the...",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.62,
+        "probability": 0.8603450655937195
+      },
+      {
+        "word": "can",
+        "start": 0.62,
+        "end": 0.76,
+        "probability": 0.9442164897918701
+      },
+      {
+        "word": "search",
+        "start": 0.76,
+        "end": 1.02,
+        "probability": 0.996807873249054
+      },
+      {
+        "word": "for",
+        "start": 1.02,
+        "end": 1.28,
+        "probability": 0.9969793558120728
+      },
+      {
+        "word": "another",
+        "start": 1.28,
+        "end": 1.54,
+        "probability": 0.99437415599823
+      },
+      {
+        "word": "time",
+        "start": 1.54,
+        "end": 2.0,
+        "probability": 0.997665286064148
+      },
+      {
+        "word": "that",
+        "start": 2.0,
+        "end": 2.42,
+        "probability": 0.9648855924606323
+      },
+      {
+        "word": "avoids",
+        "start": 2.42,
+        "end": 2.78,
+        "probability": 0.9941054582595825
+      },
+      {
+        "word": "your",
+        "start": 2.78,
+        "end": 3.0,
+        "probability": 0.9957278966903687
+      },
+      {
+        "word": "work",
+        "start": 3.0,
+        "end": 3.24,
+        "probability": 0.9824663400650024
+      },
+      {
+        "word": "conflict.",
+        "start": 3.24,
+        "end": 3.78,
+        "probability": 0.984136700630188
+      },
+      {
+        "word": "I",
+        "start": 4.42,
+        "end": 4.62,
+        "probability": 0.9787545800209045
+      },
+      {
+        "word": "will",
+        "start": 4.62,
+        "end": 4.76,
+        "probability": 0.9960442781448364
+      },
+      {
+        "word": "confirm",
+        "start": 4.76,
+        "end": 5.12,
+        "probability": 0.9956188797950745
+      },
+      {
+        "word": "the...",
+        "start": 5.12,
+        "end": 5.34,
+        "probability": 0.5207069665193558
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 0.756,
+      "duration_sec": 10.44,
+      "rms": 0.035928,
+      "peak": 0.449524,
+      "asr_text": "I can search for another time that avoids your work conflict. I will confirm the...",
+      "retained_fraction": 0.6
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_011__truncated_response",
+    "verdict": "pass",
+    "reasons": [
+      "ASR similarity is 0.756 and retained fraction is 0.6, consistent with a truncated response.",
+      "ASR text ends mid-sentence ('...'), confirming truncation."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.730840+00:00"
+}

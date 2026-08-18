@@ -1,0 +1,16 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.9552,
+    "duration_sec": 24.375,
+    "rms": 0.033532,
+    "peak": 0.583374,
+    "asr_text": "The scheduling service returned an error. I will submit the same request again now The scheduling service returned an error. I will submit the same request again now The scheduling service returned an error I will submit the same request again now Just until the end you",
+    "tool_attempts": 3,
+    "request_fingerprints": 1,
+    "tool_results": [
+      "server_error"
+    ]
+  }
+}

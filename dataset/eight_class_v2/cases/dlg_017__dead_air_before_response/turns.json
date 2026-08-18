@@ -1,0 +1,12 @@
+[
+  {
+    "speaker": "user",
+    "start_sec": 0.0,
+    "end_sec": 4.125
+  },
+  {
+    "speaker": "agent",
+    "start_sec": 9.125,
+    "end_sec": 16.575
+  }
+]

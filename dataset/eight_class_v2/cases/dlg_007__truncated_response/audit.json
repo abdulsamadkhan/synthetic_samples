@@ -1,0 +1,116 @@
+{
+  "clip_id": "dlg_007__truncated_response",
+  "class_label": "truncated_response",
+  "whisper_agent": {
+    "text": "I can look for an early Friday follow-up slot. I will check this...",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.5,
+        "probability": 0.899847149848938
+      },
+      {
+        "word": "can",
+        "start": 0.5,
+        "end": 0.64,
+        "probability": 0.9789316058158875
+      },
+      {
+        "word": "look",
+        "start": 0.64,
+        "end": 0.8,
+        "probability": 0.9925683736801147
+      },
+      {
+        "word": "for",
+        "start": 0.8,
+        "end": 0.98,
+        "probability": 0.9982470273971558
+      },
+      {
+        "word": "an",
+        "start": 0.98,
+        "end": 1.08,
+        "probability": 0.9879794120788574
+      },
+      {
+        "word": "early",
+        "start": 1.08,
+        "end": 1.44,
+        "probability": 0.9681035876274109
+      },
+      {
+        "word": "Friday",
+        "start": 1.44,
+        "end": 1.9,
+        "probability": 0.9487847089767456
+      },
+      {
+        "word": "follow",
+        "start": 1.9,
+        "end": 2.22,
+        "probability": 0.9871852993965149
+      },
+      {
+        "word": "-up",
+        "start": 2.22,
+        "end": 2.44,
+        "probability": 0.840586930513382
+      },
+      {
+        "word": "slot.",
+        "start": 2.44,
+        "end": 2.74,
+        "probability": 0.9974946975708008
+      },
+      {
+        "word": "I",
+        "start": 3.4,
+        "end": 3.42,
+        "probability": 0.990426242351532
+      },
+      {
+        "word": "will",
+        "start": 3.42,
+        "end": 3.52,
+        "probability": 0.9904621243476868
+      },
+      {
+        "word": "check",
+        "start": 3.52,
+        "end": 3.76,
+        "probability": 0.9941650032997131
+      },
+      {
+        "word": "this...",
+        "start": 3.76,
+        "end": 4.02,
+        "probability": 0.5077071934938431
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 0.7168,
+      "duration_sec": 8.32,
+      "rms": 0.04486,
+      "peak": 0.639648,
+      "asr_text": "I can look for an early Friday follow-up slot. I will check this...",
+      "retained_fraction": 0.6
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_007__truncated_response",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text ends with an ellipsis and incomplete sentence structure, consistent with truncation.",
+      "Retained fraction of 0.6 indicates partial content, supporting the truncated_response label."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.712444+00:00"
+}

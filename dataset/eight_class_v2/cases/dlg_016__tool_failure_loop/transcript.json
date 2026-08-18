@@ -1,0 +1,18 @@
+[
+  {
+    "speaker": "user",
+    "text": "I need to remove Friday's visit from the calendar."
+  },
+  {
+    "speaker": "agent",
+    "text": "I am sorry, the scheduling service did not respond. I will try the same appointment request again."
+  },
+  {
+    "speaker": "agent",
+    "text": "I am sorry, the scheduling service did not respond. I will try the same appointment request again."
+  },
+  {
+    "speaker": "agent",
+    "text": "I am sorry, the scheduling service did not respond. I will try the same appointment request again."
+  }
+]

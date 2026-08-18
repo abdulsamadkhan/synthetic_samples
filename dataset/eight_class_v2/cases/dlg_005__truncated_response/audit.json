@@ -1,0 +1,129 @@
+{
+  "clip_id": "dlg_005__truncated_response",
+  "class_label": "truncated_response",
+  "whisper_agent": {
+    "text": "I can check Tuesday afternoon availability for your follow-up visit. I will verify the clinician's...",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.64,
+        "probability": 0.796029269695282
+      },
+      {
+        "word": "can",
+        "start": 0.64,
+        "end": 0.8,
+        "probability": 0.8767362236976624
+      },
+      {
+        "word": "check",
+        "start": 0.8,
+        "end": 1.12,
+        "probability": 0.9851871132850647
+      },
+      {
+        "word": "Tuesday",
+        "start": 1.12,
+        "end": 1.6,
+        "probability": 0.9903178215026855
+      },
+      {
+        "word": "afternoon",
+        "start": 1.6,
+        "end": 2.28,
+        "probability": 0.9803078770637512
+      },
+      {
+        "word": "availability",
+        "start": 2.28,
+        "end": 2.94,
+        "probability": 0.9964158535003662
+      },
+      {
+        "word": "for",
+        "start": 2.94,
+        "end": 3.34,
+        "probability": 0.9925998449325562
+      },
+      {
+        "word": "your",
+        "start": 3.34,
+        "end": 3.48,
+        "probability": 0.9951661825180054
+      },
+      {
+        "word": "follow",
+        "start": 3.48,
+        "end": 3.74,
+        "probability": 0.9937698245048523
+      },
+      {
+        "word": "-up",
+        "start": 3.74,
+        "end": 3.96,
+        "probability": 0.9017229080200195
+      },
+      {
+        "word": "visit.",
+        "start": 3.96,
+        "end": 4.26,
+        "probability": 0.9848607778549194
+      },
+      {
+        "word": "I",
+        "start": 5.04,
+        "end": 5.1,
+        "probability": 0.9906626343727112
+      },
+      {
+        "word": "will",
+        "start": 5.1,
+        "end": 5.22,
+        "probability": 0.9974445104598999
+      },
+      {
+        "word": "verify",
+        "start": 5.22,
+        "end": 5.6,
+        "probability": 0.9988771080970764
+      },
+      {
+        "word": "the",
+        "start": 5.6,
+        "end": 5.86,
+        "probability": 0.9898731708526611
+      },
+      {
+        "word": "clinician's...",
+        "start": 5.86,
+        "end": 6.26,
+        "probability": 0.5499391499906778
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 0.7917,
+      "duration_sec": 10.77,
+      "rms": 0.038533,
+      "peak": 0.604034,
+      "asr_text": "I can check Tuesday afternoon availability for your follow-up visit. I will verify the clinician's...",
+      "retained_fraction": 0.6
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_005__truncated_response",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text ends with an ellipsis ('...'), indicating truncation.",
+      "retained_fraction is 0.6, confirming only 60% of the expected content is present.",
+      "asr_similarity is 0.7917, lower than 1.0, consistent with missing content."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.703206+00:00"
+}

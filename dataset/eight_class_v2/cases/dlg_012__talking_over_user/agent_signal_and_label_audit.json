@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 12.2,
+    "rms": 0.034551,
+    "peak": 0.502563,
+    "asr_text": "I will review openings during the following week. After you select an option, I can update next Monday's existing reservation.",
+    "measured_overlap_sec": 1.0
+  }
+}

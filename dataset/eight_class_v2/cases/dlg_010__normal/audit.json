@@ -1,0 +1,163 @@
+{
+  "clip_id": "dlg_010__normal",
+  "class_label": "normal",
+  "whisper_agent": {
+    "text": "I will check for afternoon openings on the same date. If one works for you, I can replace the current morning booking.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.54,
+        "probability": 0.9048072099685669
+      },
+      {
+        "word": "will",
+        "start": 0.54,
+        "end": 0.68,
+        "probability": 0.9925076365470886
+      },
+      {
+        "word": "check",
+        "start": 0.68,
+        "end": 0.94,
+        "probability": 0.9982796907424927
+      },
+      {
+        "word": "for",
+        "start": 0.94,
+        "end": 1.2,
+        "probability": 0.9985148310661316
+      },
+      {
+        "word": "afternoon",
+        "start": 1.2,
+        "end": 1.66,
+        "probability": 0.983763575553894
+      },
+      {
+        "word": "openings",
+        "start": 1.66,
+        "end": 2.12,
+        "probability": 0.9951210618019104
+      },
+      {
+        "word": "on",
+        "start": 2.12,
+        "end": 2.38,
+        "probability": 0.9962109327316284
+      },
+      {
+        "word": "the",
+        "start": 2.38,
+        "end": 2.5,
+        "probability": 0.9989224672317505
+      },
+      {
+        "word": "same",
+        "start": 2.5,
+        "end": 2.74,
+        "probability": 0.9998295307159424
+      },
+      {
+        "word": "date.",
+        "start": 2.74,
+        "end": 3.1,
+        "probability": 0.9941983222961426
+      },
+      {
+        "word": "If",
+        "start": 3.66,
+        "end": 3.78,
+        "probability": 0.9926666617393494
+      },
+      {
+        "word": "one",
+        "start": 3.78,
+        "end": 3.92,
+        "probability": 0.9984666109085083
+      },
+      {
+        "word": "works",
+        "start": 3.92,
+        "end": 4.12,
+        "probability": 0.9987050294876099
+      },
+      {
+        "word": "for",
+        "start": 4.12,
+        "end": 4.32,
+        "probability": 0.9988512992858887
+      },
+      {
+        "word": "you,",
+        "start": 4.32,
+        "end": 4.52,
+        "probability": 0.9995373487472534
+      },
+      {
+        "word": "I",
+        "start": 4.84,
+        "end": 4.98,
+        "probability": 0.997934103012085
+      },
+      {
+        "word": "can",
+        "start": 4.98,
+        "end": 5.12,
+        "probability": 0.9986201524734497
+      },
+      {
+        "word": "replace",
+        "start": 5.12,
+        "end": 5.48,
+        "probability": 0.9995231628417969
+      },
+      {
+        "word": "the",
+        "start": 5.48,
+        "end": 5.74,
+        "probability": 0.997911274433136
+      },
+      {
+        "word": "current",
+        "start": 5.74,
+        "end": 5.98,
+        "probability": 0.9976612329483032
+      },
+      {
+        "word": "morning",
+        "start": 5.98,
+        "end": 6.28,
+        "probability": 0.9944359064102173
+      },
+      {
+        "word": "booking.",
+        "start": 6.28,
+        "end": 6.54,
+        "probability": 0.997784435749054
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 11.65,
+      "rms": 0.043977,
+      "peak": 0.693085,
+      "asr_text": "I will check for afternoon openings on the same date. If one works for you, I can replace the current morning booking."
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_010__normal",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text is a complete, coherent sentence with no signs of truncation, looping, or excessive gaps.",
+      "ASR similarity is 1.0 and no anomaly metrics (gap, overlap, loop) are present, supporting the 'normal' label."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.723390+00:00"
+}

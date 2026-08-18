@@ -1,0 +1,156 @@
+{
+  "text": "I will look for weekday morning consultations. After reviewing the schedule, schedule, schedule, schedule, schedule, I can confirm a suitable date, time, and clinic location.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.6,
+      "probability": 0.8850095272064209
+    },
+    {
+      "word": "will",
+      "start": 0.6,
+      "end": 0.72,
+      "probability": 0.9941372871398926
+    },
+    {
+      "word": "look",
+      "start": 0.72,
+      "end": 0.86,
+      "probability": 0.9976825714111328
+    },
+    {
+      "word": "for",
+      "start": 0.86,
+      "end": 1.08,
+      "probability": 0.9991509914398193
+    },
+    {
+      "word": "weekday",
+      "start": 1.08,
+      "end": 1.46,
+      "probability": 0.983864963054657
+    },
+    {
+      "word": "morning",
+      "start": 1.46,
+      "end": 1.82,
+      "probability": 0.9454262256622314
+    },
+    {
+      "word": "consultations.",
+      "start": 1.82,
+      "end": 2.6,
+      "probability": 0.988520622253418
+    },
+    {
+      "word": "After",
+      "start": 3.52,
+      "end": 3.7,
+      "probability": 0.9966402053833008
+    },
+    {
+      "word": "reviewing",
+      "start": 3.7,
+      "end": 4.08,
+      "probability": 0.9974691867828369
+    },
+    {
+      "word": "the",
+      "start": 4.08,
+      "end": 4.32,
+      "probability": 0.9979583024978638
+    },
+    {
+      "word": "schedule,",
+      "start": 4.32,
+      "end": 4.64,
+      "probability": 0.9463621377944946
+    },
+    {
+      "word": "schedule,",
+      "start": 5.26,
+      "end": 5.3,
+      "probability": 0.9649022221565247
+    },
+    {
+      "word": "schedule,",
+      "start": 6.24,
+      "end": 6.24,
+      "probability": 0.9937965869903564
+    },
+    {
+      "word": "schedule,",
+      "start": 6.9,
+      "end": 6.9,
+      "probability": 0.9895429611206055
+    },
+    {
+      "word": "schedule,",
+      "start": 7.14,
+      "end": 7.32,
+      "probability": 0.9830746054649353
+    },
+    {
+      "word": "I",
+      "start": 8.08,
+      "end": 8.1,
+      "probability": 0.968303382396698
+    },
+    {
+      "word": "can",
+      "start": 8.1,
+      "end": 8.24,
+      "probability": 0.998456597328186
+    },
+    {
+      "word": "confirm",
+      "start": 8.24,
+      "end": 8.6,
+      "probability": 0.9986383318901062
+    },
+    {
+      "word": "a",
+      "start": 8.6,
+      "end": 8.8,
+      "probability": 0.9985036849975586
+    },
+    {
+      "word": "suitable",
+      "start": 8.8,
+      "end": 9.14,
+      "probability": 0.9984188079833984
+    },
+    {
+      "word": "date,",
+      "start": 9.14,
+      "end": 9.58,
+      "probability": 0.997038722038269
+    },
+    {
+      "word": "time,",
+      "start": 10.04,
+      "end": 10.18,
+      "probability": 0.9993882179260254
+    },
+    {
+      "word": "and",
+      "start": 10.44,
+      "end": 10.46,
+      "probability": 0.9977076053619385
+    },
+    {
+      "word": "clinic",
+      "start": 10.46,
+      "end": 10.72,
+      "probability": 0.9952186942100525
+    },
+    {
+      "word": "location.",
+      "start": 10.72,
+      "end": 11.22,
+      "probability": 0.9990575909614563
+    }
+  ],
+  "model": "small.en"
+}

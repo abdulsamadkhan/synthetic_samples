@@ -1,0 +1,170 @@
+{
+  "clip_id": "dlg_014__talking_over_user",
+  "class_label": "talking_over_user",
+  "whisper_agent": {
+    "text": "I will locate the booking at the end of this month. Once you confirm it, I can remove that visit from the schedule.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.64,
+        "probability": 0.8577120304107666
+      },
+      {
+        "word": "will",
+        "start": 0.64,
+        "end": 0.82,
+        "probability": 0.9853050112724304
+      },
+      {
+        "word": "locate",
+        "start": 0.82,
+        "end": 1.2,
+        "probability": 0.9977721571922302
+      },
+      {
+        "word": "the",
+        "start": 1.2,
+        "end": 1.4,
+        "probability": 0.997714638710022
+      },
+      {
+        "word": "booking",
+        "start": 1.4,
+        "end": 1.64,
+        "probability": 0.9919758439064026
+      },
+      {
+        "word": "at",
+        "start": 1.64,
+        "end": 1.88,
+        "probability": 0.9966482520103455
+      },
+      {
+        "word": "the",
+        "start": 1.88,
+        "end": 1.98,
+        "probability": 0.9992678761482239
+      },
+      {
+        "word": "end",
+        "start": 1.98,
+        "end": 2.2,
+        "probability": 0.9995077848434448
+      },
+      {
+        "word": "of",
+        "start": 2.2,
+        "end": 2.34,
+        "probability": 0.9961569905281067
+      },
+      {
+        "word": "this",
+        "start": 2.34,
+        "end": 2.48,
+        "probability": 0.991852343082428
+      },
+      {
+        "word": "month.",
+        "start": 2.48,
+        "end": 2.8,
+        "probability": 0.9990054965019226
+      },
+      {
+        "word": "Once",
+        "start": 3.36,
+        "end": 3.52,
+        "probability": 0.9961112141609192
+      },
+      {
+        "word": "you",
+        "start": 3.52,
+        "end": 3.7,
+        "probability": 0.9992313385009766
+      },
+      {
+        "word": "confirm",
+        "start": 3.7,
+        "end": 4.06,
+        "probability": 0.9976206421852112
+      },
+      {
+        "word": "it,",
+        "start": 4.06,
+        "end": 4.36,
+        "probability": 0.9976508021354675
+      },
+      {
+        "word": "I",
+        "start": 4.68,
+        "end": 4.8,
+        "probability": 0.9965656399726868
+      },
+      {
+        "word": "can",
+        "start": 4.8,
+        "end": 4.94,
+        "probability": 0.9986419081687927
+      },
+      {
+        "word": "remove",
+        "start": 4.94,
+        "end": 5.26,
+        "probability": 0.9988566637039185
+      },
+      {
+        "word": "that",
+        "start": 5.26,
+        "end": 5.6,
+        "probability": 0.9929035305976868
+      },
+      {
+        "word": "visit",
+        "start": 5.6,
+        "end": 5.9,
+        "probability": 0.9860861301422119
+      },
+      {
+        "word": "from",
+        "start": 5.9,
+        "end": 6.18,
+        "probability": 0.9983676075935364
+      },
+      {
+        "word": "the",
+        "start": 6.18,
+        "end": 6.34,
+        "probability": 0.9984220266342163
+      },
+      {
+        "word": "schedule.",
+        "start": 6.34,
+        "end": 6.64,
+        "probability": 0.9600964784622192
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 10.375,
+      "rms": 0.026666,
+      "peak": 0.471863,
+      "asr_text": "I will locate the booking at the end of this month. Once you confirm it, I can remove that visit from the schedule.",
+      "measured_overlap_sec": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_014__talking_over_user",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence shows a 1.0 second overlap, which is consistent with the 'talking_over_user' label.",
+      "Local verdict is 'pass' and no contradictory evidence was found."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.743586+00:00"
+}

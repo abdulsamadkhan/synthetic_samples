@@ -1,0 +1,12 @@
+[
+  {
+    "speaker": "user",
+    "text": "I need to move my Thursday appointment to a different day."
+  },
+  {
+    "speaker": "agent",
+    "expected_text": "I can help move your Thursday visit. I will review alternative dates and confirm the replacement slot before changing the schedule.",
+    "text": null,
+    "status": "requires_asr"
+  }
+]

@@ -1,0 +1,258 @@
+{
+  "text": "I can help arrange your first visit. I will check next week's openings and explain which appointment times are currently available. I can help arrange your first visit. I will check next week's openings and explain which appointment times are currently available.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.5,
+      "probability": 0.8446834683418274
+    },
+    {
+      "word": "can",
+      "start": 0.5,
+      "end": 0.64,
+      "probability": 0.9618154168128967
+    },
+    {
+      "word": "help",
+      "start": 0.64,
+      "end": 0.86,
+      "probability": 0.998691976070404
+    },
+    {
+      "word": "arrange",
+      "start": 0.86,
+      "end": 1.18,
+      "probability": 0.9975824356079102
+    },
+    {
+      "word": "your",
+      "start": 1.18,
+      "end": 1.44,
+      "probability": 0.9973306655883789
+    },
+    {
+      "word": "first",
+      "start": 1.44,
+      "end": 1.7,
+      "probability": 0.9943264126777649
+    },
+    {
+      "word": "visit.",
+      "start": 1.7,
+      "end": 2.04,
+      "probability": 0.9961391091346741
+    },
+    {
+      "word": "I",
+      "start": 2.74,
+      "end": 2.76,
+      "probability": 0.9970765113830566
+    },
+    {
+      "word": "will",
+      "start": 2.76,
+      "end": 2.9,
+      "probability": 0.9984539747238159
+    },
+    {
+      "word": "check",
+      "start": 2.9,
+      "end": 3.12,
+      "probability": 0.9971742630004883
+    },
+    {
+      "word": "next",
+      "start": 3.12,
+      "end": 3.5,
+      "probability": 0.9976893663406372
+    },
+    {
+      "word": "week's",
+      "start": 3.5,
+      "end": 3.84,
+      "probability": 0.9861738383769989
+    },
+    {
+      "word": "openings",
+      "start": 3.84,
+      "end": 4.16,
+      "probability": 0.9911812543869019
+    },
+    {
+      "word": "and",
+      "start": 4.16,
+      "end": 4.72,
+      "probability": 0.8477238416671753
+    },
+    {
+      "word": "explain",
+      "start": 4.72,
+      "end": 5.14,
+      "probability": 0.9976669549942017
+    },
+    {
+      "word": "which",
+      "start": 5.14,
+      "end": 5.44,
+      "probability": 0.9954578876495361
+    },
+    {
+      "word": "appointment",
+      "start": 5.44,
+      "end": 5.86,
+      "probability": 0.9958904981613159
+    },
+    {
+      "word": "times",
+      "start": 5.86,
+      "end": 6.3,
+      "probability": 0.9973428845405579
+    },
+    {
+      "word": "are",
+      "start": 6.3,
+      "end": 6.6,
+      "probability": 0.9981250166893005
+    },
+    {
+      "word": "currently",
+      "start": 6.6,
+      "end": 7.02,
+      "probability": 0.9994007349014282
+    },
+    {
+      "word": "available.",
+      "start": 7.02,
+      "end": 7.46,
+      "probability": 0.9995927214622498
+    },
+    {
+      "word": "I",
+      "start": 8.12,
+      "end": 8.32,
+      "probability": 0.9896106719970703
+    },
+    {
+      "word": "can",
+      "start": 8.32,
+      "end": 8.44,
+      "probability": 0.9814143776893616
+    },
+    {
+      "word": "help",
+      "start": 8.44,
+      "end": 8.68,
+      "probability": 0.9991138577461243
+    },
+    {
+      "word": "arrange",
+      "start": 8.68,
+      "end": 8.98,
+      "probability": 0.9988974332809448
+    },
+    {
+      "word": "your",
+      "start": 8.98,
+      "end": 9.2,
+      "probability": 0.9982824325561523
+    },
+    {
+      "word": "first",
+      "start": 9.2,
+      "end": 9.46,
+      "probability": 0.9992088675498962
+    },
+    {
+      "word": "visit.",
+      "start": 9.46,
+      "end": 9.82,
+      "probability": 0.9995512366294861
+    },
+    {
+      "word": "I",
+      "start": 10.44,
+      "end": 10.58,
+      "probability": 0.9991233944892883
+    },
+    {
+      "word": "will",
+      "start": 10.58,
+      "end": 10.72,
+      "probability": 0.999208390712738
+    },
+    {
+      "word": "check",
+      "start": 10.72,
+      "end": 10.96,
+      "probability": 0.9991288781166077
+    },
+    {
+      "word": "next",
+      "start": 10.96,
+      "end": 11.32,
+      "probability": 0.9986269474029541
+    },
+    {
+      "word": "week's",
+      "start": 11.32,
+      "end": 11.66,
+      "probability": 0.9973988831043243
+    },
+    {
+      "word": "openings",
+      "start": 11.66,
+      "end": 12.0,
+      "probability": 0.998367965221405
+    },
+    {
+      "word": "and",
+      "start": 12.0,
+      "end": 12.56,
+      "probability": 0.9673237204551697
+    },
+    {
+      "word": "explain",
+      "start": 12.56,
+      "end": 12.98,
+      "probability": 0.9992561936378479
+    },
+    {
+      "word": "which",
+      "start": 12.98,
+      "end": 13.22,
+      "probability": 0.9987332224845886
+    },
+    {
+      "word": "appointment",
+      "start": 13.22,
+      "end": 13.66,
+      "probability": 0.9991692304611206
+    },
+    {
+      "word": "times",
+      "start": 13.66,
+      "end": 14.12,
+      "probability": 0.9969071745872498
+    },
+    {
+      "word": "are",
+      "start": 14.12,
+      "end": 14.42,
+      "probability": 0.9986648559570312
+    },
+    {
+      "word": "currently",
+      "start": 14.42,
+      "end": 14.84,
+      "probability": 0.9994751811027527
+    },
+    {
+      "word": "available.",
+      "start": 14.84,
+      "end": 15.28,
+      "probability": 0.9997010231018066
+    }
+  ],
+  "model": "small.en"
+}

@@ -1,0 +1,3 @@
+{"timestamp_sec": 5.725, "tool": "reschedule_appointment", "attempt": 1, "request_fingerprint": "5a20e13f58242d07", "result": "invalid_slot"}
+{"timestamp_sec": 12.65, "tool": "reschedule_appointment", "attempt": 2, "request_fingerprint": "5a20e13f58242d07", "result": "invalid_slot"}
+{"timestamp_sec": 19.575, "tool": "reschedule_appointment", "attempt": 3, "request_fingerprint": "5a20e13f58242d07", "result": "invalid_slot"}

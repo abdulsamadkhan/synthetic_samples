@@ -1,0 +1,10 @@
+[
+  {
+    "speaker": "user",
+    "text": "I would like to arrange a first appointment sometime next week."
+  },
+  {
+    "speaker": "agent",
+    "text": "I can help arrange your first visit. I will check next week's openings and explain which appointment times are currently available."
+  }
+]

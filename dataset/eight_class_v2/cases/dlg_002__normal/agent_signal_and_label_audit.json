@@ -1,0 +1,11 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 14.75,
+    "rms": 0.037344,
+    "peak": 0.606262,
+    "asr_text": "I will look for weekday morning consultations. After reviewing the schedule, I can confirm a suitable date, time, and clinic location."
+  }
+}

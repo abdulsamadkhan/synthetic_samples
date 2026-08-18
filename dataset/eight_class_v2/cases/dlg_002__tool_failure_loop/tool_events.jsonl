@@ -1,0 +1,3 @@
+{"timestamp_sec": 5.5, "tool": "search_new_patient_availability", "attempt": 1, "request_fingerprint": "14c90e1332e74b4f", "result": "server_error"}
+{"timestamp_sec": 12.025, "tool": "search_new_patient_availability", "attempt": 2, "request_fingerprint": "14c90e1332e74b4f", "result": "server_error"}
+{"timestamp_sec": 18.55, "tool": "search_new_patient_availability", "attempt": 3, "request_fingerprint": "14c90e1332e74b4f", "result": "server_error"}

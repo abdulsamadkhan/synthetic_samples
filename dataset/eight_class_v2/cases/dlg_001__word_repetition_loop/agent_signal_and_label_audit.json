@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 15.7,
+    "rms": 0.04432,
+    "peak": 0.672546,
+    "asr_text": "I can help arrange your first visit. I will check next week's openings and explain which appointment, appointment, appointment, appointment, appointment times are currently available.",
+    "asr_repeat_count": 5
+  }
+}

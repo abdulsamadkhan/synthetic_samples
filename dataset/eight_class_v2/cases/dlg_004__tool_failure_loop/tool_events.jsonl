@@ -1,0 +1,3 @@
+{"timestamp_sec": 4.775, "tool": "search_new_patient_availability", "attempt": 1, "request_fingerprint": "a3dca2747697fad0", "result": "timeout"}
+{"timestamp_sec": 11.875, "tool": "search_new_patient_availability", "attempt": 2, "request_fingerprint": "a3dca2747697fad0", "result": "timeout"}
+{"timestamp_sec": 18.975, "tool": "search_new_patient_availability", "attempt": 3, "request_fingerprint": "a3dca2747697fad0", "result": "timeout"}

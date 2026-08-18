@@ -1,0 +1,188 @@
+{
+  "clip_id": "dlg_011__word_repetition_loop",
+  "class_label": "word_repetition_loop",
+  "whisper_agent": {
+    "text": "I can search for another time that avoids your work conflict. I will confirm the new slot before releasing the existing appointment, appointment, appointment, appointment, appointment.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.6,
+        "probability": 0.9230758547782898
+      },
+      {
+        "word": "can",
+        "start": 0.6,
+        "end": 0.74,
+        "probability": 0.9806911945343018
+      },
+      {
+        "word": "search",
+        "start": 0.74,
+        "end": 0.98,
+        "probability": 0.9973071813583374
+      },
+      {
+        "word": "for",
+        "start": 0.98,
+        "end": 1.24,
+        "probability": 0.9977105855941772
+      },
+      {
+        "word": "another",
+        "start": 1.24,
+        "end": 1.46,
+        "probability": 0.9963555335998535
+      },
+      {
+        "word": "time",
+        "start": 1.46,
+        "end": 1.86,
+        "probability": 0.9981258511543274
+      },
+      {
+        "word": "that",
+        "start": 1.86,
+        "end": 2.1,
+        "probability": 0.9960363507270813
+      },
+      {
+        "word": "avoids",
+        "start": 2.1,
+        "end": 2.46,
+        "probability": 0.9925783276557922
+      },
+      {
+        "word": "your",
+        "start": 2.46,
+        "end": 2.66,
+        "probability": 0.9967708587646484
+      },
+      {
+        "word": "work",
+        "start": 2.66,
+        "end": 2.9,
+        "probability": 0.9847784638404846
+      },
+      {
+        "word": "conflict.",
+        "start": 2.9,
+        "end": 3.46,
+        "probability": 0.9807136654853821
+      },
+      {
+        "word": "I",
+        "start": 4.2,
+        "end": 4.32,
+        "probability": 0.9948835968971252
+      },
+      {
+        "word": "will",
+        "start": 4.32,
+        "end": 4.46,
+        "probability": 0.9972832202911377
+      },
+      {
+        "word": "confirm",
+        "start": 4.46,
+        "end": 4.8,
+        "probability": 0.9989186525344849
+      },
+      {
+        "word": "the",
+        "start": 4.8,
+        "end": 5.0,
+        "probability": 0.9979652166366577
+      },
+      {
+        "word": "new",
+        "start": 5.0,
+        "end": 5.18,
+        "probability": 0.9953592419624329
+      },
+      {
+        "word": "slot",
+        "start": 5.18,
+        "end": 5.54,
+        "probability": 0.9959936141967773
+      },
+      {
+        "word": "before",
+        "start": 5.54,
+        "end": 5.94,
+        "probability": 0.9925509691238403
+      },
+      {
+        "word": "releasing",
+        "start": 5.94,
+        "end": 6.34,
+        "probability": 0.9981410503387451
+      },
+      {
+        "word": "the",
+        "start": 6.34,
+        "end": 6.62,
+        "probability": 0.9981693029403687
+      },
+      {
+        "word": "existing",
+        "start": 6.62,
+        "end": 7.06,
+        "probability": 0.9960468411445618
+      },
+      {
+        "word": "appointment,",
+        "start": 7.06,
+        "end": 7.54,
+        "probability": 0.9801888465881348
+      },
+      {
+        "word": "appointment,",
+        "start": 8.14,
+        "end": 8.4,
+        "probability": 0.9305368065834045
+      },
+      {
+        "word": "appointment,",
+        "start": 9.0,
+        "end": 9.32,
+        "probability": 0.9943919777870178
+      },
+      {
+        "word": "appointment,",
+        "start": 9.88,
+        "end": 10.2,
+        "probability": 0.9937801957130432
+      },
+      {
+        "word": "appointment.",
+        "start": 10.8,
+        "end": 11.08,
+        "probability": 0.989989161491394
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 17.05,
+      "rms": 0.040516,
+      "peak": 0.529419,
+      "asr_text": "I can search for another time that avoids your work conflict. I will confirm the new slot before releasing the existing appointment, appointment, appointment, appointment, appointment.",
+      "asr_repeat_count": 5
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_011__word_repetition_loop",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text ends with the word 'appointment' repeated 5 times, and asr_repeat_count is 5, consistent with 'word_repetition_loop'.",
+      "Local verdict is 'pass' and no contradictory evidence was found."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.728516+00:00"
+}

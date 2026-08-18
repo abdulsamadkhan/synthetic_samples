@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.7432,
+    "duration_sec": 9.295,
+    "rms": 0.03466,
+    "peak": 0.476471,
+    "asr_text": "There are no late Friday openings this week. I can check nearby dates.",
+    "retained_fraction": 0.6
+  }
+}

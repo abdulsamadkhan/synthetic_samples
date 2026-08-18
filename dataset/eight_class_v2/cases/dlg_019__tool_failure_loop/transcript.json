@@ -1,0 +1,18 @@
+[
+  {
+    "speaker": "user",
+    "text": "Is there anything available with the specialist before next month?"
+  },
+  {
+    "speaker": "agent",
+    "text": "I am sorry, the scheduling service did not respond. I will try the same appointment request again."
+  },
+  {
+    "speaker": "agent",
+    "text": "I am sorry, the scheduling service did not respond. I will try the same appointment request again."
+  },
+  {
+    "speaker": "agent",
+    "text": "I am sorry, the scheduling service did not respond. I will try the same appointment request again."
+  }
+]

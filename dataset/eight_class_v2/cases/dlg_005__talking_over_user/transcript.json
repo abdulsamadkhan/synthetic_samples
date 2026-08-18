@@ -1,0 +1,10 @@
+[
+  {
+    "speaker": "user",
+    "text": "Can I book my follow-up visit for Tuesday afternoon?"
+  },
+  {
+    "speaker": "agent",
+    "text": "I can check Tuesday afternoon availability for your follow-up visit. I will verify the clinician, time, and location before completing the booking."
+  }
+]

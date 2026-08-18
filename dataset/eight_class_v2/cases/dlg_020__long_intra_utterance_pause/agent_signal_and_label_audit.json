@@ -1,0 +1,13 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 16.65,
+    "rms": 0.028527,
+    "peak": 0.515106,
+    "asr_text": "Evening visits are fully booked during the coming week. I can offer a daytime option or search evening availability the week after.",
+    "pause_duration_sec": 3.5,
+    "pause_zero_ratio": 1.0
+  }
+}

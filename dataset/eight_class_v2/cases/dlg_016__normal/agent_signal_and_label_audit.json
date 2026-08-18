@@ -1,0 +1,11 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 11.625,
+    "rms": 0.043278,
+    "peak": 0.712646,
+    "asr_text": "I will find the visit scheduled for Friday. After verifying its details with you, I can remove it from the calendar."
+  }
+}

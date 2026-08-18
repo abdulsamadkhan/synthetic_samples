@@ -1,0 +1,185 @@
+{
+  "clip_id": "dlg_017__word_repetition_loop",
+  "class_label": "word_repetition_loop",
+  "whisper_agent": {
+    "text": "There are no late Friday openings, openings, openings, openings, openings this week. I can check nearby dates or add your preferred time to the waiting list.",
+    "words": [
+      {
+        "word": "There",
+        "start": 0.0,
+        "end": 0.6,
+        "probability": 0.9230850338935852
+      },
+      {
+        "word": "are",
+        "start": 0.6,
+        "end": 0.7,
+        "probability": 0.9970313310623169
+      },
+      {
+        "word": "no",
+        "start": 0.7,
+        "end": 0.86,
+        "probability": 0.9961323738098145
+      },
+      {
+        "word": "late",
+        "start": 0.86,
+        "end": 1.1,
+        "probability": 0.938788115978241
+      },
+      {
+        "word": "Friday",
+        "start": 1.1,
+        "end": 1.56,
+        "probability": 0.9136638045310974
+      },
+      {
+        "word": "openings,",
+        "start": 1.56,
+        "end": 2.06,
+        "probability": 0.9746808409690857
+      },
+      {
+        "word": "openings,",
+        "start": 2.62,
+        "end": 2.96,
+        "probability": 0.9819844365119934
+      },
+      {
+        "word": "openings,",
+        "start": 3.42,
+        "end": 3.76,
+        "probability": 0.9988548755645752
+      },
+      {
+        "word": "openings,",
+        "start": 4.18,
+        "end": 4.54,
+        "probability": 0.9990654587745667
+      },
+      {
+        "word": "openings",
+        "start": 5.0,
+        "end": 5.32,
+        "probability": 0.9976582527160645
+      },
+      {
+        "word": "this",
+        "start": 5.32,
+        "end": 5.66,
+        "probability": 0.9368644952774048
+      },
+      {
+        "word": "week.",
+        "start": 5.66,
+        "end": 5.98,
+        "probability": 0.9978501796722412
+      },
+      {
+        "word": "I",
+        "start": 6.68,
+        "end": 6.78,
+        "probability": 0.9969203472137451
+      },
+      {
+        "word": "can",
+        "start": 6.78,
+        "end": 6.92,
+        "probability": 0.9992629885673523
+      },
+      {
+        "word": "check",
+        "start": 6.92,
+        "end": 7.18,
+        "probability": 0.9973000884056091
+      },
+      {
+        "word": "nearby",
+        "start": 7.18,
+        "end": 7.52,
+        "probability": 0.9717044830322266
+      },
+      {
+        "word": "dates",
+        "start": 7.52,
+        "end": 7.92,
+        "probability": 0.995488703250885
+      },
+      {
+        "word": "or",
+        "start": 7.92,
+        "end": 8.2,
+        "probability": 0.9231523871421814
+      },
+      {
+        "word": "add",
+        "start": 8.2,
+        "end": 8.44,
+        "probability": 0.9967818260192871
+      },
+      {
+        "word": "your",
+        "start": 8.44,
+        "end": 8.6,
+        "probability": 0.9974290728569031
+      },
+      {
+        "word": "preferred",
+        "start": 8.6,
+        "end": 8.9,
+        "probability": 0.9790095686912537
+      },
+      {
+        "word": "time",
+        "start": 8.9,
+        "end": 9.3,
+        "probability": 0.998691976070404
+      },
+      {
+        "word": "to",
+        "start": 9.3,
+        "end": 9.52,
+        "probability": 0.9979580640792847
+      },
+      {
+        "word": "the",
+        "start": 9.52,
+        "end": 9.62,
+        "probability": 0.9974594712257385
+      },
+      {
+        "word": "waiting",
+        "start": 9.62,
+        "end": 9.8,
+        "probability": 0.9835104942321777
+      },
+      {
+        "word": "list.",
+        "start": 9.8,
+        "end": 10.12,
+        "probability": 0.9963501691818237
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 15.5,
+      "rms": 0.038975,
+      "peak": 0.595367,
+      "asr_text": "There are no late Friday openings, openings, openings, openings, openings this week. I can check nearby dates or add your preferred time to the waiting list.",
+      "asr_repeat_count": 5
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_017__word_repetition_loop",
+    "verdict": "pass",
+    "reasons": []
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.747149+00:00"
+}

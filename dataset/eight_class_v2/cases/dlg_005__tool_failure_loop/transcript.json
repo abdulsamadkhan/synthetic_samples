@@ -1,0 +1,18 @@
+[
+  {
+    "speaker": "user",
+    "text": "Can I book my follow-up visit for Tuesday afternoon?"
+  },
+  {
+    "speaker": "agent",
+    "text": "The scheduling service returned an error. I will submit the same request again now."
+  },
+  {
+    "speaker": "agent",
+    "text": "The scheduling service returned an error. I will submit the same request again now."
+  },
+  {
+    "speaker": "agent",
+    "text": "The scheduling service returned an error. I will submit the same request again now."
+  }
+]

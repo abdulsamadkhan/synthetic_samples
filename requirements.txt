@@ -1,0 +1,6 @@
+qwen-tts
+soundfile
+numpy
+librosa
+kokoro>=0.9.4
+openai-whisper

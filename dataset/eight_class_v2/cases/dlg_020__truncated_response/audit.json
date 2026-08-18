@@ -1,0 +1,121 @@
+{
+  "clip_id": "dlg_020__truncated_response",
+  "class_label": "truncated_response",
+  "whisper_agent": {
+    "text": "Evening visits are fully booked during the coming week. I can offer a daytime opt...",
+    "words": [
+      {
+        "word": "Evening",
+        "start": 0.0,
+        "end": 0.76,
+        "probability": 0.41903215646743774
+      },
+      {
+        "word": "visits",
+        "start": 0.76,
+        "end": 1.12,
+        "probability": 0.9870447516441345
+      },
+      {
+        "word": "are",
+        "start": 1.12,
+        "end": 1.42,
+        "probability": 0.9965928196907043
+      },
+      {
+        "word": "fully",
+        "start": 1.42,
+        "end": 1.72,
+        "probability": 0.9876883625984192
+      },
+      {
+        "word": "booked",
+        "start": 1.72,
+        "end": 2.08,
+        "probability": 0.9898483157157898
+      },
+      {
+        "word": "during",
+        "start": 2.08,
+        "end": 2.38,
+        "probability": 0.9916913509368896
+      },
+      {
+        "word": "the",
+        "start": 2.38,
+        "end": 2.56,
+        "probability": 0.9974147081375122
+      },
+      {
+        "word": "coming",
+        "start": 2.56,
+        "end": 2.8,
+        "probability": 0.9951971173286438
+      },
+      {
+        "word": "week.",
+        "start": 2.8,
+        "end": 3.16,
+        "probability": 0.9967657327651978
+      },
+      {
+        "word": "I",
+        "start": 3.88,
+        "end": 3.88,
+        "probability": 0.9929318428039551
+      },
+      {
+        "word": "can",
+        "start": 3.88,
+        "end": 4.0,
+        "probability": 0.9986611604690552
+      },
+      {
+        "word": "offer",
+        "start": 4.0,
+        "end": 4.26,
+        "probability": 0.997517466545105
+      },
+      {
+        "word": "a",
+        "start": 4.26,
+        "end": 4.44,
+        "probability": 0.984176754951477
+      },
+      {
+        "word": "daytime",
+        "start": 4.44,
+        "end": 4.86,
+        "probability": 0.7590950131416321
+      },
+      {
+        "word": "opt...",
+        "start": 4.86,
+        "end": 5.18,
+        "probability": 0.5128680020570755
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 0.7656,
+      "duration_sec": 9.74,
+      "rms": 0.036717,
+      "peak": 0.515106,
+      "asr_text": "Evening visits are fully booked during the coming week. I can offer a daytime opt...",
+      "retained_fraction": 0.6
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_020__truncated_response",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text is cut off mid-word ('opt...') with 0.6 retained fraction and lower similarity, matching the truncated_response label."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.752399+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 15.95,
+    "rms": 0.032168,
+    "peak": 0.693085,
+    "asr_text": "I will check for afternoon openings on the same date. If one works for you, I can replace the current morning booking.",
+    "measured_gap_sec": 5.0
+  }
+}

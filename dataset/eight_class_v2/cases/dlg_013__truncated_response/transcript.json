@@ -1,0 +1,12 @@
+[
+  {
+    "speaker": "user",
+    "text": "Please cancel the appointment I have scheduled for tomorrow morning."
+  },
+  {
+    "speaker": "agent",
+    "expected_text": "I can help cancel tomorrow morning's visit. I will verify the booking details and request confirmation before submitting the cancellation.",
+    "text": null,
+    "status": "requires_asr"
+  }
+]

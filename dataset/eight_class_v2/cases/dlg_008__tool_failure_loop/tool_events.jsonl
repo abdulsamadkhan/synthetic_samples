@@ -1,0 +1,3 @@
+{"timestamp_sec": 5.275, "tool": "search_follow_up_availability", "attempt": 1, "request_fingerprint": "ad94e9a7ab21cd5a", "result": "server_error"}
+{"timestamp_sec": 11.8, "tool": "search_follow_up_availability", "attempt": 2, "request_fingerprint": "ad94e9a7ab21cd5a", "result": "server_error"}
+{"timestamp_sec": 18.325, "tool": "search_follow_up_availability", "attempt": 3, "request_fingerprint": "ad94e9a7ab21cd5a", "result": "server_error"}

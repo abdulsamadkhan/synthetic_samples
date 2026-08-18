@@ -1,0 +1,104 @@
+{
+  "clip_id": "dlg_016__truncated_response",
+  "class_label": "truncated_response",
+  "whisper_agent": {
+    "text": "I will find the visit scheduled for Friday. After verifying its details...",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.5,
+        "probability": 0.8584743738174438
+      },
+      {
+        "word": "will",
+        "start": 0.5,
+        "end": 0.64,
+        "probability": 0.9943771958351135
+      },
+      {
+        "word": "find",
+        "start": 0.64,
+        "end": 0.92,
+        "probability": 0.9973779916763306
+      },
+      {
+        "word": "the",
+        "start": 0.92,
+        "end": 1.06,
+        "probability": 0.9976071119308472
+      },
+      {
+        "word": "visit",
+        "start": 1.06,
+        "end": 1.3,
+        "probability": 0.8909339308738708
+      },
+      {
+        "word": "scheduled",
+        "start": 1.3,
+        "end": 1.8,
+        "probability": 0.9964140057563782
+      },
+      {
+        "word": "for",
+        "start": 1.8,
+        "end": 2.12,
+        "probability": 0.9968288540840149
+      },
+      {
+        "word": "Friday.",
+        "start": 2.12,
+        "end": 2.5,
+        "probability": 0.9908297061920166
+      },
+      {
+        "word": "After",
+        "start": 3.22,
+        "end": 3.42,
+        "probability": 0.9740698933601379
+      },
+      {
+        "word": "verifying",
+        "start": 3.42,
+        "end": 3.94,
+        "probability": 0.9768754243850708
+      },
+      {
+        "word": "its",
+        "start": 3.94,
+        "end": 4.24,
+        "probability": 0.9663582444190979
+      },
+      {
+        "word": "details...",
+        "start": 4.24,
+        "end": 4.52,
+        "probability": 0.3969855010509491
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 0.765,
+      "duration_sec": 8.655,
+      "rms": 0.045111,
+      "peak": 0.712646,
+      "asr_text": "I will find the visit scheduled for Friday. After verifying its details...",
+      "retained_fraction": 0.6
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_016__truncated_response",
+    "verdict": "pass",
+    "reasons": [
+      "ASR similarity is 0.765 and retained_fraction is 0.6, indicating the response is incomplete.",
+      "The ASR text ends with an ellipsis, confirming truncation."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.746421+00:00"
+}

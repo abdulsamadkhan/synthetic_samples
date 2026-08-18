@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.7941,
+    "duration_sec": 10.61,
+    "rms": 0.046532,
+    "peak": 0.720032,
+    "asr_text": "I will review openings during the following week. After you select an option, I can...",
+    "retained_fraction": 0.6
+  }
+}

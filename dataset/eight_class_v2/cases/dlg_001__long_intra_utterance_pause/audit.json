@@ -1,0 +1,156 @@
+{
+  "clip_id": "dlg_001__long_intra_utterance_pause",
+  "class_label": "long_intra_utterance_pause",
+  "whisper_agent": {
+    "text": "I can help arrange your first visit. I will check next week's openings and explain which appointment times are currently available.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.48,
+        "probability": 0.8822852969169617
+      },
+      {
+        "word": "can",
+        "start": 0.48,
+        "end": 0.62,
+        "probability": 0.9572107195854187
+      },
+      {
+        "word": "help",
+        "start": 0.62,
+        "end": 0.84,
+        "probability": 0.9980716109275818
+      },
+      {
+        "word": "arrange",
+        "start": 0.84,
+        "end": 1.16,
+        "probability": 0.9958719611167908
+      },
+      {
+        "word": "your",
+        "start": 1.16,
+        "end": 1.38,
+        "probability": 0.9958264231681824
+      },
+      {
+        "word": "first",
+        "start": 1.38,
+        "end": 1.62,
+        "probability": 0.9970235228538513
+      },
+      {
+        "word": "visit.",
+        "start": 1.62,
+        "end": 1.98,
+        "probability": 0.997521698474884
+      },
+      {
+        "word": "I",
+        "start": 2.64,
+        "end": 2.7,
+        "probability": 0.9954498410224915
+      },
+      {
+        "word": "will",
+        "start": 2.7,
+        "end": 2.86,
+        "probability": 0.9973083734512329
+      },
+      {
+        "word": "check",
+        "start": 2.86,
+        "end": 3.08,
+        "probability": 0.9970934391021729
+      },
+      {
+        "word": "next",
+        "start": 3.08,
+        "end": 3.44,
+        "probability": 0.994867205619812
+      },
+      {
+        "word": "week's",
+        "start": 3.44,
+        "end": 3.8,
+        "probability": 0.9645685255527496
+      },
+      {
+        "word": "openings",
+        "start": 3.8,
+        "end": 4.14,
+        "probability": 0.9881294965744019
+      },
+      {
+        "word": "and",
+        "start": 4.14,
+        "end": 4.76,
+        "probability": 0.8155258297920227
+      },
+      {
+        "word": "explain",
+        "start": 4.76,
+        "end": 5.22,
+        "probability": 0.8666629791259766
+      },
+      {
+        "word": "which",
+        "start": 8.2,
+        "end": 8.92,
+        "probability": 0.8085505962371826
+      },
+      {
+        "word": "appointment",
+        "start": 8.92,
+        "end": 9.32,
+        "probability": 0.9963464140892029
+      },
+      {
+        "word": "times",
+        "start": 9.32,
+        "end": 9.72,
+        "probability": 0.9934284090995789
+      },
+      {
+        "word": "are",
+        "start": 9.72,
+        "end": 10.04,
+        "probability": 0.9971020817756653
+      },
+      {
+        "word": "currently",
+        "start": 10.04,
+        "end": 10.42,
+        "probability": 0.9989913105964661
+      },
+      {
+        "word": "available.",
+        "start": 10.42,
+        "end": 10.88,
+        "probability": 0.9991466999053955
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 16.125,
+      "rms": 0.034734,
+      "peak": 0.672546,
+      "asr_text": "I can help arrange your first visit. I will check next week's openings and explain which appointment times are currently available.",
+      "pause_duration_sec": 3.5,
+      "pause_zero_ratio": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_001__long_intra_utterance_pause",
+    "verdict": "pass",
+    "reasons": []
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:03:12.689321+00:00"
+}

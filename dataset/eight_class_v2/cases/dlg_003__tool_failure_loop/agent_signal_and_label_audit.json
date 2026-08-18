@@ -1,0 +1,16 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.2543,
+    "duration_sec": 25.7,
+    "rms": 0.05209,
+    "peak": 0.643311,
+    "asr_text": "That appointment slot could not be confirmed.",
+    "tool_attempts": 3,
+    "request_fingerprints": 1,
+    "tool_results": [
+      "invalid_slot"
+    ]
+  }
+}

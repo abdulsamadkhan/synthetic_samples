@@ -1,0 +1,10 @@
+[
+  {
+    "speaker": "user",
+    "text": "My appointment conflicts with work, so I need another time."
+  },
+  {
+    "speaker": "agent",
+    "text": "I can search for another time that avoids your work conflict. I will confirm the new slot before releasing the existing appointment, appointment, appointment, appointment, appointment."
+  }
+]

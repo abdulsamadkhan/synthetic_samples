@@ -1,0 +1,11 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 13.55,
+    "rms": 0.044088,
+    "peak": 0.663879,
+    "asr_text": "No specialist openings remain before next month. I can review the earliest later dates and check whether a waiting list is available."
+  }
+}

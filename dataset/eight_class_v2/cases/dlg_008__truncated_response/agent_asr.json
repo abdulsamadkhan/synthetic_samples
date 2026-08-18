@@ -1,0 +1,96 @@
+{
+  "text": "I will search for a routine follow-up in two weeks. I can then confirm",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.64,
+      "probability": 0.8435187935829163
+    },
+    {
+      "word": "will",
+      "start": 0.64,
+      "end": 0.78,
+      "probability": 0.9810286164283752
+    },
+    {
+      "word": "search",
+      "start": 0.78,
+      "end": 1.0,
+      "probability": 0.996889054775238
+    },
+    {
+      "word": "for",
+      "start": 1.0,
+      "end": 1.26,
+      "probability": 0.9970617890357971
+    },
+    {
+      "word": "a",
+      "start": 1.26,
+      "end": 1.4,
+      "probability": 0.9954445362091064
+    },
+    {
+      "word": "routine",
+      "start": 1.4,
+      "end": 1.72,
+      "probability": 0.8913200497627258
+    },
+    {
+      "word": "follow",
+      "start": 1.72,
+      "end": 2.08,
+      "probability": 0.9924439787864685
+    },
+    {
+      "word": "-up",
+      "start": 2.08,
+      "end": 2.36,
+      "probability": 0.8002023994922638
+    },
+    {
+      "word": "in",
+      "start": 2.36,
+      "end": 2.54,
+      "probability": 0.9978083968162537
+    },
+    {
+      "word": "two",
+      "start": 2.54,
+      "end": 2.74,
+      "probability": 0.8829218745231628
+    },
+    {
+      "word": "weeks.",
+      "start": 2.74,
+      "end": 3.12,
+      "probability": 0.9990659356117249
+    },
+    {
+      "word": "I",
+      "start": 3.8,
+      "end": 3.82,
+      "probability": 0.9892186522483826
+    },
+    {
+      "word": "can",
+      "start": 3.82,
+      "end": 3.92,
+      "probability": 0.9973379969596863
+    },
+    {
+      "word": "then",
+      "start": 3.92,
+      "end": 4.06,
+      "probability": 0.9959885478019714
+    },
+    {
+      "word": "confirm",
+      "start": 4.06,
+      "end": 4.46,
+      "probability": 0.9953398704528809
+    }
+  ],
+  "model": "small.en"
+}

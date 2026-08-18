@@ -1,0 +1,96 @@
+{
+  "text": "I will look for weekday morning consultations. After reviewing the schedule, I can confre-",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.62,
+      "probability": 0.8265411853790283
+    },
+    {
+      "word": "will",
+      "start": 0.62,
+      "end": 0.74,
+      "probability": 0.9869683384895325
+    },
+    {
+      "word": "look",
+      "start": 0.74,
+      "end": 0.9,
+      "probability": 0.9956306219100952
+    },
+    {
+      "word": "for",
+      "start": 0.9,
+      "end": 1.12,
+      "probability": 0.9989150762557983
+    },
+    {
+      "word": "weekday",
+      "start": 1.12,
+      "end": 1.5,
+      "probability": 0.9719325304031372
+    },
+    {
+      "word": "morning",
+      "start": 1.5,
+      "end": 1.88,
+      "probability": 0.9507744908332825
+    },
+    {
+      "word": "consultations.",
+      "start": 1.88,
+      "end": 2.66,
+      "probability": 0.985008716583252
+    },
+    {
+      "word": "After",
+      "start": 3.62,
+      "end": 3.74,
+      "probability": 0.9940639138221741
+    },
+    {
+      "word": "reviewing",
+      "start": 3.74,
+      "end": 4.1,
+      "probability": 0.9973992109298706
+    },
+    {
+      "word": "the",
+      "start": 4.1,
+      "end": 4.34,
+      "probability": 0.9977299571037292
+    },
+    {
+      "word": "schedule,",
+      "start": 4.34,
+      "end": 4.7,
+      "probability": 0.99808669090271
+    },
+    {
+      "word": "I",
+      "start": 5.18,
+      "end": 5.24,
+      "probability": 0.9933967590332031
+    },
+    {
+      "word": "can",
+      "start": 5.24,
+      "end": 5.38,
+      "probability": 0.9958283305168152
+    },
+    {
+      "word": "confre",
+      "start": 5.38,
+      "end": 5.56,
+      "probability": 0.39337824285030365
+    },
+    {
+      "word": "-",
+      "start": 5.56,
+      "end": 5.56,
+      "probability": 0.5038647651672363
+    }
+  ],
+  "model": "small.en"
+}

@@ -1,0 +1,162 @@
+{
+  "clip_id": "dlg_017__long_intra_utterance_pause",
+  "class_label": "long_intra_utterance_pause",
+  "whisper_agent": {
+    "text": "There are no late Friday openings this week. I can check nearby dates or add your preferred time to the waiting list.",
+    "words": [
+      {
+        "word": "There",
+        "start": 0.0,
+        "end": 0.6,
+        "probability": 0.918303906917572
+      },
+      {
+        "word": "are",
+        "start": 0.6,
+        "end": 0.7,
+        "probability": 0.9972062706947327
+      },
+      {
+        "word": "no",
+        "start": 0.7,
+        "end": 0.86,
+        "probability": 0.9969568252563477
+      },
+      {
+        "word": "late",
+        "start": 0.86,
+        "end": 1.14,
+        "probability": 0.9374881386756897
+      },
+      {
+        "word": "Friday",
+        "start": 1.14,
+        "end": 1.58,
+        "probability": 0.9291824698448181
+      },
+      {
+        "word": "openings",
+        "start": 1.58,
+        "end": 2.02,
+        "probability": 0.9709542989730835
+      },
+      {
+        "word": "this",
+        "start": 2.02,
+        "end": 2.36,
+        "probability": 0.9964742064476013
+      },
+      {
+        "word": "week.",
+        "start": 2.36,
+        "end": 2.68,
+        "probability": 0.9975031018257141
+      },
+      {
+        "word": "I",
+        "start": 6.42,
+        "end": 6.84,
+        "probability": 0.9937040209770203
+      },
+      {
+        "word": "can",
+        "start": 6.84,
+        "end": 6.96,
+        "probability": 0.9991040825843811
+      },
+      {
+        "word": "check",
+        "start": 6.96,
+        "end": 7.24,
+        "probability": 0.9968361854553223
+      },
+      {
+        "word": "nearby",
+        "start": 7.24,
+        "end": 7.58,
+        "probability": 0.9651437997817993
+      },
+      {
+        "word": "dates",
+        "start": 7.58,
+        "end": 8.0,
+        "probability": 0.994950532913208
+      },
+      {
+        "word": "or",
+        "start": 8.0,
+        "end": 8.44,
+        "probability": 0.8163653016090393
+      },
+      {
+        "word": "add",
+        "start": 8.44,
+        "end": 8.7,
+        "probability": 0.9954582452774048
+      },
+      {
+        "word": "your",
+        "start": 8.7,
+        "end": 8.84,
+        "probability": 0.9969152212142944
+      },
+      {
+        "word": "preferred",
+        "start": 8.84,
+        "end": 9.16,
+        "probability": 0.9808474779129028
+      },
+      {
+        "word": "time",
+        "start": 9.16,
+        "end": 9.56,
+        "probability": 0.9986253976821899
+      },
+      {
+        "word": "to",
+        "start": 9.56,
+        "end": 9.78,
+        "probability": 0.9980390667915344
+      },
+      {
+        "word": "the",
+        "start": 9.78,
+        "end": 9.86,
+        "probability": 0.9975378513336182
+      },
+      {
+        "word": "waiting",
+        "start": 9.86,
+        "end": 10.06,
+        "probability": 0.9833849668502808
+      },
+      {
+        "word": "list.",
+        "start": 10.06,
+        "end": 10.4,
+        "probability": 0.9956725835800171
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 15.775,
+      "rms": 0.027621,
+      "peak": 0.625824,
+      "asr_text": "There are no late Friday openings this week. I can check nearby dates or add your preferred time to the waiting list.",
+      "pause_duration_sec": 3.5,
+      "pause_zero_ratio": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_017__long_intra_utterance_pause",
+    "verdict": "pass",
+    "reasons": []
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.747599+00:00"
+}

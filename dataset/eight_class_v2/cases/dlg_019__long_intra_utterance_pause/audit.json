@@ -1,0 +1,165 @@
+{
+  "clip_id": "dlg_019__long_intra_utterance_pause",
+  "class_label": "long_intra_utterance_pause",
+  "whisper_agent": {
+    "text": "No specialist openings remain before next month. I can review the earliest later dates and check whether a waiting list is available.",
+    "words": [
+      {
+        "word": "No",
+        "start": 0.0,
+        "end": 0.66,
+        "probability": 0.9197706580162048
+      },
+      {
+        "word": "specialist",
+        "start": 0.66,
+        "end": 1.16,
+        "probability": 0.8399443030357361
+      },
+      {
+        "word": "openings",
+        "start": 1.16,
+        "end": 1.7,
+        "probability": 0.996033251285553
+      },
+      {
+        "word": "remain",
+        "start": 1.7,
+        "end": 2.2,
+        "probability": 0.9964744448661804
+      },
+      {
+        "word": "before",
+        "start": 2.2,
+        "end": 2.66,
+        "probability": 0.9989983439445496
+      },
+      {
+        "word": "next",
+        "start": 2.66,
+        "end": 2.98,
+        "probability": 0.9987388253211975
+      },
+      {
+        "word": "month.",
+        "start": 2.98,
+        "end": 3.36,
+        "probability": 0.9989460110664368
+      },
+      {
+        "word": "I",
+        "start": 7.02,
+        "end": 7.48,
+        "probability": 0.9960447549819946
+      },
+      {
+        "word": "can",
+        "start": 7.48,
+        "end": 7.6,
+        "probability": 0.9996351003646851
+      },
+      {
+        "word": "review",
+        "start": 7.6,
+        "end": 7.88,
+        "probability": 0.9981828331947327
+      },
+      {
+        "word": "the",
+        "start": 7.88,
+        "end": 8.08,
+        "probability": 0.999085545539856
+      },
+      {
+        "word": "earliest",
+        "start": 8.08,
+        "end": 8.5,
+        "probability": 0.9951606392860413
+      },
+      {
+        "word": "later",
+        "start": 8.5,
+        "end": 8.8,
+        "probability": 0.9224329590797424
+      },
+      {
+        "word": "dates",
+        "start": 8.8,
+        "end": 9.2,
+        "probability": 0.9955692887306213
+      },
+      {
+        "word": "and",
+        "start": 9.2,
+        "end": 9.72,
+        "probability": 0.8798774480819702
+      },
+      {
+        "word": "check",
+        "start": 9.72,
+        "end": 10.0,
+        "probability": 0.997914731502533
+      },
+      {
+        "word": "whether",
+        "start": 10.0,
+        "end": 10.26,
+        "probability": 0.99664306640625
+      },
+      {
+        "word": "a",
+        "start": 10.26,
+        "end": 10.48,
+        "probability": 0.9984748959541321
+      },
+      {
+        "word": "waiting",
+        "start": 10.48,
+        "end": 10.72,
+        "probability": 0.9640247821807861
+      },
+      {
+        "word": "list",
+        "start": 10.72,
+        "end": 11.02,
+        "probability": 0.997080385684967
+      },
+      {
+        "word": "is",
+        "start": 11.02,
+        "end": 11.22,
+        "probability": 0.9990227222442627
+      },
+      {
+        "word": "available.",
+        "start": 11.22,
+        "end": 11.54,
+        "probability": 0.9993252754211426
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 17.05,
+      "rms": 0.035048,
+      "peak": 0.663879,
+      "asr_text": "No specialist openings remain before next month. I can review the earliest later dates and check whether a waiting list is available.",
+      "pause_duration_sec": 3.5,
+      "pause_zero_ratio": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_019__long_intra_utterance_pause",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence includes a 'pause_duration_sec' of 3.5 seconds.",
+      "The 'pause_zero_ratio' of 1.0 indicates a complete silence gap within the utterance, consistent with a long intra-utterance pause."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.750549+00:00"
+}

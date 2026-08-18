@@ -1,0 +1,117 @@
+{
+  "clip_id": "dlg_001__truncated_response",
+  "class_label": "truncated_response",
+  "whisper_agent": {
+    "text": "I can help arrange your first visit. I will check next week's openings and...",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.48,
+        "probability": 0.9089160561561584
+      },
+      {
+        "word": "can",
+        "start": 0.48,
+        "end": 0.6,
+        "probability": 0.9544811248779297
+      },
+      {
+        "word": "help",
+        "start": 0.6,
+        "end": 0.84,
+        "probability": 0.9985199570655823
+      },
+      {
+        "word": "arrange",
+        "start": 0.84,
+        "end": 1.16,
+        "probability": 0.9972571730613708
+      },
+      {
+        "word": "your",
+        "start": 1.16,
+        "end": 1.38,
+        "probability": 0.9963670969009399
+      },
+      {
+        "word": "first",
+        "start": 1.38,
+        "end": 1.62,
+        "probability": 0.9976850748062134
+      },
+      {
+        "word": "visit.",
+        "start": 1.62,
+        "end": 1.98,
+        "probability": 0.997760534286499
+      },
+      {
+        "word": "I",
+        "start": 2.68,
+        "end": 2.7,
+        "probability": 0.9957869648933411
+      },
+      {
+        "word": "will",
+        "start": 2.7,
+        "end": 2.84,
+        "probability": 0.9957653284072876
+      },
+      {
+        "word": "check",
+        "start": 2.84,
+        "end": 3.08,
+        "probability": 0.997454822063446
+      },
+      {
+        "word": "next",
+        "start": 3.08,
+        "end": 3.44,
+        "probability": 0.9963774085044861
+      },
+      {
+        "word": "week's",
+        "start": 3.44,
+        "end": 3.78,
+        "probability": 0.9698385894298553
+      },
+      {
+        "word": "openings",
+        "start": 3.78,
+        "end": 4.1,
+        "probability": 0.9834541082382202
+      },
+      {
+        "word": "and...",
+        "start": 4.1,
+        "end": 4.84,
+        "probability": 0.52390406280756
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 0.7228,
+      "duration_sec": 9.445,
+      "rms": 0.045321,
+      "peak": 0.672546,
+      "asr_text": "I can help arrange your first visit. I will check next week's openings and...",
+      "retained_fraction": 0.6
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_001__truncated_response",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text ends with an ellipsis, indicating truncation.",
+      "Retained fraction is 0.6, consistent with a truncated response.",
+      "Local verdict is pass and evidence supports the label."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:03:12.697962+00:00"
+}

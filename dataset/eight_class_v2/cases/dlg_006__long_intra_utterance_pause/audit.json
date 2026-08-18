@@ -1,0 +1,165 @@
+{
+  "clip_id": "dlg_006__long_intra_utterance_pause",
+  "class_label": "long_intra_utterance_pause",
+  "whisper_agent": {
+    "text": "I will review next month's follow-up openings. Once we find a convenient option, I can confirm the appointment details with you.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.5,
+        "probability": 0.9542658925056458
+      },
+      {
+        "word": "will",
+        "start": 0.5,
+        "end": 0.64,
+        "probability": 0.9955659508705139
+      },
+      {
+        "word": "review",
+        "start": 0.64,
+        "end": 0.88,
+        "probability": 0.9983876943588257
+      },
+      {
+        "word": "next",
+        "start": 0.88,
+        "end": 1.24,
+        "probability": 0.9927392601966858
+      },
+      {
+        "word": "month's",
+        "start": 1.24,
+        "end": 1.64,
+        "probability": 0.9527775049209595
+      },
+      {
+        "word": "follow",
+        "start": 1.64,
+        "end": 1.84,
+        "probability": 0.9638224840164185
+      },
+      {
+        "word": "-up",
+        "start": 1.84,
+        "end": 2.14,
+        "probability": 0.8590044677257538
+      },
+      {
+        "word": "openings.",
+        "start": 2.14,
+        "end": 2.68,
+        "probability": 0.9862907528877258
+      },
+      {
+        "word": "Once",
+        "start": 6.48,
+        "end": 6.92,
+        "probability": 0.9931231141090393
+      },
+      {
+        "word": "we",
+        "start": 6.92,
+        "end": 7.1,
+        "probability": 0.9988934397697449
+      },
+      {
+        "word": "find",
+        "start": 7.1,
+        "end": 7.32,
+        "probability": 0.998371422290802
+      },
+      {
+        "word": "a",
+        "start": 7.32,
+        "end": 7.46,
+        "probability": 0.9975860118865967
+      },
+      {
+        "word": "convenient",
+        "start": 7.46,
+        "end": 7.82,
+        "probability": 0.9947640895843506
+      },
+      {
+        "word": "option,",
+        "start": 7.82,
+        "end": 8.32,
+        "probability": 0.998660683631897
+      },
+      {
+        "word": "I",
+        "start": 8.62,
+        "end": 8.76,
+        "probability": 0.9968295693397522
+      },
+      {
+        "word": "can",
+        "start": 8.76,
+        "end": 8.88,
+        "probability": 0.9991000890731812
+      },
+      {
+        "word": "confirm",
+        "start": 8.88,
+        "end": 9.26,
+        "probability": 0.9991158843040466
+      },
+      {
+        "word": "the",
+        "start": 9.26,
+        "end": 9.5,
+        "probability": 0.9989175796508789
+      },
+      {
+        "word": "appointment",
+        "start": 9.5,
+        "end": 9.88,
+        "probability": 0.986130952835083
+      },
+      {
+        "word": "details",
+        "start": 9.88,
+        "end": 10.38,
+        "probability": 0.9997298121452332
+      },
+      {
+        "word": "with",
+        "start": 10.38,
+        "end": 10.68,
+        "probability": 0.9991870522499084
+      },
+      {
+        "word": "you.",
+        "start": 10.68,
+        "end": 10.92,
+        "probability": 0.9994899034500122
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 17.325,
+      "rms": 0.039405,
+      "peak": 0.67334,
+      "asr_text": "I will review next month's follow-up openings. Once we find a convenient option, I can confirm the appointment details with you.",
+      "pause_duration_sec": 3.5,
+      "pause_zero_ratio": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_006__long_intra_utterance_pause",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence shows a pause_duration_sec of 3.5s, which is consistent with a long intra-utterance pause.",
+      "ASR text is complete and coherent, matching the expected content for this class."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.706647+00:00"
+}

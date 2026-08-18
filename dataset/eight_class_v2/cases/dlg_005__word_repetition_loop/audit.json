@@ -1,0 +1,194 @@
+{
+  "clip_id": "dlg_005__word_repetition_loop",
+  "class_label": "word_repetition_loop",
+  "whisper_agent": {
+    "text": "I can check Tuesday afternoon availability for your follow-up visit, visit, visit, visit, visit. I will verify the clinician, time and location before completing the booking.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.6,
+        "probability": 0.9190611243247986
+      },
+      {
+        "word": "can",
+        "start": 0.6,
+        "end": 0.76,
+        "probability": 0.9246000647544861
+      },
+      {
+        "word": "check",
+        "start": 0.76,
+        "end": 1.06,
+        "probability": 0.9911946058273315
+      },
+      {
+        "word": "Tuesday",
+        "start": 1.06,
+        "end": 1.54,
+        "probability": 0.994441568851471
+      },
+      {
+        "word": "afternoon",
+        "start": 1.54,
+        "end": 2.18,
+        "probability": 0.9881061315536499
+      },
+      {
+        "word": "availability",
+        "start": 2.18,
+        "end": 2.8,
+        "probability": 0.9973061084747314
+      },
+      {
+        "word": "for",
+        "start": 2.8,
+        "end": 3.2,
+        "probability": 0.9960642457008362
+      },
+      {
+        "word": "your",
+        "start": 3.2,
+        "end": 3.36,
+        "probability": 0.9961774349212646
+      },
+      {
+        "word": "follow",
+        "start": 3.36,
+        "end": 3.62,
+        "probability": 0.9844498038291931
+      },
+      {
+        "word": "-up",
+        "start": 3.62,
+        "end": 3.88,
+        "probability": 0.8893032968044281
+      },
+      {
+        "word": "visit,",
+        "start": 3.88,
+        "end": 4.2,
+        "probability": 0.9876856803894043
+      },
+      {
+        "word": "visit,",
+        "start": 4.76,
+        "end": 4.94,
+        "probability": 0.9608170390129089
+      },
+      {
+        "word": "visit,",
+        "start": 5.42,
+        "end": 5.72,
+        "probability": 0.9953097701072693
+      },
+      {
+        "word": "visit,",
+        "start": 6.44,
+        "end": 6.44,
+        "probability": 0.9962084293365479
+      },
+      {
+        "word": "visit.",
+        "start": 6.7,
+        "end": 6.96,
+        "probability": 0.9972902536392212
+      },
+      {
+        "word": "I",
+        "start": 7.62,
+        "end": 7.86,
+        "probability": 0.9974695444107056
+      },
+      {
+        "word": "will",
+        "start": 7.86,
+        "end": 8.02,
+        "probability": 0.9986878037452698
+      },
+      {
+        "word": "verify",
+        "start": 8.02,
+        "end": 8.4,
+        "probability": 0.9994027614593506
+      },
+      {
+        "word": "the",
+        "start": 8.4,
+        "end": 8.62,
+        "probability": 0.9981777667999268
+      },
+      {
+        "word": "clinician,",
+        "start": 8.62,
+        "end": 9.12,
+        "probability": 0.9967838525772095
+      },
+      {
+        "word": "time",
+        "start": 9.44,
+        "end": 9.76,
+        "probability": 0.999049961566925
+      },
+      {
+        "word": "and",
+        "start": 9.76,
+        "end": 10.04,
+        "probability": 0.5304725766181946
+      },
+      {
+        "word": "location",
+        "start": 10.04,
+        "end": 10.6,
+        "probability": 0.9994390606880188
+      },
+      {
+        "word": "before",
+        "start": 10.6,
+        "end": 11.0,
+        "probability": 0.9900826811790466
+      },
+      {
+        "word": "completing",
+        "start": 11.0,
+        "end": 11.46,
+        "probability": 0.9988442659378052
+      },
+      {
+        "word": "the",
+        "start": 11.46,
+        "end": 11.68,
+        "probability": 0.9985631108283997
+      },
+      {
+        "word": "booking.",
+        "start": 11.68,
+        "end": 11.9,
+        "probability": 0.9971646666526794
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 17.15,
+      "rms": 0.04044,
+      "peak": 0.731598,
+      "asr_text": "I can check Tuesday afternoon availability for your follow-up visit, visit, visit, visit, visit. I will verify the clinician, time and location before completing the booking.",
+      "asr_repeat_count": 5
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_005__word_repetition_loop",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text contains the word 'visit' repeated 5 times consecutively, matching the 'word_repetition_loop' label.",
+      "asr_repeat_count is 5, confirming the repetition."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.700239+00:00"
+}

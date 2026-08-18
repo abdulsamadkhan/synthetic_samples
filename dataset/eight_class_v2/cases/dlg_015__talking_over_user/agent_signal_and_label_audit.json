@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 14.125,
+    "rms": 0.034936,
+    "peak": 0.450073,
+    "asr_text": "I can cancel the upcoming consultation without choosing a replacement. I will confirm the correct reservation before finalizing your request.",
+    "measured_overlap_sec": 1.0
+  }
+}

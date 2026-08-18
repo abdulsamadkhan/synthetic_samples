@@ -1,0 +1,312 @@
+{
+  "text": "I am sorry. The scheduling service did not respond. I will try the same appointment request again. I am sorry, the scheduling service did not respond. I will try the same appointment request again. I am sorry, the scheduling service did not respond. I will try the same appointment request again.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.56,
+      "probability": 0.7822690606117249
+    },
+    {
+      "word": "am",
+      "start": 0.56,
+      "end": 0.68,
+      "probability": 0.9693325757980347
+    },
+    {
+      "word": "sorry.",
+      "start": 0.68,
+      "end": 1.0,
+      "probability": 0.9948481321334839
+    },
+    {
+      "word": "The",
+      "start": 1.48,
+      "end": 1.5,
+      "probability": 0.9607226848602295
+    },
+    {
+      "word": "scheduling",
+      "start": 1.5,
+      "end": 1.88,
+      "probability": 0.9763343334197998
+    },
+    {
+      "word": "service",
+      "start": 1.88,
+      "end": 2.22,
+      "probability": 0.9971818923950195
+    },
+    {
+      "word": "did",
+      "start": 2.22,
+      "end": 2.56,
+      "probability": 0.9981250166893005
+    },
+    {
+      "word": "not",
+      "start": 2.56,
+      "end": 2.74,
+      "probability": 0.9993093013763428
+    },
+    {
+      "word": "respond.",
+      "start": 2.74,
+      "end": 3.14,
+      "probability": 0.9990144968032837
+    },
+    {
+      "word": "I",
+      "start": 3.8,
+      "end": 3.9,
+      "probability": 0.9925697445869446
+    },
+    {
+      "word": "will",
+      "start": 3.9,
+      "end": 4.02,
+      "probability": 0.9979482293128967
+    },
+    {
+      "word": "try",
+      "start": 4.02,
+      "end": 4.26,
+      "probability": 0.9989782571792603
+    },
+    {
+      "word": "the",
+      "start": 4.26,
+      "end": 4.44,
+      "probability": 0.997787594795227
+    },
+    {
+      "word": "same",
+      "start": 4.44,
+      "end": 4.72,
+      "probability": 0.9994282126426697
+    },
+    {
+      "word": "appointment",
+      "start": 4.72,
+      "end": 5.14,
+      "probability": 0.9966453909873962
+    },
+    {
+      "word": "request",
+      "start": 5.14,
+      "end": 5.52,
+      "probability": 0.9979599714279175
+    },
+    {
+      "word": "again.",
+      "start": 5.52,
+      "end": 5.9,
+      "probability": 0.9960119724273682
+    },
+    {
+      "word": "I",
+      "start": 6.920000000000001,
+      "end": 7.62,
+      "probability": 0.7186812162399292
+    },
+    {
+      "word": "am",
+      "start": 7.62,
+      "end": 7.76,
+      "probability": 0.9252598285675049
+    },
+    {
+      "word": "sorry,",
+      "start": 7.76,
+      "end": 8.08,
+      "probability": 0.9933739900588989
+    },
+    {
+      "word": "the",
+      "start": 8.56,
+      "end": 8.6,
+      "probability": 0.9830018877983093
+    },
+    {
+      "word": "scheduling",
+      "start": 8.6,
+      "end": 8.96,
+      "probability": 0.9685760736465454
+    },
+    {
+      "word": "service",
+      "start": 8.96,
+      "end": 9.32,
+      "probability": 0.9968145489692688
+    },
+    {
+      "word": "did",
+      "start": 9.32,
+      "end": 9.66,
+      "probability": 0.9961742758750916
+    },
+    {
+      "word": "not",
+      "start": 9.66,
+      "end": 9.84,
+      "probability": 0.9992294311523438
+    },
+    {
+      "word": "respond.",
+      "start": 9.84,
+      "end": 10.24,
+      "probability": 0.9990947246551514
+    },
+    {
+      "word": "I",
+      "start": 10.82,
+      "end": 11.0,
+      "probability": 0.9937394857406616
+    },
+    {
+      "word": "will",
+      "start": 11.0,
+      "end": 11.12,
+      "probability": 0.9986829161643982
+    },
+    {
+      "word": "try",
+      "start": 11.12,
+      "end": 11.36,
+      "probability": 0.9988688826560974
+    },
+    {
+      "word": "the",
+      "start": 11.36,
+      "end": 11.56,
+      "probability": 0.9979063272476196
+    },
+    {
+      "word": "same",
+      "start": 11.56,
+      "end": 11.82,
+      "probability": 0.9992140531539917
+    },
+    {
+      "word": "appointment",
+      "start": 11.82,
+      "end": 12.28,
+      "probability": 0.997611403465271
+    },
+    {
+      "word": "request",
+      "start": 12.28,
+      "end": 12.64,
+      "probability": 0.9982218146324158
+    },
+    {
+      "word": "again.",
+      "start": 12.64,
+      "end": 13.02,
+      "probability": 0.9978035092353821
+    },
+    {
+      "word": "I",
+      "start": 14.24,
+      "end": 14.74,
+      "probability": 0.9517578482627869
+    },
+    {
+      "word": "am",
+      "start": 14.74,
+      "end": 14.86,
+      "probability": 0.966328501701355
+    },
+    {
+      "word": "sorry,",
+      "start": 14.86,
+      "end": 15.24,
+      "probability": 0.9986680746078491
+    },
+    {
+      "word": "the",
+      "start": 15.62,
+      "end": 15.7,
+      "probability": 0.9986603260040283
+    },
+    {
+      "word": "scheduling",
+      "start": 15.7,
+      "end": 16.06,
+      "probability": 0.9990598559379578
+    },
+    {
+      "word": "service",
+      "start": 16.06,
+      "end": 16.5,
+      "probability": 0.9984025359153748
+    },
+    {
+      "word": "did",
+      "start": 16.5,
+      "end": 16.76,
+      "probability": 0.9983568787574768
+    },
+    {
+      "word": "not",
+      "start": 16.76,
+      "end": 16.96,
+      "probability": 0.999515175819397
+    },
+    {
+      "word": "respond.",
+      "start": 16.96,
+      "end": 17.4,
+      "probability": 0.9986295700073242
+    },
+    {
+      "word": "I",
+      "start": 17.92,
+      "end": 18.12,
+      "probability": 0.9981244206428528
+    },
+    {
+      "word": "will",
+      "start": 18.12,
+      "end": 18.22,
+      "probability": 0.9993150234222412
+    },
+    {
+      "word": "try",
+      "start": 18.22,
+      "end": 18.46,
+      "probability": 0.9991267323493958
+    },
+    {
+      "word": "the",
+      "start": 18.46,
+      "end": 18.64,
+      "probability": 0.998773992061615
+    },
+    {
+      "word": "same",
+      "start": 18.64,
+      "end": 18.94,
+      "probability": 0.9994485974311829
+    },
+    {
+      "word": "appointment",
+      "start": 18.94,
+      "end": 19.4,
+      "probability": 0.9993034601211548
+    },
+    {
+      "word": "request",
+      "start": 19.4,
+      "end": 19.74,
+      "probability": 0.9983320832252502
+    },
+    {
+      "word": "again.",
+      "start": 19.74,
+      "end": 20.12,
+      "probability": 0.998936116695404
+    }
+  ],
+  "model": "small.en"
+}

@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 22.375,
+    "rms": 0.043903,
+    "peak": 0.635193,
+    "asr_text": "I can help cancel Tomorrow Morning's visit. I will verify the booking details and request confirmation before submitting the cancellation. I can help cancel Tomorrow Morning's visit. I will verify the booking details and request confirmation before submitting the cancellation.",
+    "expected_duplicate_similarity": 1.0
+  }
+}

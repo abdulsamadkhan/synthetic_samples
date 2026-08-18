@@ -1,0 +1,10 @@
+[
+  {
+    "speaker": "user",
+    "text": "Could you cancel my upcoming consultation and leave it unbooked?"
+  },
+  {
+    "speaker": "agent",
+    "text": "I can cancel the upcoming consultation without choosing a replacement. I will confirm the correct reservation before finalizing your request."
+  }
+]

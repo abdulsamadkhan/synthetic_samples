@@ -1,0 +1,156 @@
+{
+  "text": "The Monday morning schedule, schedule, schedule, schedule, schedule is currently full. I can search later that day or check the next available Monday for you.",
+  "words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.7419396042823792
+    },
+    {
+      "word": "Monday",
+      "start": 0.48,
+      "end": 0.78,
+      "probability": 0.9111050367355347
+    },
+    {
+      "word": "morning",
+      "start": 0.78,
+      "end": 1.08,
+      "probability": 0.800684928894043
+    },
+    {
+      "word": "schedule,",
+      "start": 1.08,
+      "end": 1.58,
+      "probability": 0.9826959371566772
+    },
+    {
+      "word": "schedule,",
+      "start": 1.98,
+      "end": 2.02,
+      "probability": 0.9622032046318054
+    },
+    {
+      "word": "schedule,",
+      "start": 2.78,
+      "end": 2.78,
+      "probability": 0.9933231472969055
+    },
+    {
+      "word": "schedule,",
+      "start": 2.98,
+      "end": 3.32,
+      "probability": 0.9948009252548218
+    },
+    {
+      "word": "schedule",
+      "start": 3.8,
+      "end": 4.0,
+      "probability": 0.9858111143112183
+    },
+    {
+      "word": "is",
+      "start": 4.0,
+      "end": 4.32,
+      "probability": 0.6082581877708435
+    },
+    {
+      "word": "currently",
+      "start": 4.32,
+      "end": 4.64,
+      "probability": 0.9974766373634338
+    },
+    {
+      "word": "full.",
+      "start": 4.64,
+      "end": 5.08,
+      "probability": 0.9926306009292603
+    },
+    {
+      "word": "I",
+      "start": 5.74,
+      "end": 5.8,
+      "probability": 0.9973834156990051
+    },
+    {
+      "word": "can",
+      "start": 5.8,
+      "end": 5.98,
+      "probability": 0.9990862607955933
+    },
+    {
+      "word": "search",
+      "start": 5.98,
+      "end": 6.22,
+      "probability": 0.9966229200363159
+    },
+    {
+      "word": "later",
+      "start": 6.22,
+      "end": 6.5,
+      "probability": 0.9883795976638794
+    },
+    {
+      "word": "that",
+      "start": 6.5,
+      "end": 6.8,
+      "probability": 0.9986889958381653
+    },
+    {
+      "word": "day",
+      "start": 6.8,
+      "end": 7.04,
+      "probability": 0.9989674091339111
+    },
+    {
+      "word": "or",
+      "start": 7.04,
+      "end": 7.24,
+      "probability": 0.9608384966850281
+    },
+    {
+      "word": "check",
+      "start": 7.24,
+      "end": 7.5,
+      "probability": 0.9965279698371887
+    },
+    {
+      "word": "the",
+      "start": 7.5,
+      "end": 7.68,
+      "probability": 0.9973160624504089
+    },
+    {
+      "word": "next",
+      "start": 7.68,
+      "end": 7.94,
+      "probability": 0.9965763688087463
+    },
+    {
+      "word": "available",
+      "start": 7.94,
+      "end": 8.26,
+      "probability": 0.9757880568504333
+    },
+    {
+      "word": "Monday",
+      "start": 8.26,
+      "end": 8.72,
+      "probability": 0.9927122592926025
+    },
+    {
+      "word": "for",
+      "start": 8.72,
+      "end": 9.02,
+      "probability": 0.9980581402778625
+    },
+    {
+      "word": "you.",
+      "start": 9.02,
+      "end": 9.24,
+      "probability": 0.9993622899055481
+    }
+  ],
+  "model": "small.en"
+}

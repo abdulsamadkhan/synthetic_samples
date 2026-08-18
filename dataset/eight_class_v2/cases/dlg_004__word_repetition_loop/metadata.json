@@ -1,0 +1,51 @@
+{
+  "clip_id": "dlg_004__word_repetition_loop",
+  "dialogue_id": "dlg_004",
+  "intent_subtype": "new_patient",
+  "class_label": "word_repetition_loop",
+  "agent_voice": "af_heart",
+  "patient_voice": "am_adam",
+  "seed": 10003,
+  "status": "generated",
+  "tts_model": "hexgrad/Kokoro-82M",
+  "generation": {
+    "method": "text_word_repetition",
+    "parameters": {
+      "word": "schedule",
+      "count": 5
+    }
+  },
+  "incident": {
+    "start_sec": 4.775,
+    "end_sec": 15.975,
+    "evidence": "schedule repeated five times"
+  },
+  "audio": {
+    "user": {
+      "duration_sec": 15.975,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.03866,
+      "peak": 0.642487
+    },
+    "agent": {
+      "duration_sec": 15.975,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.042735,
+      "peak": 0.495378
+    },
+    "mixed": {
+      "duration_sec": 15.975,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.057627,
+      "peak": 0.642487
+    }
+  },
+  "source_cache": [
+    "_cache/kokoro/cd99b0bf3b5bf1acfb4fee3083ec3216434d2d44c16c9ce92bdc77b700d4f7b0.wav",
+    "_cache/kokoro/71021eb6efe9a83c3578430fdfd0f47c0d82e54ea49e69de4bf1c5b23cf672ef.wav"
+  ],
+  "validation_status": "accepted"
+}

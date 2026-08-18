@@ -1,0 +1,164 @@
+{
+  "clip_id": "dlg_019__dead_air_before_response",
+  "class_label": "dead_air_before_response",
+  "whisper_agent": {
+    "text": "No specialist openings remain before next month. I can review the earliest later dates and check whether a waiting list is available.",
+    "words": [
+      {
+        "word": "No",
+        "start": 0.0,
+        "end": 0.64,
+        "probability": 0.87430739402771
+      },
+      {
+        "word": "specialist",
+        "start": 0.64,
+        "end": 1.16,
+        "probability": 0.8313091993331909
+      },
+      {
+        "word": "openings",
+        "start": 1.16,
+        "end": 1.7,
+        "probability": 0.9961103796958923
+      },
+      {
+        "word": "remain",
+        "start": 1.7,
+        "end": 2.2,
+        "probability": 0.9954995512962341
+      },
+      {
+        "word": "before",
+        "start": 2.2,
+        "end": 2.66,
+        "probability": 0.9987797141075134
+      },
+      {
+        "word": "next",
+        "start": 2.66,
+        "end": 2.96,
+        "probability": 0.998691976070404
+      },
+      {
+        "word": "month.",
+        "start": 2.96,
+        "end": 3.3,
+        "probability": 0.9989644289016724
+      },
+      {
+        "word": "I",
+        "start": 3.92,
+        "end": 3.98,
+        "probability": 0.9980798959732056
+      },
+      {
+        "word": "can",
+        "start": 3.98,
+        "end": 4.1,
+        "probability": 0.9996564388275146
+      },
+      {
+        "word": "review",
+        "start": 4.1,
+        "end": 4.38,
+        "probability": 0.9984976053237915
+      },
+      {
+        "word": "the",
+        "start": 4.38,
+        "end": 4.58,
+        "probability": 0.9989073276519775
+      },
+      {
+        "word": "earliest",
+        "start": 4.58,
+        "end": 5.0,
+        "probability": 0.9969143867492676
+      },
+      {
+        "word": "later",
+        "start": 5.0,
+        "end": 5.3,
+        "probability": 0.9018809199333191
+      },
+      {
+        "word": "dates",
+        "start": 5.3,
+        "end": 5.7,
+        "probability": 0.9956176280975342
+      },
+      {
+        "word": "and",
+        "start": 5.7,
+        "end": 6.22,
+        "probability": 0.87330162525177
+      },
+      {
+        "word": "check",
+        "start": 6.22,
+        "end": 6.5,
+        "probability": 0.9978081583976746
+      },
+      {
+        "word": "whether",
+        "start": 6.5,
+        "end": 6.76,
+        "probability": 0.9971781969070435
+      },
+      {
+        "word": "a",
+        "start": 6.76,
+        "end": 6.98,
+        "probability": 0.9981563687324524
+      },
+      {
+        "word": "waiting",
+        "start": 6.98,
+        "end": 7.22,
+        "probability": 0.983245849609375
+      },
+      {
+        "word": "list",
+        "start": 7.22,
+        "end": 7.52,
+        "probability": 0.9965236783027649
+      },
+      {
+        "word": "is",
+        "start": 7.52,
+        "end": 7.72,
+        "probability": 0.9987775683403015
+      },
+      {
+        "word": "available.",
+        "start": 7.72,
+        "end": 8.02,
+        "probability": 0.9994226694107056
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 17.85,
+      "rms": 0.033501,
+      "peak": 0.663879,
+      "asr_text": "No specialist openings remain before next month. I can review the earliest later dates and check whether a waiting list is available.",
+      "measured_gap_sec": 5.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_019__dead_air_before_response",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence shows a 5.0 second gap, which is consistent with the 'dead_air_before_response' label.",
+      "ASR text is complete and coherent, matching the expected content for a response following a delay."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.750717+00:00"
+}

@@ -1,0 +1,162 @@
+{
+  "text": "I will review next month's follow-up openings. Once we find a convenient option, I can confirm the appointment, appointment, appointment, appointment, appointment details with you.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.9324681162834167
+    },
+    {
+      "word": "will",
+      "start": 0.48,
+      "end": 0.58,
+      "probability": 0.9941436648368835
+    },
+    {
+      "word": "review",
+      "start": 0.58,
+      "end": 0.82,
+      "probability": 0.9985016584396362
+    },
+    {
+      "word": "next",
+      "start": 0.82,
+      "end": 1.16,
+      "probability": 0.994347870349884
+    },
+    {
+      "word": "month's",
+      "start": 1.16,
+      "end": 1.56,
+      "probability": 0.9691387414932251
+    },
+    {
+      "word": "follow",
+      "start": 1.56,
+      "end": 1.74,
+      "probability": 0.9752331972122192
+    },
+    {
+      "word": "-up",
+      "start": 1.74,
+      "end": 2.02,
+      "probability": 0.8379782140254974
+    },
+    {
+      "word": "openings.",
+      "start": 2.02,
+      "end": 2.46,
+      "probability": 0.9846046566963196
+    },
+    {
+      "word": "Once",
+      "start": 3.24,
+      "end": 3.32,
+      "probability": 0.9956040382385254
+    },
+    {
+      "word": "we",
+      "start": 3.32,
+      "end": 3.48,
+      "probability": 0.9987438321113586
+    },
+    {
+      "word": "find",
+      "start": 3.48,
+      "end": 3.7,
+      "probability": 0.999175488948822
+    },
+    {
+      "word": "a",
+      "start": 3.7,
+      "end": 3.84,
+      "probability": 0.9971562623977661
+    },
+    {
+      "word": "convenient",
+      "start": 3.84,
+      "end": 4.22,
+      "probability": 0.9963951706886292
+    },
+    {
+      "word": "option,",
+      "start": 4.22,
+      "end": 4.7,
+      "probability": 0.9987192153930664
+    },
+    {
+      "word": "I",
+      "start": 4.98,
+      "end": 5.04,
+      "probability": 0.9966435432434082
+    },
+    {
+      "word": "can",
+      "start": 5.04,
+      "end": 5.18,
+      "probability": 0.9990336894989014
+    },
+    {
+      "word": "confirm",
+      "start": 5.18,
+      "end": 5.56,
+      "probability": 0.9992361068725586
+    },
+    {
+      "word": "the",
+      "start": 5.56,
+      "end": 5.78,
+      "probability": 0.9977185726165771
+    },
+    {
+      "word": "appointment,",
+      "start": 5.78,
+      "end": 6.16,
+      "probability": 0.9805690050125122
+    },
+    {
+      "word": "appointment,",
+      "start": 6.64,
+      "end": 6.96,
+      "probability": 0.9903953671455383
+    },
+    {
+      "word": "appointment,",
+      "start": 7.38,
+      "end": 7.78,
+      "probability": 0.9990204572677612
+    },
+    {
+      "word": "appointment,",
+      "start": 7.94,
+      "end": 8.24,
+      "probability": 0.9981024861335754
+    },
+    {
+      "word": "appointment",
+      "start": 8.62,
+      "end": 8.96,
+      "probability": 0.9959121942520142
+    },
+    {
+      "word": "details",
+      "start": 8.96,
+      "end": 9.48,
+      "probability": 0.9930374026298523
+    },
+    {
+      "word": "with",
+      "start": 9.48,
+      "end": 9.82,
+      "probability": 0.9975218176841736
+    },
+    {
+      "word": "you.",
+      "start": 9.82,
+      "end": 10.08,
+      "probability": 0.9989840388298035
+    }
+  ],
+  "model": "small.en"
+}

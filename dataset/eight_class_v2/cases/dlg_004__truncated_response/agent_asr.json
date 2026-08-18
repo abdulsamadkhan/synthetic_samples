@@ -1,0 +1,114 @@
+{
+  "text": "I will check the schedule for first-time visits after 3 o'clock. Then, I can al-",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.52,
+      "probability": 0.87823885679245
+    },
+    {
+      "word": "will",
+      "start": 0.52,
+      "end": 0.64,
+      "probability": 0.9878180027008057
+    },
+    {
+      "word": "check",
+      "start": 0.64,
+      "end": 0.88,
+      "probability": 0.9945383667945862
+    },
+    {
+      "word": "the",
+      "start": 0.88,
+      "end": 1.1,
+      "probability": 0.9968172311782837
+    },
+    {
+      "word": "schedule",
+      "start": 1.1,
+      "end": 1.4,
+      "probability": 0.996052086353302
+    },
+    {
+      "word": "for",
+      "start": 1.4,
+      "end": 1.68,
+      "probability": 0.9972808361053467
+    },
+    {
+      "word": "first",
+      "start": 1.68,
+      "end": 1.9,
+      "probability": 0.9908314347267151
+    },
+    {
+      "word": "-time",
+      "start": 1.9,
+      "end": 2.2,
+      "probability": 0.7821736335754395
+    },
+    {
+      "word": "visits",
+      "start": 2.2,
+      "end": 2.52,
+      "probability": 0.9977765679359436
+    },
+    {
+      "word": "after",
+      "start": 2.52,
+      "end": 2.98,
+      "probability": 0.9902275800704956
+    },
+    {
+      "word": "3",
+      "start": 2.98,
+      "end": 3.32,
+      "probability": 0.4060170352458954
+    },
+    {
+      "word": "o",
+      "start": 3.32,
+      "end": 3.42,
+      "probability": 0.9511876106262207
+    },
+    {
+      "word": "'clock.",
+      "start": 3.42,
+      "end": 3.8,
+      "probability": 0.9890579879283905
+    },
+    {
+      "word": "Then,",
+      "start": 4.44,
+      "end": 4.64,
+      "probability": 0.9829655289649963
+    },
+    {
+      "word": "I",
+      "start": 4.9,
+      "end": 4.98,
+      "probability": 0.9950704574584961
+    },
+    {
+      "word": "can",
+      "start": 4.98,
+      "end": 5.1,
+      "probability": 0.9856670498847961
+    },
+    {
+      "word": "al",
+      "start": 5.1,
+      "end": 5.2,
+      "probability": 0.14227762818336487
+    },
+    {
+      "word": "-",
+      "start": 5.2,
+      "end": 5.2,
+      "probability": 0.22108593583106995
+    }
+  ],
+  "model": "small.en"
+}

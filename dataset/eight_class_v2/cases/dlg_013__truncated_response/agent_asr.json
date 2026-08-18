@@ -1,0 +1,102 @@
+{
+  "text": "I can help cancel tomorrow morning's visit. I will verify the booking details and reco-",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.5,
+      "probability": 0.9113183617591858
+    },
+    {
+      "word": "can",
+      "start": 0.5,
+      "end": 0.64,
+      "probability": 0.947698712348938
+    },
+    {
+      "word": "help",
+      "start": 0.64,
+      "end": 0.86,
+      "probability": 0.9986804127693176
+    },
+    {
+      "word": "cancel",
+      "start": 0.86,
+      "end": 1.34,
+      "probability": 0.992631196975708
+    },
+    {
+      "word": "tomorrow",
+      "start": 1.34,
+      "end": 1.76,
+      "probability": 0.9603311419487
+    },
+    {
+      "word": "morning's",
+      "start": 1.76,
+      "end": 2.38,
+      "probability": 0.9861197769641876
+    },
+    {
+      "word": "visit.",
+      "start": 2.38,
+      "end": 2.66,
+      "probability": 0.9984332919120789
+    },
+    {
+      "word": "I",
+      "start": 3.4,
+      "end": 3.44,
+      "probability": 0.9967989921569824
+    },
+    {
+      "word": "will",
+      "start": 3.44,
+      "end": 3.58,
+      "probability": 0.9982777833938599
+    },
+    {
+      "word": "verify",
+      "start": 3.58,
+      "end": 3.96,
+      "probability": 0.9992250204086304
+    },
+    {
+      "word": "the",
+      "start": 3.96,
+      "end": 4.18,
+      "probability": 0.9990506768226624
+    },
+    {
+      "word": "booking",
+      "start": 4.18,
+      "end": 4.44,
+      "probability": 0.9970327615737915
+    },
+    {
+      "word": "details",
+      "start": 4.44,
+      "end": 4.9,
+      "probability": 0.9996429681777954
+    },
+    {
+      "word": "and",
+      "start": 4.9,
+      "end": 5.36,
+      "probability": 0.8884752988815308
+    },
+    {
+      "word": "reco",
+      "start": 5.36,
+      "end": 5.44,
+      "probability": 0.19647962599992752
+    },
+    {
+      "word": "-",
+      "start": 5.44,
+      "end": 5.44,
+      "probability": 0.4304388761520386
+    }
+  ],
+  "model": "small.en"
+}

@@ -1,0 +1,109 @@
+{
+  "clip_id": "dlg_017__truncated_response",
+  "class_label": "truncated_response",
+  "whisper_agent": {
+    "text": "There are no late Friday openings this week. I can check nearby dates.",
+    "words": [
+      {
+        "word": "There",
+        "start": 0.0,
+        "end": 0.6,
+        "probability": 0.8415664434432983
+      },
+      {
+        "word": "are",
+        "start": 0.6,
+        "end": 0.7,
+        "probability": 0.9959461092948914
+      },
+      {
+        "word": "no",
+        "start": 0.7,
+        "end": 0.86,
+        "probability": 0.9960350394248962
+      },
+      {
+        "word": "late",
+        "start": 0.86,
+        "end": 1.14,
+        "probability": 0.9473583698272705
+      },
+      {
+        "word": "Friday",
+        "start": 1.14,
+        "end": 1.58,
+        "probability": 0.9098884463310242
+      },
+      {
+        "word": "openings",
+        "start": 1.58,
+        "end": 2.0,
+        "probability": 0.9559702277183533
+      },
+      {
+        "word": "this",
+        "start": 2.0,
+        "end": 2.36,
+        "probability": 0.9946594834327698
+      },
+      {
+        "word": "week.",
+        "start": 2.36,
+        "end": 2.64,
+        "probability": 0.996131420135498
+      },
+      {
+        "word": "I",
+        "start": 3.3,
+        "end": 3.34,
+        "probability": 0.9928857684135437
+      },
+      {
+        "word": "can",
+        "start": 3.34,
+        "end": 3.46,
+        "probability": 0.9988190531730652
+      },
+      {
+        "word": "check",
+        "start": 3.46,
+        "end": 3.74,
+        "probability": 0.9963043928146362
+      },
+      {
+        "word": "nearby",
+        "start": 3.74,
+        "end": 4.1,
+        "probability": 0.9795746207237244
+      },
+      {
+        "word": "dates.",
+        "start": 4.1,
+        "end": 4.44,
+        "probability": 0.991070032119751
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 0.7432,
+      "duration_sec": 9.295,
+      "rms": 0.03466,
+      "peak": 0.476471,
+      "asr_text": "There are no late Friday openings this week. I can check nearby dates.",
+      "retained_fraction": 0.6
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_017__truncated_response",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence supports truncated_response label: retained_fraction is 0.6, indicating incomplete content, and asr_similarity is low (0.7432), consistent with a truncated or incomplete utterance."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.747937+00:00"
+}

@@ -1,0 +1,169 @@
+{
+  "clip_id": "dlg_014__normal",
+  "class_label": "normal",
+  "whisper_agent": {
+    "text": "I will locate the booking at the end of this month. Once you confirm it, I can remove that visit from the schedule.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.64,
+        "probability": 0.8594076633453369
+      },
+      {
+        "word": "will",
+        "start": 0.64,
+        "end": 0.82,
+        "probability": 0.9853223562240601
+      },
+      {
+        "word": "locate",
+        "start": 0.82,
+        "end": 1.2,
+        "probability": 0.9973861575126648
+      },
+      {
+        "word": "the",
+        "start": 1.2,
+        "end": 1.4,
+        "probability": 0.9977261424064636
+      },
+      {
+        "word": "booking",
+        "start": 1.4,
+        "end": 1.64,
+        "probability": 0.9918179512023926
+      },
+      {
+        "word": "at",
+        "start": 1.64,
+        "end": 1.88,
+        "probability": 0.9968770742416382
+      },
+      {
+        "word": "the",
+        "start": 1.88,
+        "end": 1.98,
+        "probability": 0.9991829991340637
+      },
+      {
+        "word": "end",
+        "start": 1.98,
+        "end": 2.2,
+        "probability": 0.9994687438011169
+      },
+      {
+        "word": "of",
+        "start": 2.2,
+        "end": 2.34,
+        "probability": 0.9966133236885071
+      },
+      {
+        "word": "this",
+        "start": 2.34,
+        "end": 2.48,
+        "probability": 0.9908155202865601
+      },
+      {
+        "word": "month.",
+        "start": 2.48,
+        "end": 2.8,
+        "probability": 0.9988961219787598
+      },
+      {
+        "word": "Once",
+        "start": 3.38,
+        "end": 3.52,
+        "probability": 0.9960407018661499
+      },
+      {
+        "word": "you",
+        "start": 3.52,
+        "end": 3.7,
+        "probability": 0.9991580247879028
+      },
+      {
+        "word": "confirm",
+        "start": 3.7,
+        "end": 4.06,
+        "probability": 0.997689962387085
+      },
+      {
+        "word": "it,",
+        "start": 4.06,
+        "end": 4.36,
+        "probability": 0.9977037310600281
+      },
+      {
+        "word": "I",
+        "start": 4.68,
+        "end": 4.8,
+        "probability": 0.9966709017753601
+      },
+      {
+        "word": "can",
+        "start": 4.8,
+        "end": 4.94,
+        "probability": 0.9985791444778442
+      },
+      {
+        "word": "remove",
+        "start": 4.94,
+        "end": 5.28,
+        "probability": 0.9988610744476318
+      },
+      {
+        "word": "that",
+        "start": 5.28,
+        "end": 5.6,
+        "probability": 0.9927196502685547
+      },
+      {
+        "word": "visit",
+        "start": 5.6,
+        "end": 5.9,
+        "probability": 0.9856764078140259
+      },
+      {
+        "word": "from",
+        "start": 5.9,
+        "end": 6.18,
+        "probability": 0.9983012676239014
+      },
+      {
+        "word": "the",
+        "start": 6.18,
+        "end": 6.34,
+        "probability": 0.9982220530509949
+      },
+      {
+        "word": "schedule.",
+        "start": 6.34,
+        "end": 6.64,
+        "probability": 0.9601007103919983
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 12.075,
+      "rms": 0.035983,
+      "peak": 0.540771,
+      "asr_text": "I will locate the booking at the end of this month. Once you confirm it, I can remove that visit from the schedule."
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_014__normal",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text is coherent and contains no repetition or anomalies.",
+      "No evidence of tool failures, pauses, or repetition loops is present."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.741626+00:00"
+}

@@ -1,0 +1,164 @@
+{
+  "clip_id": "dlg_006__dead_air_before_response",
+  "class_label": "dead_air_before_response",
+  "whisper_agent": {
+    "text": "I will review next month's follow-up openings. Once we find a convenient option, I can confirm the appointment details with you.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.5,
+        "probability": 0.9340288043022156
+      },
+      {
+        "word": "will",
+        "start": 0.5,
+        "end": 0.62,
+        "probability": 0.9948899745941162
+      },
+      {
+        "word": "review",
+        "start": 0.62,
+        "end": 0.88,
+        "probability": 0.9984859824180603
+      },
+      {
+        "word": "next",
+        "start": 0.88,
+        "end": 1.24,
+        "probability": 0.9945976734161377
+      },
+      {
+        "word": "month's",
+        "start": 1.24,
+        "end": 1.62,
+        "probability": 0.9585824906826019
+      },
+      {
+        "word": "follow",
+        "start": 1.62,
+        "end": 1.84,
+        "probability": 0.9667693972587585
+      },
+      {
+        "word": "-up",
+        "start": 1.84,
+        "end": 2.14,
+        "probability": 0.8380469977855682
+      },
+      {
+        "word": "openings.",
+        "start": 2.14,
+        "end": 2.58,
+        "probability": 0.9867095351219177
+      },
+      {
+        "word": "Once",
+        "start": 3.32,
+        "end": 3.42,
+        "probability": 0.9964913725852966
+      },
+      {
+        "word": "we",
+        "start": 3.42,
+        "end": 3.6,
+        "probability": 0.9991872906684875
+      },
+      {
+        "word": "find",
+        "start": 3.6,
+        "end": 3.82,
+        "probability": 0.9991889595985413
+      },
+      {
+        "word": "a",
+        "start": 3.82,
+        "end": 3.96,
+        "probability": 0.997931957244873
+      },
+      {
+        "word": "convenient",
+        "start": 3.96,
+        "end": 4.34,
+        "probability": 0.9963415265083313
+      },
+      {
+        "word": "option,",
+        "start": 4.34,
+        "end": 4.82,
+        "probability": 0.9985414743423462
+      },
+      {
+        "word": "I",
+        "start": 5.16,
+        "end": 5.26,
+        "probability": 0.9961135387420654
+      },
+      {
+        "word": "can",
+        "start": 5.26,
+        "end": 5.38,
+        "probability": 0.999038577079773
+      },
+      {
+        "word": "confirm",
+        "start": 5.38,
+        "end": 5.78,
+        "probability": 0.9990856647491455
+      },
+      {
+        "word": "the",
+        "start": 5.78,
+        "end": 5.98,
+        "probability": 0.9989066123962402
+      },
+      {
+        "word": "appointment",
+        "start": 5.98,
+        "end": 6.36,
+        "probability": 0.9907412528991699
+      },
+      {
+        "word": "details",
+        "start": 6.36,
+        "end": 6.88,
+        "probability": 0.9997836947441101
+      },
+      {
+        "word": "with",
+        "start": 6.88,
+        "end": 7.18,
+        "probability": 0.9991918206214905
+      },
+      {
+        "word": "you.",
+        "start": 7.18,
+        "end": 7.42,
+        "probability": 0.9996041655540466
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 18.125,
+      "rms": 0.037734,
+      "peak": 0.67334,
+      "asr_text": "I will review next month's follow-up openings. Once we find a convenient option, I can confirm the appointment details with you.",
+      "measured_gap_sec": 5.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_006__dead_air_before_response",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence shows a measured_gap_sec of 5.0s, which is consistent with dead air before a response.",
+      "ASR text is complete and coherent, matching the expected content for this class."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.707156+00:00"
+}

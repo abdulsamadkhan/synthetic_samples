@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 16.375,
+    "rms": 0.026593,
+    "peak": 0.540771,
+    "asr_text": "I will locate the booking at the end of this month. Once you confirm it, I can remove that visit from the schedule.",
+    "measured_gap_sec": 5.0
+  }
+}

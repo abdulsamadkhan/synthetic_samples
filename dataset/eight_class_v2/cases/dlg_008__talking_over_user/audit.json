@@ -1,0 +1,175 @@
+{
+  "clip_id": "dlg_008__talking_over_user",
+  "class_label": "talking_over_user",
+  "whisper_agent": {
+    "text": "I will search for a routine follow-up in two weeks. I can then confirm the date and time that best match your request.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.64,
+        "probability": 0.9303984045982361
+      },
+      {
+        "word": "will",
+        "start": 0.64,
+        "end": 0.8,
+        "probability": 0.9924894571304321
+      },
+      {
+        "word": "search",
+        "start": 0.8,
+        "end": 1.0,
+        "probability": 0.9985159039497375
+      },
+      {
+        "word": "for",
+        "start": 1.0,
+        "end": 1.26,
+        "probability": 0.9980214834213257
+      },
+      {
+        "word": "a",
+        "start": 1.26,
+        "end": 1.42,
+        "probability": 0.9961901903152466
+      },
+      {
+        "word": "routine",
+        "start": 1.42,
+        "end": 1.72,
+        "probability": 0.8555595278739929
+      },
+      {
+        "word": "follow",
+        "start": 1.72,
+        "end": 2.08,
+        "probability": 0.9946157336235046
+      },
+      {
+        "word": "-up",
+        "start": 2.08,
+        "end": 2.36,
+        "probability": 0.8511297404766083
+      },
+      {
+        "word": "in",
+        "start": 2.36,
+        "end": 2.54,
+        "probability": 0.998348593711853
+      },
+      {
+        "word": "two",
+        "start": 2.54,
+        "end": 2.74,
+        "probability": 0.8832115530967712
+      },
+      {
+        "word": "weeks.",
+        "start": 2.74,
+        "end": 3.1,
+        "probability": 0.999103307723999
+      },
+      {
+        "word": "I",
+        "start": 3.66,
+        "end": 3.82,
+        "probability": 0.9969590902328491
+      },
+      {
+        "word": "can",
+        "start": 3.82,
+        "end": 3.92,
+        "probability": 0.9984322190284729
+      },
+      {
+        "word": "then",
+        "start": 3.92,
+        "end": 4.06,
+        "probability": 0.9957996010780334
+      },
+      {
+        "word": "confirm",
+        "start": 4.06,
+        "end": 4.46,
+        "probability": 0.9992524981498718
+      },
+      {
+        "word": "the",
+        "start": 4.46,
+        "end": 4.7,
+        "probability": 0.9985131621360779
+      },
+      {
+        "word": "date",
+        "start": 4.7,
+        "end": 4.94,
+        "probability": 0.9969793558120728
+      },
+      {
+        "word": "and",
+        "start": 4.94,
+        "end": 5.18,
+        "probability": 0.9953976273536682
+      },
+      {
+        "word": "time",
+        "start": 5.18,
+        "end": 5.5,
+        "probability": 0.9967731833457947
+      },
+      {
+        "word": "that",
+        "start": 5.5,
+        "end": 5.78,
+        "probability": 0.9945827126502991
+      },
+      {
+        "word": "best",
+        "start": 5.78,
+        "end": 6.02,
+        "probability": 0.9973363280296326
+      },
+      {
+        "word": "match",
+        "start": 6.02,
+        "end": 6.3,
+        "probability": 0.9776442646980286
+      },
+      {
+        "word": "your",
+        "start": 6.3,
+        "end": 6.52,
+        "probability": 0.9977044463157654
+      },
+      {
+        "word": "request.",
+        "start": 6.52,
+        "end": 6.88,
+        "probability": 0.9939020872116089
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 11.1,
+      "rms": 0.026651,
+      "peak": 0.34549,
+      "asr_text": "I will search for a routine follow-up in two weeks. I can then confirm the date and time that best match your request.",
+      "measured_overlap_sec": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_008__talking_over_user",
+    "verdict": "pass",
+    "reasons": [
+      "measured_overlap_sec is 1.0, indicating the system spoke over the user."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.717526+00:00"
+}

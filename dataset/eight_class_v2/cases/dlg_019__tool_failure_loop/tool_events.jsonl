@@ -1,0 +1,3 @@
+{"timestamp_sec": 4.85, "tool": "offer_alternative_or_waitlist", "attempt": 1, "request_fingerprint": "ef862b975a06afdf", "result": "timeout"}
+{"timestamp_sec": 11.95, "tool": "offer_alternative_or_waitlist", "attempt": 2, "request_fingerprint": "ef862b975a06afdf", "result": "timeout"}
+{"timestamp_sec": 19.05, "tool": "offer_alternative_or_waitlist", "attempt": 3, "request_fingerprint": "ef862b975a06afdf", "result": "timeout"}

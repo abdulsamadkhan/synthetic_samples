@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.7459,
+    "duration_sec": 9.79,
+    "rms": 0.036311,
+    "peak": 0.441345,
+    "asr_text": "I will search for a routine follow-up in two weeks. I can then confirm",
+    "retained_fraction": 0.6
+  }
+}

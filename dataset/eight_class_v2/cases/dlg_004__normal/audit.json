@@ -1,0 +1,177 @@
+{
+  "clip_id": "dlg_004__normal",
+  "class_label": "normal",
+  "whisper_agent": {
+    "text": "I will check the schedule for first-time visits after 3 o'clock. Then, I can offer the available choices and confirm your selection.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.52,
+        "probability": 0.9549142122268677
+      },
+      {
+        "word": "will",
+        "start": 0.52,
+        "end": 0.64,
+        "probability": 0.9957190155982971
+      },
+      {
+        "word": "check",
+        "start": 0.64,
+        "end": 0.88,
+        "probability": 0.9968463778495789
+      },
+      {
+        "word": "the",
+        "start": 0.88,
+        "end": 1.12,
+        "probability": 0.9972397089004517
+      },
+      {
+        "word": "schedule",
+        "start": 1.12,
+        "end": 1.38,
+        "probability": 0.9882370829582214
+      },
+      {
+        "word": "for",
+        "start": 1.38,
+        "end": 1.68,
+        "probability": 0.9982195496559143
+      },
+      {
+        "word": "first",
+        "start": 1.68,
+        "end": 1.9,
+        "probability": 0.9897454977035522
+      },
+      {
+        "word": "-time",
+        "start": 1.9,
+        "end": 2.2,
+        "probability": 0.815369188785553
+      },
+      {
+        "word": "visits",
+        "start": 2.2,
+        "end": 2.5,
+        "probability": 0.9974420070648193
+      },
+      {
+        "word": "after",
+        "start": 2.5,
+        "end": 2.98,
+        "probability": 0.9914785027503967
+      },
+      {
+        "word": "3",
+        "start": 2.98,
+        "end": 3.34,
+        "probability": 0.4404812157154083
+      },
+      {
+        "word": "o",
+        "start": 3.34,
+        "end": 3.42,
+        "probability": 0.9541081786155701
+      },
+      {
+        "word": "'clock.",
+        "start": 3.42,
+        "end": 3.78,
+        "probability": 0.9911138415336609
+      },
+      {
+        "word": "Then,",
+        "start": 4.44,
+        "end": 4.64,
+        "probability": 0.9959694147109985
+      },
+      {
+        "word": "I",
+        "start": 4.74,
+        "end": 4.98,
+        "probability": 0.9990955591201782
+      },
+      {
+        "word": "can",
+        "start": 4.98,
+        "end": 5.1,
+        "probability": 0.9989557266235352
+      },
+      {
+        "word": "offer",
+        "start": 5.1,
+        "end": 5.34,
+        "probability": 0.9978092312812805
+      },
+      {
+        "word": "the",
+        "start": 5.34,
+        "end": 5.56,
+        "probability": 0.9967946410179138
+      },
+      {
+        "word": "available",
+        "start": 5.56,
+        "end": 5.92,
+        "probability": 0.9981963038444519
+      },
+      {
+        "word": "choices",
+        "start": 5.92,
+        "end": 6.44,
+        "probability": 0.991428554058075
+      },
+      {
+        "word": "and",
+        "start": 6.44,
+        "end": 7.0,
+        "probability": 0.9299141764640808
+      },
+      {
+        "word": "confirm",
+        "start": 7.0,
+        "end": 7.38,
+        "probability": 0.9989074468612671
+      },
+      {
+        "word": "your",
+        "start": 7.38,
+        "end": 7.56,
+        "probability": 0.9985103011131287
+      },
+      {
+        "word": "selection.",
+        "start": 7.56,
+        "end": 7.96,
+        "probability": 0.9991518259048462
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 0.9771,
+      "duration_sec": 13.325,
+      "rms": 0.044018,
+      "peak": 0.642487,
+      "asr_text": "I will check the schedule for first-time visits after 3 o'clock. Then, I can offer the available choices and confirm your selection."
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_004__normal",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text is coherent and contains no repetition or failure indicators.",
+      "High ASR similarity (0.9771) indicates clear audio.",
+      "No evidence of loops, pauses, or tool failures.",
+      "Local verdict 'pass' is consistent with the evidence supporting the label."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.694863+00:00"
+}

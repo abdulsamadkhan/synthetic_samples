@@ -1,0 +1,44 @@
+{
+  "clip_id": "dlg_003__normal",
+  "dialogue_id": "dlg_003",
+  "intent_subtype": "new_patient",
+  "class_label": "normal",
+  "agent_voice": "am_adam",
+  "patient_voice": "af_nicole",
+  "seed": 10002,
+  "status": "generated",
+  "tts_model": "hexgrad/Kokoro-82M",
+  "generation": {
+    "method": "unchanged",
+    "parameters": {}
+  },
+  "incident": null,
+  "audio": {
+    "user": {
+      "duration_sec": 13.3,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.030647,
+      "peak": 0.434225
+    },
+    "agent": {
+      "duration_sec": 13.3,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.062004,
+      "peak": 0.665984
+    },
+    "mixed": {
+      "duration_sec": 13.3,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.069165,
+      "peak": 0.665984
+    }
+  },
+  "source_cache": [
+    "_cache/kokoro/c73fba9fed40fda4ad3a383a7e634b1eb53d43439af182bb7b64e5e388edd25a.wav",
+    "_cache/kokoro/e48dd85eead1916afcbe84041c1f7487b0131a7436e773d0627c091351fe9f2e.wav"
+  ],
+  "validation_status": "accepted"
+}

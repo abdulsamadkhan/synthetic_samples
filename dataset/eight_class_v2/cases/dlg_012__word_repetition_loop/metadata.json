@@ -1,0 +1,51 @@
+{
+  "clip_id": "dlg_012__word_repetition_loop",
+  "dialogue_id": "dlg_012",
+  "intent_subtype": "reschedule",
+  "class_label": "word_repetition_loop",
+  "agent_voice": "am_adam",
+  "patient_voice": "af_nicole",
+  "seed": 10011,
+  "status": "generated",
+  "tts_model": "hexgrad/Kokoro-82M",
+  "generation": {
+    "method": "text_word_repetition",
+    "parameters": {
+      "word": "openings",
+      "count": 5
+    }
+  },
+  "incident": {
+    "start_sec": 5.675,
+    "end_sec": 16.625,
+    "evidence": "openings repeated five times"
+  },
+  "audio": {
+    "user": {
+      "duration_sec": 16.625,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.026409,
+      "peak": 0.502563
+    },
+    "agent": {
+      "duration_sec": 16.625,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.06688,
+      "peak": 0.704376
+    },
+    "mixed": {
+      "duration_sec": 16.625,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.071905,
+      "peak": 0.704376
+    }
+  },
+  "source_cache": [
+    "_cache/kokoro/ca78e79f08aaf1d80646fc44d64c6a590cfb14d5f7e2b0be093a718105b7092d.wav",
+    "_cache/kokoro/0f31d53984e92a6140b1043a12af447542955e14b958449c5f6e77bd5a451176.wav"
+  ],
+  "validation_status": "accepted"
+}

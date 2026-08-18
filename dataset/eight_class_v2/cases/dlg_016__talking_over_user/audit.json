@@ -1,0 +1,158 @@
+{
+  "clip_id": "dlg_016__talking_over_user",
+  "class_label": "talking_over_user",
+  "whisper_agent": {
+    "text": "I will find the visit scheduled for Friday. After verifying its details with you, I can remove it from the calendar.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.52,
+        "probability": 0.9237402677536011
+      },
+      {
+        "word": "will",
+        "start": 0.52,
+        "end": 0.64,
+        "probability": 0.9956474900245667
+      },
+      {
+        "word": "find",
+        "start": 0.64,
+        "end": 0.92,
+        "probability": 0.9983787536621094
+      },
+      {
+        "word": "the",
+        "start": 0.92,
+        "end": 1.08,
+        "probability": 0.9971290230751038
+      },
+      {
+        "word": "visit",
+        "start": 1.08,
+        "end": 1.3,
+        "probability": 0.8842052221298218
+      },
+      {
+        "word": "scheduled",
+        "start": 1.3,
+        "end": 1.78,
+        "probability": 0.9962673783302307
+      },
+      {
+        "word": "for",
+        "start": 1.78,
+        "end": 2.12,
+        "probability": 0.9980018734931946
+      },
+      {
+        "word": "Friday.",
+        "start": 2.12,
+        "end": 2.48,
+        "probability": 0.9924007654190063
+      },
+      {
+        "word": "After",
+        "start": 3.24,
+        "end": 3.44,
+        "probability": 0.997559666633606
+      },
+      {
+        "word": "verifying",
+        "start": 3.44,
+        "end": 3.94,
+        "probability": 0.984043300151825
+      },
+      {
+        "word": "its",
+        "start": 3.94,
+        "end": 4.22,
+        "probability": 0.9805861115455627
+      },
+      {
+        "word": "details",
+        "start": 4.22,
+        "end": 4.56,
+        "probability": 0.9991557598114014
+      },
+      {
+        "word": "with",
+        "start": 4.56,
+        "end": 4.84,
+        "probability": 0.9982737302780151
+      },
+      {
+        "word": "you,",
+        "start": 4.84,
+        "end": 5.08,
+        "probability": 0.9996415376663208
+      },
+      {
+        "word": "I",
+        "start": 5.38,
+        "end": 5.52,
+        "probability": 0.998195469379425
+      },
+      {
+        "word": "can",
+        "start": 5.52,
+        "end": 5.68,
+        "probability": 0.9993119239807129
+      },
+      {
+        "word": "remove",
+        "start": 5.68,
+        "end": 6.02,
+        "probability": 0.9923460483551025
+      },
+      {
+        "word": "it",
+        "start": 6.02,
+        "end": 6.22,
+        "probability": 0.9987512826919556
+      },
+      {
+        "word": "from",
+        "start": 6.22,
+        "end": 6.38,
+        "probability": 0.9989977478981018
+      },
+      {
+        "word": "the",
+        "start": 6.38,
+        "end": 6.52,
+        "probability": 0.9989746809005737
+      },
+      {
+        "word": "calendar.",
+        "start": 6.52,
+        "end": 6.8,
+        "probability": 0.9281830191612244
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 9.925,
+      "rms": 0.035415,
+      "peak": 0.712646,
+      "asr_text": "I will find the visit scheduled for Friday. After verifying its details with you, I can remove it from the calendar.",
+      "measured_overlap_sec": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_016__talking_over_user",
+    "verdict": "pass",
+    "reasons": [
+      "Evidence shows a measured_overlap_sec of 1.0s, which is consistent with talking over the user.",
+      "ASR similarity is 1.0, indicating the system's full response is present."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.746571+00:00"
+}

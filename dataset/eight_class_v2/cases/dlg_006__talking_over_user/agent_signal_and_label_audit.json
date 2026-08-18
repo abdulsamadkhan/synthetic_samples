@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 12.125,
+    "rms": 0.035126,
+    "peak": 0.442627,
+    "asr_text": "I will review next month's follow-up openings. Once we find a convenient option, I can confirm the appointment details with you.",
+    "measured_overlap_sec": 1.0
+  }
+}

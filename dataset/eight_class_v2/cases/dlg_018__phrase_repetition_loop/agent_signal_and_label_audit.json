@@ -1,0 +1,12 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 20.55,
+    "rms": 0.054348,
+    "peak": 0.724365,
+    "asr_text": "The Monday morning schedule is currently full. I can search later that day or check the next available Monday for you. The Monday morning schedule is currently full. I can search later that day or check the next available Monday for you.",
+    "expected_duplicate_similarity": 1.0
+  }
+}

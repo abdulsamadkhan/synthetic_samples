@@ -1,0 +1,12 @@
+[
+  {
+    "speaker": "user",
+    "text": "Can you find an evening appointment during the coming week?"
+  },
+  {
+    "speaker": "agent",
+    "expected_text": "Evening visits are fully booked during the coming week. I can offer a daytime option or search evening availability the week after.",
+    "text": null,
+    "status": "requires_asr"
+  }
+]

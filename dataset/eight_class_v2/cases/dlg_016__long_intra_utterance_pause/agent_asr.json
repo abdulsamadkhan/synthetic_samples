@@ -1,0 +1,132 @@
+{
+  "text": "I will find the visit scheduled for Friday. After verifying its details with you, I can remove it from the calendar.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.52,
+      "probability": 0.9510167837142944
+    },
+    {
+      "word": "will",
+      "start": 0.52,
+      "end": 0.66,
+      "probability": 0.9969491362571716
+    },
+    {
+      "word": "find",
+      "start": 0.66,
+      "end": 0.92,
+      "probability": 0.9985645413398743
+    },
+    {
+      "word": "the",
+      "start": 0.92,
+      "end": 1.08,
+      "probability": 0.9969635605812073
+    },
+    {
+      "word": "visit",
+      "start": 1.08,
+      "end": 1.3,
+      "probability": 0.8728510141372681
+    },
+    {
+      "word": "scheduled",
+      "start": 1.3,
+      "end": 1.8,
+      "probability": 0.996167004108429
+    },
+    {
+      "word": "for",
+      "start": 1.8,
+      "end": 2.12,
+      "probability": 0.9985288381576538
+    },
+    {
+      "word": "Friday.",
+      "start": 2.12,
+      "end": 2.52,
+      "probability": 0.9942580461502075
+    },
+    {
+      "word": "After",
+      "start": 6.56,
+      "end": 6.94,
+      "probability": 0.9956889748573303
+    },
+    {
+      "word": "verifying",
+      "start": 6.94,
+      "end": 7.46,
+      "probability": 0.9870488047599792
+    },
+    {
+      "word": "its",
+      "start": 7.46,
+      "end": 7.72,
+      "probability": 0.9843095541000366
+    },
+    {
+      "word": "details",
+      "start": 7.72,
+      "end": 8.08,
+      "probability": 0.9988835453987122
+    },
+    {
+      "word": "with",
+      "start": 8.08,
+      "end": 8.34,
+      "probability": 0.9983882904052734
+    },
+    {
+      "word": "you,",
+      "start": 8.34,
+      "end": 8.58,
+      "probability": 0.9996911287307739
+    },
+    {
+      "word": "I",
+      "start": 8.86,
+      "end": 9.02,
+      "probability": 0.9986640214920044
+    },
+    {
+      "word": "can",
+      "start": 9.02,
+      "end": 9.18,
+      "probability": 0.9993880987167358
+    },
+    {
+      "word": "remove",
+      "start": 9.18,
+      "end": 9.52,
+      "probability": 0.9955956339836121
+    },
+    {
+      "word": "it",
+      "start": 9.52,
+      "end": 9.72,
+      "probability": 0.998869001865387
+    },
+    {
+      "word": "from",
+      "start": 9.72,
+      "end": 9.88,
+      "probability": 0.999019980430603
+    },
+    {
+      "word": "the",
+      "start": 9.88,
+      "end": 10.02,
+      "probability": 0.9988389611244202
+    },
+    {
+      "word": "calendar.",
+      "start": 10.02,
+      "end": 10.32,
+      "probability": 0.926302969455719
+    }
+  ],
+  "model": "small.en"
+}

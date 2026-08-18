@@ -1,0 +1,296 @@
+{
+  "clip_id": "dlg_006__phrase_repetition_loop",
+  "class_label": "phrase_repetition_loop",
+  "whisper_agent": {
+    "text": "I will review next month's follow-up openings. Once we find a convenient option, I can confirm the appointment details with you. I will review next month's follow-up openings. Once we find a convenient option, I can confirm the appointment details with you.",
+    "words": [
+      {
+        "word": "I",
+        "start": 0.0,
+        "end": 0.48,
+        "probability": 0.8820895552635193
+      },
+      {
+        "word": "will",
+        "start": 0.48,
+        "end": 0.58,
+        "probability": 0.9930283427238464
+      },
+      {
+        "word": "review",
+        "start": 0.58,
+        "end": 0.82,
+        "probability": 0.997627317905426
+      },
+      {
+        "word": "next",
+        "start": 0.82,
+        "end": 1.16,
+        "probability": 0.9850339293479919
+      },
+      {
+        "word": "month's",
+        "start": 1.16,
+        "end": 1.54,
+        "probability": 0.9585528671741486
+      },
+      {
+        "word": "follow",
+        "start": 1.54,
+        "end": 1.74,
+        "probability": 0.9708693027496338
+      },
+      {
+        "word": "-up",
+        "start": 1.74,
+        "end": 2.02,
+        "probability": 0.8059800267219543
+      },
+      {
+        "word": "openings.",
+        "start": 2.02,
+        "end": 2.46,
+        "probability": 0.9860730171203613
+      },
+      {
+        "word": "Once",
+        "start": 3.12,
+        "end": 3.2,
+        "probability": 0.989532470703125
+      },
+      {
+        "word": "we",
+        "start": 3.2,
+        "end": 3.38,
+        "probability": 0.9984839558601379
+      },
+      {
+        "word": "find",
+        "start": 3.38,
+        "end": 3.6,
+        "probability": 0.9988846182823181
+      },
+      {
+        "word": "a",
+        "start": 3.6,
+        "end": 3.74,
+        "probability": 0.9933567643165588
+      },
+      {
+        "word": "convenient",
+        "start": 3.74,
+        "end": 4.08,
+        "probability": 0.9926404356956482
+      },
+      {
+        "word": "option,",
+        "start": 4.08,
+        "end": 4.58,
+        "probability": 0.9971110820770264
+      },
+      {
+        "word": "I",
+        "start": 4.8,
+        "end": 4.94,
+        "probability": 0.9962335228919983
+      },
+      {
+        "word": "can",
+        "start": 4.94,
+        "end": 5.1,
+        "probability": 0.9982112646102905
+      },
+      {
+        "word": "confirm",
+        "start": 5.1,
+        "end": 5.5,
+        "probability": 0.9983304142951965
+      },
+      {
+        "word": "the",
+        "start": 5.5,
+        "end": 5.72,
+        "probability": 0.9983800649642944
+      },
+      {
+        "word": "appointment",
+        "start": 5.72,
+        "end": 6.1,
+        "probability": 0.9924502372741699
+      },
+      {
+        "word": "details",
+        "start": 6.1,
+        "end": 6.6,
+        "probability": 0.9996786117553711
+      },
+      {
+        "word": "with",
+        "start": 6.6,
+        "end": 6.92,
+        "probability": 0.9990122318267822
+      },
+      {
+        "word": "you.",
+        "start": 6.92,
+        "end": 7.18,
+        "probability": 0.9995377063751221
+      },
+      {
+        "word": "I",
+        "start": 7.68,
+        "end": 7.86,
+        "probability": 0.9663268327713013
+      },
+      {
+        "word": "will",
+        "start": 7.86,
+        "end": 8.0,
+        "probability": 0.9986420273780823
+      },
+      {
+        "word": "review",
+        "start": 8.0,
+        "end": 8.26,
+        "probability": 0.9994120597839355
+      },
+      {
+        "word": "next",
+        "start": 8.26,
+        "end": 8.56,
+        "probability": 0.9950923919677734
+      },
+      {
+        "word": "month's",
+        "start": 8.56,
+        "end": 8.98,
+        "probability": 0.9963240325450897
+      },
+      {
+        "word": "follow",
+        "start": 8.98,
+        "end": 9.18,
+        "probability": 0.9987828135490417
+      },
+      {
+        "word": "-up",
+        "start": 9.18,
+        "end": 9.44,
+        "probability": 0.9510454535484314
+      },
+      {
+        "word": "openings.",
+        "start": 9.44,
+        "end": 9.9,
+        "probability": 0.9987828135490417
+      },
+      {
+        "word": "Once",
+        "start": 10.5,
+        "end": 10.64,
+        "probability": 0.9955360889434814
+      },
+      {
+        "word": "we",
+        "start": 10.64,
+        "end": 10.8,
+        "probability": 0.9995697140693665
+      },
+      {
+        "word": "find",
+        "start": 10.8,
+        "end": 11.02,
+        "probability": 0.9993858337402344
+      },
+      {
+        "word": "a",
+        "start": 11.02,
+        "end": 11.16,
+        "probability": 0.997841477394104
+      },
+      {
+        "word": "convenient",
+        "start": 11.16,
+        "end": 11.56,
+        "probability": 0.9990434050559998
+      },
+      {
+        "word": "option,",
+        "start": 11.56,
+        "end": 12.04,
+        "probability": 0.9991455078125
+      },
+      {
+        "word": "I",
+        "start": 12.32,
+        "end": 12.42,
+        "probability": 0.998857855796814
+      },
+      {
+        "word": "can",
+        "start": 12.42,
+        "end": 12.54,
+        "probability": 0.9991312623023987
+      },
+      {
+        "word": "confirm",
+        "start": 12.54,
+        "end": 12.94,
+        "probability": 0.9997385144233704
+      },
+      {
+        "word": "the",
+        "start": 12.94,
+        "end": 13.16,
+        "probability": 0.999099850654602
+      },
+      {
+        "word": "appointment",
+        "start": 13.16,
+        "end": 13.56,
+        "probability": 0.9992527365684509
+      },
+      {
+        "word": "details",
+        "start": 13.56,
+        "end": 14.06,
+        "probability": 0.9995729327201843
+      },
+      {
+        "word": "with",
+        "start": 14.06,
+        "end": 14.42,
+        "probability": 0.9996472597122192
+      },
+      {
+        "word": "you.",
+        "start": 14.42,
+        "end": 14.66,
+        "probability": 0.9997503161430359
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 1.0,
+      "duration_sec": 21.075,
+      "rms": 0.056413,
+      "peak": 0.654053,
+      "asr_text": "I will review next month's follow-up openings. Once we find a convenient option, I can confirm the appointment details with you. I will review next month's follow-up openings. Once we find a convenient option, I can confirm the appointment details with you.",
+      "expected_duplicate_similarity": 1.0
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_006__phrase_repetition_loop",
+    "verdict": "pass",
+    "reasons": [
+      "ASR text contains a full sentence repeated twice with 1.0 similarity, consistent with the 'phrase_repetition_loop' label.",
+      "Local verdict is 'pass' and no contradictory evidence was found."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.706010+00:00"
+}

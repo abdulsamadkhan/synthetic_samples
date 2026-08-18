@@ -1,0 +1,111 @@
+{
+  "clip_id": "dlg_018__truncated_response",
+  "class_label": "truncated_response",
+  "whisper_agent": {
+    "text": "The Monday morning schedule is currently full. I can search later that day.",
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.48,
+        "probability": 0.6670125126838684
+      },
+      {
+        "word": "Monday",
+        "start": 0.48,
+        "end": 0.78,
+        "probability": 0.8480669856071472
+      },
+      {
+        "word": "morning",
+        "start": 0.78,
+        "end": 1.06,
+        "probability": 0.9803435802459717
+      },
+      {
+        "word": "schedule",
+        "start": 1.06,
+        "end": 1.52,
+        "probability": 0.9795936346054077
+      },
+      {
+        "word": "is",
+        "start": 1.52,
+        "end": 1.84,
+        "probability": 0.997432291507721
+      },
+      {
+        "word": "currently",
+        "start": 1.84,
+        "end": 2.14,
+        "probability": 0.9960135221481323
+      },
+      {
+        "word": "full.",
+        "start": 2.14,
+        "end": 2.6,
+        "probability": 0.9798253178596497
+      },
+      {
+        "word": "I",
+        "start": 3.2,
+        "end": 3.28,
+        "probability": 0.9715394973754883
+      },
+      {
+        "word": "can",
+        "start": 3.28,
+        "end": 3.4,
+        "probability": 0.9980214834213257
+      },
+      {
+        "word": "search",
+        "start": 3.4,
+        "end": 3.66,
+        "probability": 0.9952860474586487
+      },
+      {
+        "word": "later",
+        "start": 3.66,
+        "end": 4.0,
+        "probability": 0.9895017743110657
+      },
+      {
+        "word": "that",
+        "start": 4.0,
+        "end": 4.28,
+        "probability": 0.9922203421592712
+      },
+      {
+        "word": "day.",
+        "start": 4.28,
+        "end": 4.52,
+        "probability": 0.8854745030403137
+      }
+    ],
+    "model": "small.en"
+  },
+  "signal_and_label_audit": {
+    "verdict": "pass",
+    "reasons": [],
+    "evidence": {
+      "asr_similarity": 0.7725,
+      "duration_sec": 10.665,
+      "rms": 0.045395,
+      "peak": 0.745972,
+      "asr_text": "The Monday morning schedule is currently full. I can search later that day.",
+      "retained_fraction": 0.6
+    }
+  },
+  "qwen_audit": {
+    "clip_id": "dlg_018__truncated_response",
+    "verdict": "pass",
+    "reasons": [
+      "asr_text is shorter than the full expected response, ending at 'I can search later that day.'",
+      "retained_fraction is 0.6, indicating the response is truncated.",
+      "asr_similarity is 0.7725, consistent with a partial match."
+    ]
+  },
+  "verdict": "pass",
+  "audited_at": "2026-08-18T09:00:49.749373+00:00"
+}

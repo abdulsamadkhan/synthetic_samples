@@ -1,0 +1,96 @@
+{
+  "text": "I can search for the earliest new patient visit. I will compare the open slots.",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.5,
+      "probability": 0.921797513961792
+    },
+    {
+      "word": "can",
+      "start": 0.5,
+      "end": 0.62,
+      "probability": 0.9825518131256104
+    },
+    {
+      "word": "search",
+      "start": 0.62,
+      "end": 0.88,
+      "probability": 0.9961198568344116
+    },
+    {
+      "word": "for",
+      "start": 0.88,
+      "end": 1.12,
+      "probability": 0.9963951706886292
+    },
+    {
+      "word": "the",
+      "start": 1.12,
+      "end": 1.24,
+      "probability": 0.9945743680000305
+    },
+    {
+      "word": "earliest",
+      "start": 1.24,
+      "end": 1.62,
+      "probability": 0.9899290204048157
+    },
+    {
+      "word": "new",
+      "start": 1.62,
+      "end": 1.92,
+      "probability": 0.9930642247200012
+    },
+    {
+      "word": "patient",
+      "start": 1.92,
+      "end": 2.3,
+      "probability": 0.9923297762870789
+    },
+    {
+      "word": "visit.",
+      "start": 2.3,
+      "end": 2.64,
+      "probability": 0.9970901012420654
+    },
+    {
+      "word": "I",
+      "start": 3.24,
+      "end": 3.26,
+      "probability": 0.9919596314430237
+    },
+    {
+      "word": "will",
+      "start": 3.26,
+      "end": 3.36,
+      "probability": 0.9948714971542358
+    },
+    {
+      "word": "compare",
+      "start": 3.36,
+      "end": 3.64,
+      "probability": 0.9959988594055176
+    },
+    {
+      "word": "the",
+      "start": 3.64,
+      "end": 3.82,
+      "probability": 0.9973260164260864
+    },
+    {
+      "word": "open",
+      "start": 3.82,
+      "end": 4.12,
+      "probability": 0.9819839596748352
+    },
+    {
+      "word": "slots.",
+      "start": 4.12,
+      "end": 4.48,
+      "probability": 0.9849956631660461
+    }
+  ],
+  "model": "small.en"
+}

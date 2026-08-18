@@ -1,0 +1,13 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 1.0,
+    "duration_sec": 16.8,
+    "rms": 0.03928,
+    "peak": 0.665955,
+    "asr_text": "I can search for the earliest new patient visit. I will compare the open slots and confirm the first suitable option with you.",
+    "pause_duration_sec": 3.5,
+    "pause_zero_ratio": 1.0
+  }
+}

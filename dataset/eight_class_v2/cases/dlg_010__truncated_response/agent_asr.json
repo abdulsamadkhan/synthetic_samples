@@ -1,0 +1,96 @@
+{
+  "text": "I will check for afternoon openings on the same date. If one works for you...",
+  "words": [
+    {
+      "word": "I",
+      "start": 0.0,
+      "end": 0.54,
+      "probability": 0.8345859050750732
+    },
+    {
+      "word": "will",
+      "start": 0.54,
+      "end": 0.68,
+      "probability": 0.990291178226471
+    },
+    {
+      "word": "check",
+      "start": 0.68,
+      "end": 0.94,
+      "probability": 0.9966422319412231
+    },
+    {
+      "word": "for",
+      "start": 0.94,
+      "end": 1.2,
+      "probability": 0.9977754950523376
+    },
+    {
+      "word": "afternoon",
+      "start": 1.2,
+      "end": 1.66,
+      "probability": 0.9754706025123596
+    },
+    {
+      "word": "openings",
+      "start": 1.66,
+      "end": 2.12,
+      "probability": 0.9934347867965698
+    },
+    {
+      "word": "on",
+      "start": 2.12,
+      "end": 2.38,
+      "probability": 0.9936251640319824
+    },
+    {
+      "word": "the",
+      "start": 2.38,
+      "end": 2.5,
+      "probability": 0.9982725381851196
+    },
+    {
+      "word": "same",
+      "start": 2.5,
+      "end": 2.72,
+      "probability": 0.999797523021698
+    },
+    {
+      "word": "date.",
+      "start": 2.72,
+      "end": 3.16,
+      "probability": 0.9913724660873413
+    },
+    {
+      "word": "If",
+      "start": 3.68,
+      "end": 3.78,
+      "probability": 0.9702436327934265
+    },
+    {
+      "word": "one",
+      "start": 3.78,
+      "end": 3.9,
+      "probability": 0.9959390163421631
+    },
+    {
+      "word": "works",
+      "start": 3.9,
+      "end": 4.14,
+      "probability": 0.9964242577552795
+    },
+    {
+      "word": "for",
+      "start": 4.14,
+      "end": 4.36,
+      "probability": 0.9719011187553406
+    },
+    {
+      "word": "you...",
+      "start": 4.36,
+      "end": 4.36,
+      "probability": 0.5794152468442917
+    }
+  ],
+  "model": "small.en"
+}

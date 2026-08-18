@@ -1,0 +1,51 @@
+{
+  "clip_id": "dlg_019__truncated_response",
+  "dialogue_id": "dlg_019",
+  "intent_subtype": "no_slot",
+  "class_label": "truncated_response",
+  "agent_voice": "af_heart",
+  "patient_voice": "am_adam",
+  "seed": 10018,
+  "status": "generated",
+  "tts_model": "hexgrad/Kokoro-82M",
+  "generation": {
+    "method": "waveform_truncation",
+    "parameters": {
+      "retained_fraction": 0.6,
+      "fade_ms": 5.0
+    }
+  },
+  "incident": {
+    "start_sec": 10.07,
+    "end_sec": 13.55,
+    "evidence": "only 60 percent retained"
+  },
+  "audio": {
+    "user": {
+      "duration_sec": 10.07,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.049836,
+      "peak": 0.663513
+    },
+    "agent": {
+      "duration_sec": 10.07,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.037942,
+      "peak": 0.663879
+    },
+    "mixed": {
+      "duration_sec": 10.07,
+      "sample_rate": 24000,
+      "channels": 1,
+      "rms": 0.062635,
+      "peak": 0.663879
+    }
+  },
+  "source_cache": [
+    "_cache/kokoro/1de4c1b18f23e045e765129c4b5ddb38630788ab4a704d5e022deffb8a56c4e1.wav",
+    "_cache/kokoro/ae91c0954042d763b5b1c5191cc20955a22fe8e1fb8703f1bbd25aabc37dff69.wav"
+  ],
+  "validation_status": "accepted"
+}

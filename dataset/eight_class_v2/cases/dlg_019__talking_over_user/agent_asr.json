@@ -1,0 +1,138 @@
+{
+  "text": "No specialist openings remain before next month. I can review the earliest later dates and check whether a waiting list is available.",
+  "words": [
+    {
+      "word": "No",
+      "start": 0.0,
+      "end": 0.64,
+      "probability": 0.8610877990722656
+    },
+    {
+      "word": "specialist",
+      "start": 0.64,
+      "end": 1.16,
+      "probability": 0.823228657245636
+    },
+    {
+      "word": "openings",
+      "start": 1.16,
+      "end": 1.7,
+      "probability": 0.9961045980453491
+    },
+    {
+      "word": "remain",
+      "start": 1.7,
+      "end": 2.2,
+      "probability": 0.9949984550476074
+    },
+    {
+      "word": "before",
+      "start": 2.2,
+      "end": 2.66,
+      "probability": 0.998630940914154
+    },
+    {
+      "word": "next",
+      "start": 2.66,
+      "end": 2.96,
+      "probability": 0.9985004663467407
+    },
+    {
+      "word": "month.",
+      "start": 2.96,
+      "end": 3.3,
+      "probability": 0.9988999366760254
+    },
+    {
+      "word": "I",
+      "start": 3.9,
+      "end": 3.98,
+      "probability": 0.99815434217453
+    },
+    {
+      "word": "can",
+      "start": 3.98,
+      "end": 4.1,
+      "probability": 0.9996340274810791
+    },
+    {
+      "word": "review",
+      "start": 4.1,
+      "end": 4.38,
+      "probability": 0.9984171390533447
+    },
+    {
+      "word": "the",
+      "start": 4.38,
+      "end": 4.58,
+      "probability": 0.998818576335907
+    },
+    {
+      "word": "earliest",
+      "start": 4.58,
+      "end": 5.0,
+      "probability": 0.9966638684272766
+    },
+    {
+      "word": "later",
+      "start": 5.0,
+      "end": 5.3,
+      "probability": 0.8970069289207458
+    },
+    {
+      "word": "dates",
+      "start": 5.3,
+      "end": 5.7,
+      "probability": 0.9952424764633179
+    },
+    {
+      "word": "and",
+      "start": 5.7,
+      "end": 6.22,
+      "probability": 0.8720898628234863
+    },
+    {
+      "word": "check",
+      "start": 6.22,
+      "end": 6.5,
+      "probability": 0.9976035952568054
+    },
+    {
+      "word": "whether",
+      "start": 6.5,
+      "end": 6.76,
+      "probability": 0.996817946434021
+    },
+    {
+      "word": "a",
+      "start": 6.76,
+      "end": 6.98,
+      "probability": 0.9978431463241577
+    },
+    {
+      "word": "waiting",
+      "start": 6.98,
+      "end": 7.22,
+      "probability": 0.9818181395530701
+    },
+    {
+      "word": "list",
+      "start": 7.22,
+      "end": 7.52,
+      "probability": 0.9962819218635559
+    },
+    {
+      "word": "is",
+      "start": 7.52,
+      "end": 7.72,
+      "probability": 0.9986310601234436
+    },
+    {
+      "word": "available.",
+      "start": 7.72,
+      "end": 8.02,
+      "probability": 0.9993163347244263
+    }
+  ],
+  "model": "small.en"
+}

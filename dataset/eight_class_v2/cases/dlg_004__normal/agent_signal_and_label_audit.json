@@ -1,0 +1,11 @@
+{
+  "verdict": "pass",
+  "reasons": [],
+  "evidence": {
+    "asr_similarity": 0.9771,
+    "duration_sec": 13.325,
+    "rms": 0.044018,
+    "peak": 0.642487,
+    "asr_text": "I will check the schedule for first-time visits after 3 o'clock. Then, I can offer the available choices and confirm your selection."
+  }
+}
